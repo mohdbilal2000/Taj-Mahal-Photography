@@ -5,6 +5,29 @@ Roz ke Reddit/forum jawab is folder mein date wali file mein hote hain.
 
 ---
 
+## 29 November 2026 — autopilot daily
+
+**Aapko kya karna hai**
+
+1. Redesign (naya footer, chhota home page) abhi live nahi: branch `redesign-preview` par hai. Live
+   karna ho to chat mein likho: "live kar do". (Guide add-on alag se live ho chuka hai, to jodna padega.)
+2. Bing Webmaster Tools: bing.com/webmasters par Google account se sign in, "Import from Google
+   Search Console" (2 minute).
+3. Batao: Hindi ke 6 service pages (`/hi` ...) hatane hain ya rehne dein?
+
+**Bot ne kya kiya**
+
+- Site health: robots.txt, sitemap (123 URLs), llms.txt, home aur 5 pages theek; naya +22 USD guide
+  add-on box live hai (https://www.tajmahalphotography.com/services/sunrise).
+- Guide refresh: nahi kiya, is hafte ke 2 ka cap kal poora ho gaya.
+- Scout: ek search, sirf blogs mile, koi taaza forum sawaal nahi.
+
+**Kuch toota?**
+
+- Kuch nahi.
+
+---
+
 ## 28 November 2026 — autopilot daily
 
 **Aapko kya karna hai**
