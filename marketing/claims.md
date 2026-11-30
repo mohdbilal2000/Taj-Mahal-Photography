@@ -23,6 +23,13 @@ guide that states it is fixed in the same run.
 | Drones | prohibited | https://tajmahal.gov.in/ | Nov 2026 |
 | Tripods | need ASI permission | https://asi.nic.in/HQ/faq/ | Nov 2026 |
 | Jaipur to Agra by train | about 3.5 to 4.5 hours; the Gatimaan Express does not run on this route | Indian Railways timetable (verify the specific train before naming it) | Nov 2026 |
+| Photographers | visitors "advised to hire approved guides & photographers who exhibit their identity cards" | https://tajmahal.gov.in/dos-and-donts.aspx | 30 Nov 2026 |
+| Mausoleum photography | prohibited inside the main mausoleum | https://tajmahal.gov.in/dos-and-donts.aspx | 30 Nov 2026 |
+| Tripods (two wordings) | dos-and-donts: prohibited; tajmahal.gov.in home: not allowed without ASI permission | https://tajmahal.gov.in/dos-and-donts.aspx ; https://tajmahal.gov.in/ | 30 Nov 2026 |
+| Drones | strictly prohibited, also confirmed on dos-and-donts | https://tajmahal.gov.in/dos-and-donts.aspx | 30 Nov 2026 |
+| Security check time | avoid big bags and books; may increase security check time | https://tajmahal.gov.in/dos-and-donts.aspx | 30 Nov 2026 |
+| Stand or extra lights | need written permission from an archaeological officer (ASI) | https://asi.nic.in/HQ/faq/ | 30 Nov 2026 |
+| Public register of licensed photographers | none found on tajmahal.gov.in or asi.nic.in/HQ/faq (absence, not proof); only home, dos-and-donts and FAQ pages opened | searched 30 Nov 2026 | 30 Nov 2026 |
 | Mexico City to Delhi | no nonstop flight | airline schedules (verify before stating) | Nov 2026 |
 
 ## Not confirmed — do not state as fact

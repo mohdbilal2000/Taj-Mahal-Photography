@@ -8,7 +8,7 @@ The first rows are seeds from the 27 November 2026 web baseline. Their scores ar
 
 | Score | Idea (as the customer would ask) | Type | Evidence | Language | Status |
 |---|---|---|---|---|---|
-| 17 | How do I check that a Taj Mahal photographer is really licensed? | guide | Search summaries for "best Taj Mahal photographer" advise checking the licence; no ranking page explains how | en, es | new |
+| 17 | How do I check that a Taj Mahal photographer is really licensed? | guide | Search summaries for "best Taj Mahal photographer" advise checking the licence; no ranking page explains how | en, es | published (en) /blog/how-to-check-taj-mahal-photographer-licensed; es pending |
 | 16 | Guide who takes photos or a dedicated photographer at the Taj Mahal: what is the difference? | comparison | Marketplace listings mix the two; search summaries tell readers to check which they are booking | en | new |
 | 16 | How do I plan a surprise proposal at the Taj Mahal with a photographer? | guide | No existing guide on the site; proposal is a distinct, high-intent customer | en, es | new |
 | 15 | Booking a Taj Mahal photoshoot on a marketplace or directly: what is included in each? | comparison | Baseline: marketplace listings dominate every answer; what they include varies (20 to 25 photos, entry sometimes extra) | en | new |

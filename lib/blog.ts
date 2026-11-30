@@ -1692,6 +1692,117 @@ const CORE_POSTS: BlogPost[] = [
       },
     ],
   },
+  {
+    slug: 'how-to-check-taj-mahal-photographer-licensed',
+    title: 'How to Check a Taj Mahal Photographer Is Really Licensed',
+    excerpt:
+      'We found no public look-up for Taj Mahal photographers, so the check is a few questions and one thing to see. What to ask, what a real permit covers, and what happens at security if it is not real.',
+    answer:
+      'We found no public online register where you can look up a Taj Mahal photographer, so you check the person, not a database. The official Taj Mahal site advises visitors to hire "approved guides & photographers who exhibit their identity cards", and the Archaeological Survey of India (ASI) says a camera stand or extra lights need written permission from an archaeological officer. Ask to see the identity card, ask what the permit covers and who issued it, and ask for a quote that says what is included.',
+    published: '2026-11-30',
+    updated: '2026-11-30',
+    readingMinutes: 6,
+    image: '/photos/gallery/13.jpg',
+    imageAlt: 'A photographer working with guests in the Taj Mahal gardens',
+    category: 'Rules & permits',
+    keywords: [
+      'licensed photographer taj mahal',
+      'how to check taj mahal photographer licence',
+      'taj mahal photographer permit',
+      'taj mahal photographer scam',
+      'approved photographer taj mahal identity card',
+    ],
+    planIds: ['sunrise', 'pre-wedding', 'solo-photoshoot'],
+    sections: [
+      {
+        heading: 'What you can and cannot verify online',
+        body: [
+          'We looked for a public list of licensed Taj Mahal photographers on the official sites and did not find one. So we cannot point you to an official check, and a website on its own, ours included, is not proof of a licence. What you can do is ask for things that a real permit holder can show you in a minute, and compare the answers with the rules the monument publishes.',
+          'The two official sources worth reading first are the Taj Mahal visitor information page and the ASI FAQ. The first says: "Tourists are advised to hire approved guides & photographers who exhibit their identity cards." The second says that bringing a camera stand or extra lights needs written permission from an archaeological officer. That is the ASI written-permission rule on the official site. Our own permit is the Ministry of Tourism permit described on our permit guide.',
+        ],
+      },
+      {
+        heading: 'The checklist: what to ask and what to see',
+        list: [
+          'The identity card. An approved photographer should be able to show an identity card. Check the name matches the person who turns up, not only the name in the chat.',
+          'The permit, by name. Ask who issued it, in whose name it is, and whether it is valid now. In our understanding a permit is issued to a named person (see our permit guide), so "our team has one" is not an answer; "I hold it, here it is" is.',
+          'What it covers. Ask whether it covers a tripod, a second lens and external flash, because tripods and lights are what the official pages name. If the answer is vague, ask again.',
+          'Who is actually coming. A listing can be one person and a different photographer on the day. Ask for the name of the person who will shoot, and for that person to be the permit holder.',
+          'A written quote. It should state the number of photos, the delivery time, the meeting point and whether monument tickets are included.',
+          'A direct contact. A WhatsApp number or email you can message before and after, not only a platform inbox.',
+        ],
+      },
+      {
+        heading: 'What the permit covers, and what it does not',
+        body: [
+          'The rules are about equipment and about working commercially. In our reading, casual photos with a phone or a single small camera need no permit (see our permit guide). A tripod, lights or a bag of lenses is where permission starts. The visitor page lists tripods as prohibited; the home page says not without ASI permission.',
+          'A permit does not change two rules that apply to everyone. Photography is prohibited inside the main mausoleum, and drones are strictly prohibited in and around the Taj Mahal. A photographer who offers either is offering something nobody can legally deliver. The detail on what is allowed is in our guide to the Taj Mahal photography permit and the camera rules guide.',
+        ],
+      },
+      {
+        heading: 'What an unlicensed offer looks like',
+        list: [
+          'Someone approaches you outside the gate and offers "professional photos" with no card and no written price.',
+          'The price is very low and the extras appear later: "per photo", "for the edited ones", "for the file".',
+          'They say they can bring a tripod or lights in because they "know the guards".',
+          'They offer to photograph you inside the mausoleum or to fly a drone.',
+          'They ask for full payment before you have met, with no name you can check.',
+          'The person who answers the messages is not the person who will take the photos, and cannot say who is.',
+        ],
+        body: [
+          'None of these proves a person is dishonest, but each one is a reason to stop and ask the questions above before you pay.',
+        ],
+      },
+      {
+        heading: 'What actually happens at security',
+        body: [
+          'Everyone, photographer or not, goes through a security check at the gate. The visitor page lists tripods as prohibited (the home page says not without ASI permission), and it asks visitors to avoid big bags and books, which "may increase your security check time". In our experience, equipment that is not covered by permission is not let through with the visitor.',
+          'Our lead photographer describes it from the other side: without the permit, a tripod and a second lens go in the cloakroom, whoever is carrying them. In our experience, the practical risk of an unlicensed photographer is that the session you paid for is shot with a phone, or does not start.',
+        ],
+      },
+      {
+        heading: 'Our own details, so you can compare',
+        body: [
+          'We would rather you check us too. Our permit and how it works are on our permit guide page, and the person who shoots every session, with the credential he holds, is on our team page. Ask us the same questions as above and expect the same answers in writing. If you want the price side, see what a Taj Mahal photographer costs, including which extras raise a cheap quote.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'Is there an official list of licensed Taj Mahal photographers?',
+        answer:
+          'We did not find a public list on the Taj Mahal or ASI websites. The Taj Mahal visitor page advises hiring approved photographers who exhibit identity cards, so the identity card is the check you can make in person.',
+      },
+      {
+        question: 'Do I need a licensed photographer if I only want a few photos?',
+        answer:
+          'In our reading, no: a phone or a single small camera needs no permit (see our permit guide). A licensed photographer matters when you want a tripod, lights or professional kit. ASI requires written permission for stands and lights; our own permit is the Ministry of Tourism permit described on our permit guide.',
+      },
+      {
+        question: 'Can a photographer take photos for me inside the main mausoleum?',
+        answer:
+          'No. Photography is prohibited inside the main mausoleum for everyone. Anyone who offers it is not telling you the truth about the rules.',
+      },
+      {
+        question: 'Can I book a photographer at the gate on the day?',
+        answer:
+          'In our experience you may be approached there, but you cannot check anything calmly in a queue. Booking in advance lets you ask for the identity card and permit details by message and compare quotes.',
+      },
+      {
+        question: 'What should I do if a photographer cannot show a card?',
+        answer:
+          'Do not pay in advance. Ask once for the name of the permit holder and what the permit covers; if you do not get a clear answer, choose someone else.',
+      },
+    ],
+    pitch: {
+      heading: 'If you would like us to do it',
+      body: [
+        'Our lead photographer holds the permit himself and shoots every session, so the person who messages you is not a different person from the one at the gate. Tell us your dates and we reply on WhatsApp with a fixed price and what it includes.',
+      ],
+      whatsappText:
+        'Hello, I read your guide on checking a licensed photographer. I would like to book a Taj Mahal photoshoot.',
+    },
+  },
 ];
 
 /** Agra articles first (the featured slot), then the world guides. */

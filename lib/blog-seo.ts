@@ -31,4 +31,9 @@ export const SEO: Record<string, { seoTitle: string; seoDescription: string }> =
     seoDescription:
       'Taj Mahal ticket price for Indians and foreigners, the real opening time at sunrise, which gate to use, and the extra mausoleum ticket most visitors miss.',
   },
+  'how-to-check-taj-mahal-photographer-licensed': {
+    seoTitle: 'How to Check a Taj Mahal Photographer Is Licensed',
+    seoDescription:
+      'We found no public register. The questions to ask and the ID card to see before you pay a Taj Mahal photographer, and what happens at security if not.',
+  },
 };

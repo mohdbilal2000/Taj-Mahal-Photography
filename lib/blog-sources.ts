@@ -463,5 +463,22 @@ export const SOURCES: Record<string, Source[]> = {
       "url": "https://asi.nic.in/HQ/faq/",
       "note": "Tripods/lights need written permission; filming licence from the DG"
     }
+  ],
+  "how-to-check-taj-mahal-photographer-licensed": [
+    {
+      "label": "Taj Mahal official site - information for tourists (dos and don'ts)",
+      "url": "https://tajmahal.gov.in/dos-and-donts.aspx",
+      "note": "Hire approved guides and photographers who exhibit identity cards; mausoleum photography prohibited; tripods prohibited"
+    },
+    {
+      "label": "Taj Mahal official site",
+      "url": "https://tajmahal.gov.in/",
+      "note": "Drones strictly prohibited; tripods need ASI permission"
+    },
+    {
+      "label": "ASI FAQ: photography and filming at monuments",
+      "url": "https://asi.nic.in/HQ/faq/",
+      "note": "Camera stand or extra lights need written permission from an archaeological officer"
+    }
   ]
 };
