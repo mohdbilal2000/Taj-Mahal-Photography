@@ -212,7 +212,7 @@ const CORE_POSTS: BlogPost[] = [
       {
         heading: 'Fog in winter is the one real risk',
         body: [
-          'December and January mornings in Agra can open with fog thick enough that the monument is invisible from the gate. It usually lifts between nine and eleven. If your trip falls in those months and the photographs matter, give yourself two mornings rather than one — the second is almost always clear, and nobody has ever regretted the spare day.',
+          'December and January mornings in Agra can open with fog thick enough that the monument is invisible from the gate. There is no reliable hour for it to lift; it can take until mid-morning or later. If your trip falls in those months and the photographs matter, give yourself two mornings rather than one, because fog varies from day to day and a spare morning is cheap insurance.',
         ],
       },
       {
@@ -1110,7 +1110,7 @@ const CORE_POSTS: BlogPost[] = [
       {
         question: 'Which months are best?',
         answer:
-          'October to March for clear mornings and workable temperatures. December and January bring fog that can hide the monument entirely until 9 a.m.; July to September give dramatic monsoon skies and the fewest crowds of the year.',
+          'October to March for clear mornings and workable temperatures. December and January bring fog that can hide the monument entirely until mid-morning; July to September give dramatic monsoon skies and the fewest crowds of the year.',
       },
     ],
   },
@@ -1120,7 +1120,7 @@ const CORE_POSTS: BlogPost[] = [
     excerpt:
       'What December fog actually does to a sunrise slot, why July is underrated, and how to get a frame worth keeping when the monument is barely visible.',
     answer:
-      'Winter fog in Agra, heaviest from mid-December to late January, can hide the Taj Mahal completely until 9 or 10 a.m., which removes the sunrise window rather than softening it. Monsoon months from July to September bring dramatic cloud, saturated reflections and the lowest visitor numbers of the year, with rain usually falling in short bursts rather than all day. Both conditions are workable, but they call for different frames: fog rewards the gate arch and silhouettes, monsoon rewards wide skies and the reflecting pool.',
+      'Winter fog in Agra, common from December to January, can hide the Taj Mahal completely until mid-morning or later, which removes the sunrise window rather than softening it. Monsoon months from July to September bring dramatic cloud, saturated reflections and the lowest visitor numbers of the year, with rain usually falling in short bursts rather than all day. Both conditions are workable, but they call for different frames: fog rewards the gate arch and silhouettes, monsoon rewards wide skies and the reflecting pool.',
     published: '2026-05-04',
     updated: '2026-10-22',
     readingMinutes: 6,
@@ -1142,7 +1142,7 @@ const CORE_POSTS: BlogPost[] = [
           head: ['Season', 'Conditions and what to expect'],
           rows: [
             ['October–November', 'The best of the year: clear air, soft sunrise, comfortable temperature'],
-            ['Mid-December–January', 'Heavy morning fog. The monument may be invisible until 9–10 a.m.'],
+            ['December–January', 'Morning fog is common. The monument may be invisible until mid-morning or later'],
             ['February–March', 'Clear and warm, crowds heavy, light excellent'],
             ['April–June', 'Harsh, 40°C and up, white haze by 9 a.m. Shoot the first hour or not at all'],
             ['July–September', 'Monsoon: dramatic cloud, deep reflections, fewest visitors, short heavy showers'],
@@ -1158,7 +1158,7 @@ const CORE_POSTS: BlogPost[] = [
         list: [
           'Shoot the gate arch with the fog as the subject, not the obstruction',
           'Work close: the inlay detail, the marble, the mosque arches — none of them need the dome',
-          'Wait rather than leave; the ticket is valid for three hours and fog can clear in twenty minutes',
+          'Wait rather than leave; fog can thin or clear faster than you expect',
           'Silhouettes of visitors on the central path read beautifully in flat white air',
         ],
       },
@@ -1258,7 +1258,7 @@ const CORE_POSTS: BlogPost[] = [
         heading: 'When to stay a second night',
         body: [
           'One night is enough for a sunrise. A second night is worth it for one reason: Mehtab Bagh at sunset, across the river, which is the only place to photograph the monument with the Yamuna in front of it — and the only frame that cannot be taken from inside the complex.',
-          'From December to January, a second morning also insures you against fog, which can hide the building entirely until nine.',
+          'From December to January, a second morning also insures you against fog, which can hide the building entirely until mid-morning.',
         ],
       },
     ],
