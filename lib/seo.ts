@@ -43,7 +43,7 @@ export const SITE = {
     ),
   phone: '+918393010125',
   phoneDisplay: '+91 83930 10125',
-  email: 'booking@tajmahalphotography.com',
+  email: 'info@tajmahalphotography.com',
   whatsapp: '918393010125',
   /**
    * Canonical Google Business link, by place CID rather than a short link.

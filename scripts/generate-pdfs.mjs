@@ -22,7 +22,7 @@ const DATA = JSON.parse(readFileSync(path.join(ROOT, 'lib', 'packages.json'), 'u
 
 const CONTACT = {
   whatsapp: '+91 83930 10125',
-  email: 'booking@tajmahalphotography.com',
+  email: 'info@tajmahalphotography.com',
   site: 'tajmahalphotography.com',
 };
 

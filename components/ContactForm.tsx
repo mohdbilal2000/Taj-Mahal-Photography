@@ -309,8 +309,8 @@ export default function ContactForm() {
                 </a>
                 <p className="mt-4 text-xs text-ink-500">
                   Prefer email? Write to{' '}
-                  <a className="link-sweep font-semibold text-gold-700" href="mailto:booking@tajmahalphotography.com">
-                    booking@tajmahalphotography.com
+                  <a className="link-sweep font-semibold text-gold-700" href="mailto:info@tajmahalphotography.com">
+                    info@tajmahalphotography.com
                   </a>
                 </p>
                 <button

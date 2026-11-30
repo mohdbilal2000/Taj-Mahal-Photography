@@ -260,7 +260,7 @@ export default function Footer() {
               </li>
               <li className="flex items-center text-ink-400">
                 <Mail className="h-4 w-4 mr-3 flex-shrink-0 text-gold-400" />
-                <a href="mailto:booking@tajmahalphotography.com" className="inline-flex min-h-[36px] items-center break-all hover:text-white transition-colors">booking@tajmahalphotography.com</a>
+                <a href="mailto:info@tajmahalphotography.com" className="inline-flex min-h-[36px] items-center break-all hover:text-white transition-colors">info@tajmahalphotography.com</a>
               </li>
             </ul>
           </div>
