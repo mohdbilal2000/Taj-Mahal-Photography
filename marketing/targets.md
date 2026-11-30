@@ -10,7 +10,7 @@ Status: `todo` · `drafted` (text ready for the owner) · `submitted` · `live` 
 
 | Target | Why | Status | Link / note |
 |---|---|---|---|
-| Airbnb Experiences | Six or more Taj photoshoot listings rank; a licence is only claimed, never shown | todo | |
+| Airbnb Experiences | Six or more Taj photoshoot listings rank; a licence is only claimed, never shown | drafted | |
 | GetYourGuide | Large activity marketplace; review blogs write up listings like these | todo | |
 | Viator (owned by TripAdvisor) | A listing there is also sold on TripAdvisor | todo | |
 | LocalLens | Ranked first for "best Taj Mahal photographer in Agra" | todo | |
