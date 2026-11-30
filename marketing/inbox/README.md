@@ -5,6 +5,28 @@ Roz ke Reddit/forum jawab is folder mein date wali file mein hote hain.
 
 ---
 
+## 30 November 2026 — autopilot weekly
+
+**Aapko kya karna hai**
+
+1. Google post paste karo (Google Business Profile mein, "Add update"). Text `marketing/inbox/2026-11-30-weekly.md` mein bhi hai:
+   "New since 28 November: you can add a licensed local guide to your photoshoot for 22 USD per booking, not per person. ..."
+2. Apna permit kis ne issue kiya, confirm karo: hamari site "Ministry of Tourism permit" likhti hai, par monument ke official pages mein tripod/lights ki written permission ASI ke officer se likhi hai. Sahi naam bata do to /permit-guide aur /team theek kar dunga.
+3. Airbnb Experiences ka listing text taiyaar hai (account, ID aur permit proof aap daaloge). Pehle Bing Webmaster import bhi baaki hai.
+
+**Bot ne kya kiya**
+
+- Naya guide live: How to Check a Taj Mahal Photographer Is Really Licensed
+  https://www.tajmahalphotography.com/blog/how-to-check-taj-mahal-photographer-licensed
+  (3 fact-check ke baad PASS; Spanish version baaki.)
+- Google post, 5 social posts, Airbnb listing draft taiyaar.
+
+**Kuch toota?**
+
+- Fact-check pehle 2 baar FAIL hua (chhote wording issues), theek karke teesri baar PASS.
+
+---
+
 ## 29 November 2026 — autopilot daily
 
 **Aapko kya karna hai**
