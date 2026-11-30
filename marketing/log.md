@@ -3,6 +3,7 @@
 One line per piece of work: date, who (agent or owner), what, where the output is.
 Newest at the top.
 
+- 2026-11-30 · autopilot daily · Health check clean (home + 5 URLs + new licence guide). Scout skipped (unreachable sources). Refresh 1 of 2 this week: FAQ on checking a photographer's permit + dos-and-donts source added to `taj-mahal-photography-permit` (plays 10, 12).
 - 2026-11-30 · autopilot weekly · Five social posts drafted (winter sunrise, ES honeymoon, solo, guide rule, gate/Friday poll); guest photos marked "check consent". `inbox/2026-11-30-weekly.md`. Nothing posted.
 
 - 2026-11-30 · gbp-manager weekly · Google post drafted on the new guide add-on (22 USD per booking, from packages.json); `inbox/2026-11-30-weekly.md`. Owner pastes; not posted.

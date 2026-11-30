@@ -5,6 +5,25 @@ Roz ke Reddit/forum jawab is folder mein date wali file mein hote hain.
 
 ---
 
+## 30 November 2026 — autopilot daily (second run today)
+
+**Aapko kya karna hai**
+
+Weekly note (Google post, permit issuer, Airbnb) abhi bhi upar wala hi hai. Naya kuch nahi.
+
+**Bot ne kya kiya**
+
+- Site health theek (home, 5 pages, naya licence guide sab 200, sitemap 124 URLs).
+- Permit guide mein naya sawaal "How do I check that a Taj Mahal photographer really has a permit?" jo naye licence guide ki taraf le jata hai (official source ke saath).
+  https://www.tajmahalphotography.com/blog/taj-mahal-photography-permit
+- Forum scout nahi chalaya (Reddit/Quora/TripAdvisor khulte nahi, Los Viajeros purana).
+
+**Kuch toota?**
+
+- Kuch nahi.
+
+---
+
 ## 30 November 2026 — autopilot weekly
 
 **Aapko kya karna hai**

@@ -74,7 +74,7 @@ const CORE_POSTS: BlogPost[] = [
     answer:
       'Casual photography with a phone or a small camera needs no permit at the Taj Mahal. A permit issued by the Ministry of Tourism is required to bring professional equipment — tripods, external flash, multiple lenses — through security, and only a licensed photographer can hold one. Photography is never permitted inside the main mausoleum chamber, and a guide is not allowed to accompany a photographer inside the complex.',
     published: '2026-01-14',
-    updated: '2026-10-21',
+    updated: '2026-11-30',
     readingMinutes: 6,
     image: '/photos/gallery/02.jpg',
     imageAlt: 'The Taj Mahal mirrored in the central reflecting pool at first light',
@@ -159,6 +159,11 @@ const CORE_POSTS: BlogPost[] = [
         question: 'How much does a Taj Mahal photography permit cost?',
         answer:
           'It is not sold to visitors, so there is no counter price. Booking a licensed photographer is the practical route — the permit is included in the package price rather than charged separately.',
+      },
+      {
+        question: 'How do I check that a Taj Mahal photographer really has a permit?',
+        answer:
+          'The official Taj Mahal visitor page advises hiring approved guides and photographers who show their identity cards, so ask to see one and ask who holds the permit. We found no public online register to look anyone up in. Our separate guide, How to Check a Taj Mahal Photographer Is Really Licensed, lists the questions to ask before you pay.',
       },
     ],
   },

@@ -17,6 +17,11 @@ export const SOURCES: Record<string, Source[]> = {
       "label": "ASI Agra Circle - Taj Mahal visitor page",
       "url": "https://asiagracircle.in/tajmahal.html",
       "note": "ASI Agra Circle prohibited items and visitor rules"
+    },
+    {
+      "label": "Taj Mahal official site - dos and don'ts",
+      "url": "https://tajmahal.gov.in/dos-and-donts.aspx",
+      "note": "Visitors advised to hire approved guides and photographers who exhibit their identity cards"
     }
   ],
   "best-time-to-photograph-taj-mahal": [
