@@ -139,14 +139,14 @@ export default function Hero({ rating }: { rating: Rating }) {
               </figcaption>
             </motion.figure>
 
-            <div className="flex w-[42%] flex-col gap-3 pt-8 sm:gap-4 sm:pt-12">
+            <div className="flex w-[42%] flex-col gap-3 pt-4 sm:gap-4 sm:pt-12">
               {SIDE.map((print, i) => (
                 <motion.figure
                   key={print.src}
                   style={{ y: sideY[i], ['--tilt' as string]: i ? '-1.4deg' : '2.4deg' }}
                   // The third print would push the booking button off a phone
                   // screen, so it joins from the small breakpoint up.
-                  className={`collage-card ${i === 1 ? 'hidden sm:block' : ''}`}
+                  className={`collage-card`}
                 >
                   <div className="collage-media relative aspect-[3/2]">
                     <Image
