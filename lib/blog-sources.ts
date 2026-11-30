@@ -486,4 +486,39 @@ export const SOURCES: Record<string, Source[]> = {
       "note": "Camera stand or extra lights need written permission from an archaeological officer"
     }
   ]
+,
+  "taj-mahal-photoshoot-in-winter-fog-tips": [
+    {
+      "label": "timeanddate: sunrise and sunset in Agra",
+      "url": "https://www.timeanddate.com/astronomy/india/agra",
+      "note": "Daily sunrise and sunset times for Agra; sunrise is about 7 a.m. in winter"
+    },
+    {
+      "label": "All India Radio: IMD dense fog forecast",
+      "url": "https://www.newsonair.gov.in/dense-fog-to-grip-north-india-cold-wave-conditions-to-persist-says-imd",
+      "note": "IMD forecast of dense fog over Uttar Pradesh and north India in winter"
+    },
+    {
+      "label": "Incredible India: Taj Mahal",
+      "url": "https://www.incredibleindia.gov.in/en/uttar-pradesh/agra/taj-mahal",
+      "note": "Taj Mahal visiting hours (from about 30 minutes before sunrise) and Friday closure"
+    }
+  ],
+  "why-not-hire-a-random-photographer-at-the-taj-mahal": [
+    {
+      "label": "Taj Mahal official site - information for tourists (dos and don'ts)",
+      "url": "https://tajmahal.gov.in/dos-and-donts.aspx",
+      "note": "Hire approved guides and photographers who exhibit identity cards; mausoleum photography and tripods prohibited"
+    },
+    {
+      "label": "Taj Mahal official site",
+      "url": "https://tajmahal.gov.in/",
+      "note": "Drones strictly prohibited; Friday closure"
+    },
+    {
+      "label": "ASI FAQ: photography and filming at monuments",
+      "url": "https://asi.nic.in/HQ/faq/",
+      "note": "Camera stand or extra lights need written permission from an archaeological officer"
+    }
+  ]
 };

@@ -1808,6 +1808,236 @@ const CORE_POSTS: BlogPost[] = [
         'Hello, I read your guide on checking a licensed photographer. I would like to book a Taj Mahal photoshoot.',
     },
   },
+  {
+    slug: 'taj-mahal-photoshoot-in-winter-fog-tips',
+    title: 'Taj Mahal Photoshoot in Winter: Fog Tips and Why We Start After 7 a.m.',
+    excerpt:
+      'In December and January the sun rises around 7 and the fog is thickest before it. What that means for your start time, your outfit and a plan for a foggy morning.',
+    answer:
+      'For a Taj Mahal photoshoot in December or January, start no earlier than about 7 a.m. Sunrise in Agra is around 7:00 to 7:10 in those months and the gates open roughly 30 minutes before it, so an earlier start means working in the dark through the thickest fog. Book a flexible window of two to three hours, wear colour rather than white, and keep a spare morning in your plans, because Agra fog is unpredictable and no source we found gives a reliable hour when it clears.',
+    published: '2026-11-30',
+    updated: '2026-11-30',
+    readingMinutes: 7,
+    image: '/photos/gallery/16.jpg',
+    imageAlt: 'A guest in a red saree beside the reflecting pool at the Taj Mahal, bright against a soft pale sky',
+    category: 'Planning',
+    keywords: [
+      'taj mahal photoshoot in winter',
+      'taj mahal fog photography tips',
+      'taj mahal december photoshoot',
+      'taj mahal january sunrise time',
+      'best time for taj mahal photoshoot in fog',
+    ],
+    planIds: ['sunrise', 'romantic-couple-shoot', 'pre-wedding'],
+    sections: [
+      {
+        heading: 'What winter gives you, in numbers',
+        body: [
+          'Winter is the main travel season for the Taj Mahal, and it is also fog season. The figures below are for Agra; sunrise changes by a few minutes depending on the source you use, so treat them as approximate and check the date of your trip.',
+        ],
+        table: {
+          head: ['What', 'December and January'],
+          rows: [
+            ['Sunrise in Agra', 'About 7:00 to 7:10 a.m. (the latest sunrise of the year falls in mid-January)'],
+            ['Taj Mahal opens', 'About 30 minutes before sunrise, so around 6:30 to 6:40 a.m.'],
+            ['Sunset in Agra', 'About 5:25 to 5:45 p.m., the earliest of the year in early December'],
+            ['Closed day', 'Every Friday'],
+            ['Fog', 'Often present in the early morning hours; the monument can disappear completely'],
+          ],
+        },
+      },
+      {
+        heading: 'Why we start winter sessions after 7 a.m.',
+        body: [
+          'In summer you start before sunrise, because the first light is the best and the only comfortable hour. In December and January the reasoning flips. The gates open before sunrise, but at 6:30 it is dark, the fog is at its heaviest, and there is nothing yet for the camera to work with. A photographer standing you in front of a monument you cannot see is spending your time.',
+          'So our winter rule is simple: the session does not start earlier than about 7 a.m., and sits inside a window rather than at a fixed minute. By 7 there is real light. If the air is clear you have the best of the morning. If it is not, you have the whole next hour or two for the fog to thin, which in the guides we read usually means somewhere between nine and ten, and sometimes later.',
+          'To be straight about the evidence: this is our judgement, not an official rule. The Indian Meteorological Department describes dense fog over Uttar Pradesh in the winter early-morning hours, and travel guides agree it often clears by mid-morning, but we found no source that gives a dependable hour. That is the reason for a flexible window.',
+        ],
+      },
+      {
+        heading: 'A plan for a foggy morning',
+        list: [
+          'Allow two to three hours, not ninety minutes. The extra time is what lets you use the clear spell when it arrives.',
+          'Start with what fog helps: the Great Gate arch, the marble inlay and the mosque arches work in flat white air and do not need the dome.',
+          'Walk the central path with the fog as the subject. Figures on a pale path read beautifully.',
+          'Keep the second half of the window for the dome. When the fog thins, move to the reflecting pool and the terrace.',
+          'Decide the evening before. Check the fog forecast, tell your photographer, and agree whether to shift the start by half an hour.',
+        ],
+        body: [
+          'Fog is local and uneven. The same week can give a blank morning and one of the clearest of the year, so we never recommend cancelling on a forecast alone.',
+        ],
+      },
+      {
+        heading: 'What to wear: colour, not white',
+        body: [
+          'White and cream disappear into white fog and white marble. For a winter session pick deep or saturated colours: maroon, emerald, navy, mustard, a red or orange saree or shawl. The same outfit that is invisible in fog is the one that pops against it.',
+          'It is cold on the marble in the early hours. Wear layers you can take off for the photographs and keep a shawl or coat for the minutes between frames. Our guide on what to wear covers fabrics and colours in more detail.',
+        ],
+      },
+      {
+        heading: 'If the fog does not lift',
+        body: [
+          'Some mornings it does not. A good winter session still delivers: close portraits, detail work and the atmosphere of the gate and the gardens are strong pictures of their own. What you should not expect is the clean full-dome frame, and a photographer who promises it in December is promising something nobody controls.',
+          'If your dates are fixed and a second morning is possible, use it. If you are only in Agra for one day, plan the session as the whole morning rather than a single sunrise slot.',
+        ],
+      },
+      {
+        heading: 'Before you book',
+        list: [
+          'The Taj Mahal is closed on Fridays. Do not plan a session for that day.',
+          'Book as early as you can for late December and January; they are among the busiest weeks of the year.',
+          'Ask whether the photographer holds the permit for professional equipment and whether the start time is flexible in winter.',
+          'Keep a spare morning if your itinerary allows it.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'What time should I start a Taj Mahal photoshoot in winter?',
+        answer:
+          'No earlier than about 7 a.m. Sunrise in Agra is around 7:00 to 7:10 in December and January and the gates open about 30 minutes before it, so a start before 7 is in the dark and in the thickest fog. We schedule winter sessions in a flexible window from about 7 a.m.',
+      },
+      {
+        question: 'Can I still get good photos at the Taj Mahal in fog?',
+        answer:
+          'Yes, but they are different photographs. Fog suits the gate arch, inlay details, the gardens and silhouettes. A clean full view of the dome depends on the fog thinning, which no one can promise.',
+      },
+      {
+        question: 'When does the fog clear at the Taj Mahal?',
+        answer:
+          'There is no reliable hour. Travel guides commonly say mid-morning, around nine to ten, and sometimes later. That is why we plan a window of two to three hours rather than a single minute.',
+      },
+      {
+        question: 'What colour should I wear for a winter photoshoot at the Taj Mahal?',
+        answer:
+          'Deep or saturated colours such as maroon, emerald, navy, mustard or red. White and cream blend into fog and marble. Bring layers for the cold.',
+      },
+      {
+        question: 'Can I move my date if the forecast shows fog?',
+        answer:
+          'Message us on WhatsApp. Whether a date can move depends on availability for that day, so we suggest booking with a spare morning in your plans instead of relying on a change.',
+      },
+    ],
+    pitch: {
+      heading: 'If you would like us to plan your winter morning',
+      body: [
+        'Our lead photographer holds the permit for professional equipment at the Taj Mahal and shoots every session. Tell us your dates and we will suggest a start time and a plan for your morning, including what to do if the fog stays. The Sunrise Photoshoot starts from {usd:sunrise}.',
+      ],
+      whatsappText:
+        'Hello, I read your winter fog guide. I would like to book a Taj Mahal photoshoot in December or January.',
+    },
+  },
+  {
+    slug: 'why-not-hire-a-random-photographer-at-the-taj-mahal',
+    title: 'Why You Should Not Hire a Random Photographer at the Taj Mahal',
+    excerpt:
+      'You have one morning at the Taj Mahal. What can go wrong when the photographer is just whoever approaches you or the cheapest listing, and what a professional does differently.',
+    answer:
+      'You get one morning at the Taj Mahal, so the person with the camera matters. The official Taj Mahal site advises visitors to hire "approved guides & photographers who exhibit their identity cards", and tripods, stands and lights need permission. A photographer who has not arranged that can be stopped at the gate with their equipment, and the usual failures after that are a rushed session, extra charges and photographs that arrive late or not at all. This is not a claim that every local photographer is poor. It is a reason to check one before you pay.',
+    published: '2026-11-30',
+    updated: '2026-11-30',
+    readingMinutes: 6,
+    image: '/photos/gallery/05.jpg',
+    imageAlt: 'A couple photographed on the lawns with the Taj Mahal behind them',
+    category: 'Planning',
+    keywords: [
+      'hire photographer taj mahal',
+      'taj mahal photographer unprofessional',
+      'professional photographer taj mahal',
+      'taj mahal photographer tips before booking',
+      'taj mahal photoshoot mistakes',
+    ],
+    planIds: ['sunrise', 'solo-photoshoot', 'romantic-couple-shoot'],
+    sections: [
+      {
+        heading: 'You get one morning',
+        body: [
+          'The Taj Mahal is closed every Friday, the best light lasts a short stretch after sunrise, and most visitors have one planned morning in Agra. If the session goes badly there is no second try on your trip. That is the real cost of choosing the wrong person, and it is larger than the difference in price.',
+        ],
+      },
+      {
+        heading: 'What can go wrong',
+        list: [
+          'Equipment is refused at the gate. The official visitor page lists tripods as prohibited and the ASI says stands and extra lights need written permission. A photographer without it can arrive and find the tripod and lights stay in the cloakroom.',
+          'No identity card. The Taj Mahal site advises hiring approved photographers who show identity cards. Without one you are relying on the person’s word.',
+          'A rushed session. Someone fitting you in between other jobs does not give you time to relax, and relaxed people photograph better.',
+          'Costs that appear later: a price per photo, a fee for the edited files, or a fee for the originals.',
+          'Photographs that arrive late, in poor quality or not at all, with nobody you can contact afterwards.',
+          'No local knowledge. Where the crowds thin, which spot works at which hour and how to avoid the queue are what a daily photographer knows and a stranger does not.',
+          'No backup. One camera, one card, no second option if something fails.',
+        ],
+        body: [
+          'None of these happens every time, and many local photographers are skilled and honest. The list is a set of things to ask about before you pay, not a verdict on anyone.',
+        ],
+      },
+      {
+        heading: 'What a professional does differently',
+        body: [
+          'A photographer who works at the Taj Mahal every week has solved the practical problems before you arrive. They hold the permit for professional equipment, they know the gate times and where to stand at each hour, they have chosen the route around the crowds, and they tell you in writing what you get and when.',
+          'Ours is a simple example. Our lead photographer holds the Ministry of Tourism permit himself, shoots every session personally, and photographs are delivered within 48 to 72 hours. The price is fixed and published, so the number you are quoted is the number you pay. You can compare any of that against another quote.',
+        ],
+      },
+      {
+        heading: 'The rules that apply to everybody',
+        body: [
+          'A permit does not change two rules. Photography is prohibited inside the main mausoleum, and drones are strictly prohibited in and around the Taj Mahal. Anyone who offers either is offering something that cannot legally be delivered.',
+          'You also do not need a professional for a few photographs. A phone or a single small camera is fine. A professional matters when you want a proper session with the right equipment, the right light and enough time.',
+        ],
+      },
+      {
+        heading: 'Cheap and good are not opposites, but compare the whole offer',
+        table: {
+          head: ['Compare', 'What to ask'],
+          rows: [
+            ['Price', 'Is it the full price, or per photo, per file or per hour?'],
+            ['Photos', 'How many edited photographs are included, and in what resolution?'],
+            ['Delivery', 'When will you receive them, and how?'],
+            ['Permit', 'Who holds it, and does it cover tripod and lights?'],
+            ['Who shoots', 'Will the person you are talking to be the person at the gate?'],
+            ['Contact', 'Can you message them before and after?'],
+          ],
+        },
+        body: [
+          'A low price is not a warning on its own. A low price with a vague answer to every row above is. Our separate guide on checking a Taj Mahal photographer walks through the questions in more detail.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'Is it illegal to take photos at the Taj Mahal without a photographer?',
+        answer:
+          'No. Casual photography with a phone or a small camera is allowed. Photography is prohibited inside the main mausoleum, and drones are strictly prohibited.',
+      },
+      {
+        question: 'Why does a photographer at the Taj Mahal need a permit?',
+        answer:
+          'The ASI requires permission for stands and extra lights, and the official visitor page lists tripods as prohibited. A permit for professional equipment lets a working photographer bring the kit a proper session needs.',
+      },
+      {
+        question: 'Are all local photographers at the Taj Mahal unprofessional?',
+        answer:
+          'No. Many are skilled and honest. The point is to check before you pay: ask for an identity card, who holds the permit, what is included and when you will receive the photographs.',
+      },
+      {
+        question: 'Should I book a photographer in advance or at the gate?',
+        answer:
+          'In advance. At the gate you cannot check anything calmly. Booking ahead lets you compare quotes, read the terms and ask for details by message.',
+      },
+      {
+        question: 'What is the safest way to pay?',
+        answer:
+          'Pay a deposit only after you have the photographer’s name, a written quote with what is included and a contact you can message. Our own terms are a 20 percent advance to confirm the date and the balance after the session.',
+      },
+    ],
+    pitch: {
+      heading: 'If you would like to know exactly what you are getting',
+      body: [
+        'Our lead photographer holds the Ministry of Tourism permit and shoots every session. Tell us your dates and we reply on WhatsApp with a fixed price and what is included, in writing. The Sunrise Photoshoot starts from {usd:sunrise}.',
+      ],
+      whatsappText:
+        'Hello, I read your guide on hiring a photographer at the Taj Mahal. I would like a quote for a photoshoot.',
+    },
+  },
 ];
 
 /** Agra articles first (the featured slot), then the world guides. */

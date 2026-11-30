@@ -36,4 +36,14 @@ export const SEO: Record<string, { seoTitle: string; seoDescription: string }> =
     seoDescription:
       'We found no public register. The questions to ask and the ID card to see before you pay a Taj Mahal photographer, and what happens at security if not.',
   },
+  'taj-mahal-photoshoot-in-winter-fog-tips': {
+    seoTitle: 'Taj Mahal Photoshoot in Winter: Fog Tips and Start Time',
+    seoDescription:
+      'Sunrise in Agra is about 7 a.m. in December and January. Why a winter Taj Mahal photoshoot should start after 7, what to wear in fog and a plan for a foggy morning.',
+  },
+  'why-not-hire-a-random-photographer-at-the-taj-mahal': {
+    seoTitle: 'Why Not Hire a Random Photographer at the Taj Mahal',
+    seoDescription:
+      'You get one morning at the Taj Mahal. What can go wrong with an unchecked photographer, the permit and gate rules, and what to compare before you pay.',
+  },
 };
