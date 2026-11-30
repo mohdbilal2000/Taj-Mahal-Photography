@@ -21,11 +21,14 @@ import packagesData from './packages.json';
 
 type Priced = { id: string; usd: number };
 
-const ALL: Priced[] = [
+// An add-on can be "priced on request" (no usd): it never takes part in min/max or token lookups.
+const hasPrice = (p: { usd?: number }): p is Priced => typeof p.usd === 'number';
+
+const ALL: Priced[] = ([
   ...(packagesData.packages as Priced[]),
   ...(((packagesData as { otherPackages?: Priced[] }).otherPackages ?? []) as Priced[]),
   ...(((packagesData as { addOns?: Priced[] }).addOns ?? []) as Priced[]),
-];
+] as { id: string; usd?: number }[]).filter(hasPrice);
 
 const { usdToInr, inrRoundTo } = packagesData.meta;
 const toInr = (usd: number) => Math.round((usd * usdToInr) / inrRoundTo) * inrRoundTo;

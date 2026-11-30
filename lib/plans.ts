@@ -132,6 +132,19 @@ const GUIDE_ADDON_IDS: string[] =
 export const offersGuideAddOn = (planId: string | null | undefined): boolean =>
   Boolean(planId) && GUIDE_ADDON_IDS.includes(planById(planId)?.id ?? '');
 
+/**
+ * The optional tanga (horse-drawn carriage) ride. It is charged extra, but the
+ * price is agreed on WhatsApp per booking, so there is no number here: a figure
+ * typed in would be a figure nobody agreed to.
+ */
+const TANGA_ADDON_IDS: string[] =
+  (packagesData as { addOns: { id: string; appliesTo: string[] }[] }).addOns.find(
+    (a) => a.id === 'tanga-ride',
+  )?.appliesTo ?? [];
+export const offersTangaRide = (planId: string | null | undefined): boolean =>
+  Boolean(planId) && TANGA_ADDON_IDS.includes(planById(planId)?.id ?? '');
+export const TANGA_PHOTO = '/photos/tanga-ride.jpg';
+
 /** The 5 plans surfaced in the homepage quick-book rail. */
 export const QUICK_BOOK_IDS = [
   'sunrise',

@@ -3,7 +3,7 @@
 import { useState, useRef, useEffect } from 'react';
 import { motion, useInView } from 'motion/react';
 import { Send, CheckCircle, MessageCircle, Clock, Users, Sunrise, Sun, CloudSun, Sunset, MapPin, CalendarRange } from 'lucide-react';
-import { PLANS, TIMING_SLOTS, TRAVEL_CITIES, TRAVEL_DAYS, planById, offersGuideAddOn, GUIDE_ADDON_USD } from '@/lib/plans';
+import { PLANS, TIMING_SLOTS, TRAVEL_CITIES, TRAVEL_DAYS, planById, offersGuideAddOn, offersTangaRide, GUIDE_ADDON_USD } from '@/lib/plans';
 import { usdOf } from '@/lib/rates';
 
 const TIMING_ICONS: Record<string, typeof Sun> = {
@@ -28,6 +28,7 @@ export default function ContactForm() {
   const [timing, setTiming] = useState('sunrise');
   const [cities, setCities] = useState<string[]>(['Agra']);
   const [addGuide, setAddGuide] = useState(false);
+  const [addTanga, setAddTanga] = useState(false);
 
   const toggleCity = (city: string) => {
     setCities((prev) =>
@@ -52,6 +53,9 @@ export default function ContactForm() {
       if (new URLSearchParams(window.location.search).get('guide') === '1' && offersGuideAddOn(plan.id)) {
         setAddGuide(true);
       }
+      if (new URLSearchParams(window.location.search).get('tanga') === '1' && offersTangaRide(plan.id)) {
+        setAddTanga(true);
+      }
     }
   }, []);
 
@@ -75,6 +79,8 @@ export default function ContactForm() {
     const needsRoute = Boolean(plan?.needsRoute);
     const guideAdded = addGuide && offersGuideAddOn(selectedPlan);
     const guideLine = `Licensed guide add-on (+$${GUIDE_ADDON_USD} USD per booking)`;
+    const tangaAdded = addTanga && offersTangaRide(selectedPlan);
+    const tangaLine = 'Tanga ride (charged extra, price to be confirmed on WhatsApp)';
     const routeCities = cities.length ? cities.join(', ') : 'Not specified';
 
     const text = [
@@ -82,6 +88,7 @@ export default function ContactForm() {
       ``,
       `*Package:* ${plan ? `${plan.name} (${plan.fromPrice ? 'from ' : ''}$${plan.price} USD)` : selectedPlan}`,
       ...(guideAdded ? [`*Add-on:* ${guideLine}`] : []),
+      ...(tangaAdded ? [`*Add-on:* ${tangaLine}`] : []),
       `*Preferred Date:* ${date}`,
       `*Preferred Timing:* ${timingSlot?.label ?? timing} (exact hour flexible)`,
       `*Guests:* ${guests}`,
@@ -113,6 +120,7 @@ export default function ContactForm() {
         _template: 'table',
         Package: plan ? `${plan.name} (${plan.fromPrice ? 'from ' : ''}$${plan.price} USD)` : selectedPlan,
         ...(guideAdded ? { 'Add-on': guideLine } : {}),
+        ...(tangaAdded ? { 'Add-on (tanga)': tangaLine } : {}),
         'Preferred Date': date,
         'Preferred Timing': `${timingSlot?.label ?? timing} (exact hour flexible)`,
         Guests: guests,
@@ -365,6 +373,26 @@ export default function ContactForm() {
                           With you at Agra Fort, Mehtab Bagh and Itmad-ud-Daulah. Inside the Taj Mahal a
                           guide is not permitted alongside a photographer. Your details and photos stay
                           private and are never sold to third parties.
+                        </span>
+                      </span>
+                    </label>
+                  </div>
+                )}
+
+                {offersTangaRide(selectedPlan) && (
+                  <div className="rounded-sm border border-gold-500/50 bg-[#fbf7ec] p-4">
+                    <label className="flex cursor-pointer items-start gap-3">
+                      <input
+                        type="checkbox"
+                        checked={addTanga}
+                        onChange={(e) => setAddTanga(e.target.checked)}
+                        className="mt-1 h-4 w-4 accent-[#C9A227]"
+                      />
+                      <span className="text-sm text-ink-800">
+                        <strong>Add a tanga ride (charged extra)</strong>
+                        <span className="mt-1 block text-xs text-ink-600">
+                          A traditional horse-drawn carriage ride with your photographer. Not included in the
+                          package price; we confirm the exact extra charge and route on WhatsApp first.
                         </span>
                       </span>
                     </label>

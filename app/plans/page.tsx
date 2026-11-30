@@ -5,6 +5,7 @@ import MobileActionBar from '@/components/MobileActionBar';
 import Price from '@/components/Price';
 import InrRateNote from '@/components/InrRateNote';
 import QuickBook from '@/components/QuickBook';
+import TangaRide from '@/components/TangaRide';
 import Image from 'next/image';
 import Link from 'next/link';
 import { Metadata } from 'next';
@@ -191,6 +192,14 @@ export default function PlansPage() {
               <InrRateNote />
             </div>
           </div>
+        </section>
+
+        <section className="shell section" aria-label="Optional extras">
+          <h2 className="h3-fluid font-serif font-semibold text-ink-900">Optional extras</h2>
+          <p className="mt-2 max-w-2xl text-ink-700">
+            Add these to any photography session when you book. They are charged on top of the package price.
+          </p>
+          <TangaRide planId="sunrise" className="mt-6 max-w-3xl" />
         </section>
 
         <section className="shell section" aria-label="How booking works">

@@ -49,6 +49,22 @@ export const GALLERY: GalleryImage[] = [
   { src: '/photos/gallery/09.jpg', alt: 'A couple posed at the reflecting pool, the Taj Mahal centred behind', planId: 'pre-wedding', place: 'The reflecting pool', portrait: true },
   { src: '/photos/gallery/14.jpg', alt: 'A guest photographed in the Taj Mahal gardens in the late afternoon', planId: 'sunrise', place: 'Taj Mahal gardens', portrait: true },
   { src: '/photos/gallery/10.jpg', alt: 'A couple photographed on the marble platform at the Taj Mahal', planId: 'sunrise', place: 'The marble platform', portrait: true },
+  { src: '/photos/gallery/26.jpg', alt: 'A young boy in a dinosaur T-shirt smiling in front of the Taj Mahal', planId: 'sunrise', place: 'The marble terrace', portrait: true },
+  { src: '/photos/gallery/27.jpg', alt: 'Three boys smiling together in front of the Taj Mahal', planId: 'sunrise', place: 'The marble terrace', portrait: true },
+  { src: '/photos/gallery/28.jpg', alt: 'Three boys standing side by side with the Taj Mahal dome behind them', planId: 'sunrise', place: 'The marble terrace', portrait: true },
+  { src: '/photos/gallery/30.jpg', alt: 'A boy with arms folded on the red sandstone terrace, minarets rising on either side of the Taj Mahal', planId: 'sunrise', place: 'The red sandstone terrace' },
+  { src: '/photos/gallery/29.jpg', alt: 'A boy in an orange T-shirt standing on the terrace beneath the tall minarets of the Taj Mahal', planId: 'sunrise', place: 'The red sandstone terrace' },
+  { src: '/photos/gallery/31.jpg', alt: 'A bride in a red and gold embroidered lehenga seated on the terrace with the Taj Mahal behind', planId: 'solo-photoshoot', place: 'The Great Gate terrace' },
+  { src: '/photos/gallery/32.jpg', alt: 'A bride in a red embroidered lehenga seen from behind, looking towards the Taj Mahal and its reflecting pool', planId: 'solo-photoshoot', place: 'The Great Gate terrace', portrait: true },
+  { src: '/photos/gallery/33.jpg', alt: 'A bride in bridal jewellery and a red lehenga raising her hand to the light, the Taj Mahal behind', planId: 'solo-photoshoot', place: 'The Great Gate terrace' },
+  { src: '/photos/gallery/37.jpg', alt: 'A bride in a red lehenga seated on a sandstone bench, the Taj Mahal framed behind her', planId: 'solo-photoshoot', place: 'Taj Mahal gardens', portrait: true },
+  { src: '/photos/gallery/38.jpg', alt: 'A bride in a red and gold lehenga seated with her long train spread across the terrace, the Taj Mahal behind', planId: 'solo-photoshoot', place: 'Taj Mahal gardens' },
+  { src: '/photos/gallery/34.jpg', alt: 'Two women in pink and red lehengas posing together with the Taj Mahal and reflecting pool behind', planId: 'sunrise', place: 'The Great Gate terrace', portrait: true },
+  { src: '/photos/gallery/36.jpg', alt: 'Two women in embroidered lehengas posing back to back in front of the Taj Mahal', planId: 'sunrise', place: 'The Great Gate terrace', portrait: true },
+  { src: '/photos/gallery/35.jpg', alt: 'Two women in pink and red bridal outfits laughing together in front of the Taj Mahal', planId: 'sunrise', place: 'The Great Gate terrace' },
+  { src: '/photos/gallery/39.jpg', alt: 'A couple in a black sherwani and a golden lehenga standing in the red sandstone colonnade', planId: 'pre-wedding', place: 'The red sandstone colonnade' },
+  { src: '/photos/gallery/40.jpg', alt: 'A couple in a black sherwani and a golden lehenga looking at each other with the Taj Mahal in morning haze behind', planId: 'pre-wedding', place: 'Taj Mahal gardens' },
+  { src: '/photos/tanga-ride.jpg', alt: 'Two men seated in a lit-up, flower-decorated tanga carriage at night in Agra', planId: 'sunrise', place: 'An optional tanga ride' },
 ];
 
 /** The packages that actually appear in the gallery, in the order shown. */
