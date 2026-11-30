@@ -30,9 +30,16 @@ guide that states it is fixed in the same run.
 | Security check time | avoid big bags and books; may increase security check time | https://tajmahal.gov.in/dos-and-donts.aspx | 30 Nov 2026 |
 | Stand or extra lights | need written permission from an archaeological officer (ASI) | https://asi.nic.in/HQ/faq/ | 30 Nov 2026 |
 | Public register of licensed photographers | none found on tajmahal.gov.in or asi.nic.in/HQ/faq (absence, not proof); only home, dos-and-donts and FAQ pages opened | searched 30 Nov 2026 | 30 Nov 2026 |
+| Agra sunrise, Dec 2026 to Jan 2027 | 6:50 am (Dec 1), 6:59 (Dec 15), 7:07 (Dec 31), latest of the month 7:09 on Jan 12, 7:04 on Jan 31 | https://www.timeanddate.com/sun/india/agra | 30 Nov 2026 |
+| Agra sunset, Dec 2026 to Jan 2027 | earliest 5:23 pm (Dec 1-6), 5:26 (Dec 15), 5:34 (Dec 31), 5:45 (Jan 15), 5:58 (Jan 31) | https://www.timeanddate.com/sun/india/agra | 30 Nov 2026 |
+| Opening hours wording | "Opening time - 30 Minutes before sunrise"; "(Closed on Fridays)" | https://www.incredibleindia.gov.in/en/uttar-pradesh/agra/taj-mahal | 30 Nov 2026 |
+| IMD fog | "dense to very dense fog over Delhi, Punjab, Haryana, Chandigarh and Uttar Pradesh today"; no early-morning timing and no clearing hour | https://www.newsonair.gov.in/dense-fog-to-grip-north-india-cold-wave-conditions-to-persist-says-imd | 30 Nov 2026 |
+| ASI wording on stands | "One is not authorize to bring camera stand, extra lights ... with the permission granted by an archaeological officer in writing" | https://asi.nic.in/HQ/faq/ | 30 Nov 2026 |
 | Mexico City to Delhi | no nonstop flight | airline schedules (verify before stating) | Nov 2026 |
 
 ## Not confirmed — do not state as fact
+
+- The hour fog clears at the Taj Mahal: no source found. Say "can take until mid-morning or later", never a fixed hour.
 
 - "A ticket is valid for 3 hours": seen on third-party pages; not confirmed on an official page.
   Write it only as "commonly enforced" with that caveat, or leave it out, until the owner or an

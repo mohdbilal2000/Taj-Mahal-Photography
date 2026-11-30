@@ -490,18 +490,18 @@ export const SOURCES: Record<string, Source[]> = {
   "taj-mahal-photoshoot-in-winter-fog-tips": [
     {
       "label": "timeanddate: sunrise and sunset in Agra",
-      "url": "https://www.timeanddate.com/astronomy/india/agra",
-      "note": "Daily sunrise and sunset times for Agra; sunrise is about 7 a.m. in winter"
+      "url": "https://www.timeanddate.com/sun/india/agra",
+      "note": "Sunrise and sunset times for Agra by month: sunrise about 6:50 to 7:10 a.m. and sunset about 5:23 to 5:58 p.m. in December and January"
     },
     {
       "label": "All India Radio: IMD dense fog forecast",
       "url": "https://www.newsonair.gov.in/dense-fog-to-grip-north-india-cold-wave-conditions-to-persist-says-imd",
-      "note": "IMD forecast of dense fog over Uttar Pradesh and north India in winter"
+      "note": "IMD forecast of dense to very dense fog over Delhi, Punjab, Haryana, Chandigarh and Uttar Pradesh"
     },
     {
       "label": "Incredible India: Taj Mahal",
       "url": "https://www.incredibleindia.gov.in/en/uttar-pradesh/agra/taj-mahal",
-      "note": "Taj Mahal visiting hours (from about 30 minutes before sunrise) and Friday closure"
+      "note": "Opening time 30 minutes before sunrise; closed on Fridays"
     }
   ],
   "why-not-hire-a-random-photographer-at-the-taj-mahal": [

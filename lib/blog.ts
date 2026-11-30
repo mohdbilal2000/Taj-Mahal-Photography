@@ -1814,7 +1814,7 @@ const CORE_POSTS: BlogPost[] = [
     excerpt:
       'In December and January the sun rises around 7 and the fog is thickest before it. What that means for your start time, your outfit and a plan for a foggy morning.',
     answer:
-      'For a Taj Mahal photoshoot in December or January, start no earlier than about 7 a.m. Sunrise in Agra is around 7:00 to 7:10 in those months and the gates open roughly 30 minutes before it, so an earlier start means working in the dark through the thickest fog. Book a flexible window of two to three hours, wear colour rather than white, and keep a spare morning in your plans, because Agra fog is unpredictable and no source we found gives a reliable hour when it clears.',
+      'For a Taj Mahal photoshoot in December or January, start no earlier than about 7 a.m. Sunrise in Agra is between about 6:50 and 7:10 a.m. across those months and the gates open about 30 minutes before it, so an earlier start means working in the dark, often in fog. Book a flexible window of two to three hours, wear colour rather than white, and keep a spare morning in your plans, because Agra fog is unpredictable and no source we found gives a reliable hour when it clears.',
     published: '2026-11-30',
     updated: '2026-11-30',
     readingMinutes: 7,
@@ -1833,25 +1833,25 @@ const CORE_POSTS: BlogPost[] = [
       {
         heading: 'What winter gives you, in numbers',
         body: [
-          'Winter is the main travel season for the Taj Mahal, and it is also fog season. The figures below are for Agra; sunrise changes by a few minutes depending on the source you use, so treat them as approximate and check the date of your trip.',
+          'Winter is a popular time to visit the Taj Mahal, and it is also fog season. The figures below are for Agra; sunrise changes by a few minutes depending on the source you use, so treat them as approximate and check the date of your trip.',
         ],
         table: {
           head: ['What', 'December and January'],
           rows: [
-            ['Sunrise in Agra', 'About 7:00 to 7:10 a.m. (the latest sunrise of the year falls in mid-January)'],
-            ['Taj Mahal opens', 'About 30 minutes before sunrise, so around 6:30 to 6:40 a.m.'],
-            ['Sunset in Agra', 'About 5:25 to 5:45 p.m., the earliest of the year in early December'],
+            ['Sunrise in Agra', 'About 6:50 a.m. in early December to about 7:09 a.m. in mid-January (the latest sunrise of the year is around 12 January)'],
+            ['Taj Mahal opens', 'About 30 minutes before sunrise, so roughly 6:20 to 6:40 a.m.'],
+            ['Sunset in Agra', 'About 5:23 p.m. in early December (the earliest of the year) to about 5:58 p.m. at the end of January'],
             ['Closed day', 'Every Friday'],
-            ['Fog', 'Often present in the early morning hours; the monument can disappear completely'],
+            ['Fog', 'Common on winter mornings (the IMD forecasts dense fog over Uttar Pradesh on many winter days); the monument can disappear completely'],
           ],
         },
       },
       {
         heading: 'Why we start winter sessions after 7 a.m.',
         body: [
-          'In summer you start before sunrise, because the first light is the best and the only comfortable hour. In December and January the reasoning flips. The gates open before sunrise, but at 6:30 it is dark, the fog is at its heaviest, and there is nothing yet for the camera to work with. A photographer standing you in front of a monument you cannot see is spending your time.',
-          'So our winter rule is simple: the session does not start earlier than about 7 a.m., and sits inside a window rather than at a fixed minute. By 7 there is real light. If the air is clear you have the best of the morning. If it is not, you have the whole next hour or two for the fog to thin, which in the guides we read usually means somewhere between nine and ten, and sometimes later.',
-          'To be straight about the evidence: this is our judgement, not an official rule. The Indian Meteorological Department describes dense fog over Uttar Pradesh in the winter early-morning hours, and travel guides agree it often clears by mid-morning, but we found no source that gives a dependable hour. That is the reason for a flexible window.',
+          'In summer you start before sunrise, because the first light is the best and the only comfortable hour. In December and January the reasoning flips. The gates open before sunrise, but at 6:30 it is still dark and fog is common, and there is nothing yet for the camera to work with. A photographer standing you in front of a monument you cannot see is spending your time.',
+          'So our winter rule is simple: the session does not start earlier than about 7 a.m., and sits inside a window rather than at a fixed minute. By 7 there is real light. If the air is clear you have the best of the morning. If it is not, you have the whole next hour or two for the fog to thin, which can take until mid-morning or later.',
+          'To be straight about the evidence: this is our judgement, not an official rule. The Indian Meteorological Department forecasts dense fog over Uttar Pradesh on many winter days, and we found no source that gives a dependable hour for it to clear. That is the reason for a flexible window.',
         ],
       },
       {
@@ -1885,7 +1885,7 @@ const CORE_POSTS: BlogPost[] = [
         heading: 'Before you book',
         list: [
           'The Taj Mahal is closed on Fridays. Do not plan a session for that day.',
-          'Book as early as you can for late December and January; they are among the busiest weeks of the year.',
+          'Book as early as you can for winter dates, so you have time to choose a spare morning.',
           'Ask whether the photographer holds the permit for professional equipment and whether the start time is flexible in winter.',
           'Keep a spare morning if your itinerary allows it.',
         ],
@@ -1895,7 +1895,7 @@ const CORE_POSTS: BlogPost[] = [
       {
         question: 'What time should I start a Taj Mahal photoshoot in winter?',
         answer:
-          'No earlier than about 7 a.m. Sunrise in Agra is around 7:00 to 7:10 in December and January and the gates open about 30 minutes before it, so a start before 7 is in the dark and in the thickest fog. We schedule winter sessions in a flexible window from about 7 a.m.',
+          'No earlier than about 7 a.m. Sunrise in Agra is between about 6:50 and 7:10 in December and January and the gates open about 30 minutes before it, so a start before 7 is in the dark, often in fog. We schedule winter sessions in a flexible window from about 7 a.m.',
       },
       {
         question: 'Can I still get good photos at the Taj Mahal in fog?',
@@ -1905,7 +1905,7 @@ const CORE_POSTS: BlogPost[] = [
       {
         question: 'When does the fog clear at the Taj Mahal?',
         answer:
-          'There is no reliable hour. Travel guides commonly say mid-morning, around nine to ten, and sometimes later. That is why we plan a window of two to three hours rather than a single minute.',
+          'There is no reliable hour, and we found no source that gives one. It can take until mid-morning or later, which is why we plan a window of two to three hours rather than a single minute.',
       },
       {
         question: 'What colour should I wear for a winter photoshoot at the Taj Mahal?',
@@ -1933,7 +1933,7 @@ const CORE_POSTS: BlogPost[] = [
     excerpt:
       'You have one morning at the Taj Mahal. What can go wrong when the photographer is just whoever approaches you or the cheapest listing, and what a professional does differently.',
     answer:
-      'You get one morning at the Taj Mahal, so the person with the camera matters. The official Taj Mahal site advises visitors to hire "approved guides & photographers who exhibit their identity cards", and tripods, stands and lights need permission. A photographer who has not arranged that can be stopped at the gate with their equipment, and the usual failures after that are a rushed session, extra charges and photographs that arrive late or not at all. This is not a claim that every local photographer is poor. It is a reason to check one before you pay.',
+      'You get one morning at the Taj Mahal, so the person with the camera matters. The official Taj Mahal site advises visitors to hire "approved guides & photographers who exhibit their identity cards", lists tripods as prohibited, and says stands and extra lights need written permission from an archaeological officer. A photographer who has not arranged that may be refused entry with their equipment, and the usual failures after that are a rushed session, extra charges and photographs that arrive late or not at all. This is not a claim that every local photographer is poor. It is a reason to check one before you pay.',
     published: '2026-11-30',
     updated: '2026-11-30',
     readingMinutes: 6,
@@ -1958,7 +1958,7 @@ const CORE_POSTS: BlogPost[] = [
       {
         heading: 'What can go wrong',
         list: [
-          'Equipment is refused at the gate. The official visitor page lists tripods as prohibited and the ASI says stands and extra lights need written permission. A photographer without it can arrive and find the tripod and lights stay in the cloakroom.',
+          'Equipment may not be allowed in. The official visitor page lists tripods as prohibited and the ASI says stands and extra lights need written permission. Without that permission the tripod and lights may not be allowed in.',
           'No identity card. The Taj Mahal site advises hiring approved photographers who show identity cards. Without one you are relying on the person’s word.',
           'A rushed session. Someone fitting you in between other jobs does not give you time to relax, and relaxed people photograph better.',
           'Costs that appear later: a price per photo, a fee for the edited files, or a fee for the originals.',
@@ -1980,7 +1980,7 @@ const CORE_POSTS: BlogPost[] = [
       {
         heading: 'The rules that apply to everybody',
         body: [
-          'A permit does not change two rules. Photography is prohibited inside the main mausoleum, and drones are strictly prohibited in and around the Taj Mahal. Anyone who offers either is offering something that cannot legally be delivered.',
+          'A permit does not change two rules. Photography is prohibited inside the main mausoleum, and drones are strictly prohibited in and around the Taj Mahal. Anyone who promises either is promising something the Taj Mahal rules do not allow.',
           'You also do not need a professional for a few photographs. A phone or a single small camera is fine. A professional matters when you want a proper session with the right equipment, the right light and enough time.',
         ],
       },
