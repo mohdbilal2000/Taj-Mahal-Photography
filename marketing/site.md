@@ -89,7 +89,7 @@ engines: `node scripts/indexnow.mjs /path /path`.
 
 The scheduled runs read this section first.
 
-- **Autopilot: ON** (change to OFF and every scheduled run stops at once, doing nothing)
+- **Autopilot: OFF** (owner asked to stop the scheduled runs on 30 Nov 2026; the three scheduled tasks are also disabled. Change back to ON to restart)
 - **New guides published without asking:** at most 1 per week, and only when the fact-checker passes
   it. Otherwise it is saved in `marketing/drafts/` for the owner.
 - **Existing guides refreshed without asking:** at most 2 per week (facts, dates, a missing answer).
