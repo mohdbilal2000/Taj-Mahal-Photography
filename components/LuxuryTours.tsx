@@ -43,7 +43,7 @@ const tours = [
     route: 'Delhi / NCR → Agra → Delhi / NCR',
     vehicle: 'Private Force Urbania (Luxury Coach)',
     icon: Bus,
-    image: '/photos/gallery/13.jpg',
+    image: '/photos/gallery/41.jpg',
     description:
       'The same luxury sunrise experience scaled up for larger families and groups. Travel from Delhi/NCR to Agra in a private Force Urbania coach with reclining seats, government-licensed guide and photographer, monument tickets, a private golf cart, and skip-the-line security assistance.',
     aiSnippet:

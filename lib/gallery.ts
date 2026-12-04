@@ -25,7 +25,7 @@ export const GALLERY: GalleryImage[] = [
   { src: '/photos/gallery/05.jpg', alt: 'A couple photographed on the lawns with the Taj Mahal behind them', planId: 'pre-wedding', place: 'Taj Mahal, south lawns', feature: true },
   { src: '/photos/gallery/11.jpg', alt: 'A couple silhouetted in the great gateway arch, reflected in the water below', planId: 'pre-wedding', place: 'The great gate', portrait: true },
   { src: '/photos/gallery/16.jpg', alt: 'A guest in a red saree beside the reflecting pool at the Taj Mahal', planId: 'sunrise', place: 'The reflecting pool', portrait: true },
-  { src: '/photos/gallery/13.jpg', alt: 'International guests with their licensed guide in the Taj Mahal gardens', planId: 'guided-photo-tour-small', place: 'Taj Mahal gardens' },
+  { src: '/photos/gallery/41.jpg', alt: 'A couple in purple outfits with their ASI-approved photographer, who wears his identity card, in front of the Taj Mahal', planId: 'guided-photo-tour-small', place: 'Taj Mahal gardens' },
   { src: '/photos/gallery/04.jpg', alt: 'A couple in the red sandstone colonnade at Agra Fort', planId: 'taj-agra-fort', place: 'Agra Fort colonnade', feature: true },
   { src: '/photos/gallery/07.jpg', alt: 'A couple in traditional dress photographed in front of the Taj Mahal', planId: 'pre-wedding', place: 'Central walkway' },
   { src: '/photos/gallery/01.jpg', alt: 'A group of guests in saris walking together at the monument', planId: 'guided-photo-tour-large', place: 'The terrace' },

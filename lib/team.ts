@@ -60,8 +60,8 @@ export const TEAM: TeamMember[] = [
       issuer: 'Ministry of Tourism, Government of India',
       issuerUrl: 'https://tourism.gov.in/',
     },
-    image: '/photos/gallery/13.jpg',
-    imageAlt: 'Danish Iqbal photographing guests in the Taj Mahal gardens',
+    image: '/photos/gallery/41.jpg',
+    imageAlt: 'Danish Iqbal with two guests in front of the Taj Mahal, wearing his ASI-approved photographer identity card',
     sameAs: [SITE.instagram, SITE.googleBusiness],
   },
   {

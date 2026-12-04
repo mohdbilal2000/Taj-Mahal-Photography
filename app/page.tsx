@@ -60,7 +60,7 @@ const urbaniaTour = luxuryTourSchema({
   description:
     'Same-day private sunrise tour from Delhi/NCR to Agra in a Force Urbania luxury coach for larger families and groups of up to 13 guests. Includes a Ministry of Tourism licensed guide and photographer, Taj Mahal and Agra Fort tickets, a private golf cart inside the Taj complex, and a security escort to skip the line.',
   price: usdOf('sunrise-luxury-urbania'),
-  image: '/photos/gallery/13.jpg',
+  image: '/photos/gallery/41.jpg',
   vehicle: 'urbania',
   audience: 'Families and groups up to 13 guests',
 });

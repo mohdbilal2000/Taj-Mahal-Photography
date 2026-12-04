@@ -488,8 +488,8 @@ export const WORLD_POSTS: BlogPost[] = [
       'Seven places across Britain that reward early starts and patience, from Skye to the Dorset coast, with the weather rules every UK photographer learns.',
     answer:
       'The UK’s best photography locations are weather-led: Skye’s Old Man of Storr and Fairy Pools, Glencoe in the Highlands, the Lake District’s Buttermere, Dorset’s Durdle Door, Northumberland’s Bamburgh Castle, the Peak District’s Mam Tor and London at dawn. Go at sunrise, check tide and weather the night before, and be ready to wait: British light changes in minutes.',
-    image: '/photos/gallery/13.jpg',
-    imageAlt: 'International guests with their guide in the Taj Mahal gardens',
+    image: '/photos/gallery/41.jpg',
+    imageAlt: 'A couple with their ASI-approved photographer in front of the Taj Mahal',
     keywords: [
       'best photography locations uk',
       'best places to photograph in britain',
@@ -658,8 +658,8 @@ export const WORLD_POSTS: BlogPost[] = [
     published: DATE,
     updated: DATE,
     readingMinutes: 8,
-    image: '/photos/gallery/13.jpg',
-    imageAlt: 'International guests with their licensed guide in the Taj Mahal gardens after arriving from abroad',
+    image: '/photos/gallery/41.jpg',
+    imageAlt: 'A couple with their ASI-approved photographer in front of the Taj Mahal, after arriving from abroad',
     category: 'India from abroad',
     keywords: [
       'photography trip to india from usa',

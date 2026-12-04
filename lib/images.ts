@@ -15,7 +15,7 @@ export const PLAN_IMAGES: Record<string, string> = {
   'pre-wedding': '/photos/pre-wedding.jpg',
   'romantic-couple-shoot': '/photos/romantic-couple-shoot.jpg',
   'solo-photoshoot': '/photos/solo-photoshoot.jpg',
-  'guided-photo-tour-small': '/photos/guided-photo-tour-small.jpg',
+  'guided-photo-tour-small': '/photos/gallery/41.jpg',
   'guided-photo-tour-large': '/photos/guided-photo-tour-large.jpg',
   'transport-guide': '/photos/transport-guide.jpg',
   'taj-agra-fort': '/photos/taj-agra-fort.jpg',

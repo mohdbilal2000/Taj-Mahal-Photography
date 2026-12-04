@@ -1290,8 +1290,8 @@ const CORE_POSTS: BlogPost[] = [
     published: '2026-06-20',
     updated: '2026-10-23',
     readingMinutes: 8,
-    image: '/photos/gallery/13.jpg',
-    imageAlt: 'International guests with their licensed guide in the Taj Mahal gardens',
+    image: '/photos/gallery/41.jpg',
+    imageAlt: 'A couple with their ASI-approved photographer in front of the Taj Mahal',
     category: 'Planning',
     keywords: [
       'golden triangle itinerary',
@@ -1707,8 +1707,8 @@ const CORE_POSTS: BlogPost[] = [
     published: '2026-11-30',
     updated: '2026-11-30',
     readingMinutes: 6,
-    image: '/photos/gallery/13.jpg',
-    imageAlt: 'A photographer working with guests in the Taj Mahal gardens',
+    image: '/photos/gallery/41.jpg',
+    imageAlt: 'An ASI-approved photographer, with his identity card visible, standing with two guests in front of the Taj Mahal',
     category: 'Rules & permits',
     keywords: [
       'licensed photographer taj mahal',

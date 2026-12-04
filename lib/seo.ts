@@ -351,7 +351,7 @@ export function personSchema() {
     description:
       'Lead photographer at Taj Mahal Photography in Agra. Holds the Ministry of Tourism permit that allows professional camera equipment inside the Taj Mahal, and photographs the sunrise, couple, pre-wedding and group sessions personally.',
     url: `${SITE.url}/team/danish-iqbal`,
-    image: `${SITE.url}/photos/gallery/13.jpg`,
+    image: `${SITE.url}/photos/gallery/41.jpg`,
     telephone: SITE.phone,
     email: SITE.email,
     knowsLanguage: ['en', 'hi', 'ur'],
