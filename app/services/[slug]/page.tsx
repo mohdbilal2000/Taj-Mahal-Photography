@@ -294,7 +294,7 @@ const RAW_SERVICES_DATA: Record<string, ServiceData> = {
     title: 'Taj Mahal Sunrise Luxury Tour (Private Innova) | Delhi to Agra Same Day',
     description: 'A same-day private sunrise tour from Delhi/NCR to Agra in a Toyota Innova — guide, photographer, monument tickets and golf cart all included.',
     quickAnswer:
-      'A same-day private sunrise tour from Delhi/NCR to Agra in a Toyota Innova for couples and small families (up to 6 guests). Starting from {usd:sunrise-luxury-innova} USD — exact quote confirmed on WhatsApp. Includes a Ministry of Tourism licensed guide and photographer, Taj Mahal and Agra Fort monument tickets, a private golf cart inside the Taj Mahal complex, and a security escort that skips the entry line. Pickup at ~2:30 AM, drop in Delhi by ~7-8 PM.',
+      'A same-day private sunrise tour from Delhi/NCR to Agra in a Toyota Innova for couples and small families (up to 6 guests). Starting from {usd:sunrise-luxury-innova} USD per person — exact quote confirmed on WhatsApp. Includes a Ministry of Tourism licensed guide and photographer, Taj Mahal and Agra Fort monument tickets, a private golf cart inside the Taj Mahal complex, and a security escort that skips the entry line. Pickup at ~2:30 AM, drop in Delhi by ~7-8 PM.',
     longDescription:
       'Leave your Delhi/NCR hotel before dawn and watch the first light hit the Taj Mahal a few hours later — all from the comfort of a private Toyota Innova driven by a professional chauffeur. Our team handles every detail of the day: a Ministry of Tourism licensed guide narrates the history of Shah Jahan and Mumtaz Mahal, a licensed photographer captures your family at the iconic sunrise vantage points, and a private golf cart whisks you from the gate to the mausoleum inside the Taj Mahal complex. A security escort moves you past the queue at both the Taj Mahal and Agra Fort. Monument tickets are included, so the price you see is the price you pay. Pickup and drop are available across Delhi, Noida, Gurugram, Ghaziabad and Faridabad.',
     features: [
@@ -322,10 +322,10 @@ const RAW_SERVICES_DATA: Record<string, ServiceData> = {
       { time: '07:00–08:00 PM', title: 'Hotel drop in Delhi/NCR', detail: 'Comfortable evening drop at your starting hotel.' },
     ],
     faqs: [
-      { question: 'How much does the Sunrise Luxury Tour from Delhi cost?', answer: 'The Sunrise Luxury Tour in a private Toyota Innova starts from {usd:sunrise-luxury-innova} USD for up to 6 guests; the exact quote is confirmed on WhatsApp before you book. Includes vehicle, guide, photographer, Taj Mahal and Agra Fort tickets, golf cart inside the Taj complex, and security escort to skip the line.' },
+      { question: 'How much does the Sunrise Luxury Tour from Delhi cost?', answer: 'The Sunrise Luxury Tour in a private Toyota Innova starts from {usd:sunrise-luxury-innova} USD per person for up to 6 guests; the exact quote is confirmed on WhatsApp before you book. Includes vehicle, guide, photographer, Taj Mahal and Agra Fort tickets, golf cart inside the Taj complex, and security escort to skip the line.' },
       { question: 'What time does the tour pick up from Delhi?', answer: 'Pickup is around 2:30 AM from your hotel in Delhi/NCR (Delhi, Noida, Gurugram, Ghaziabad or Faridabad). The drive to Agra on the Yamuna Expressway takes about 3 to 3.5 hours, so you arrive in time for sunrise at the Taj Mahal.' },
-      { question: 'Are Taj Mahal entry tickets included?', answer: 'Yes. The price includes monument tickets for both the Taj Mahal and Agra Fort, and the confirmed WhatsApp quote (starting from {usd:sunrise-luxury-innova}) is the all-in price for up to 6 guests.' },
-      { question: 'How many people fit in the Innova?', answer: 'The Toyota Innova seats up to 6 guests comfortably. For larger families or groups, choose the Sunrise Luxury Urbania (from {usd:sunrise-luxury-urbania}) which carries up to 13 guests.' },
+      { question: 'Are Taj Mahal entry tickets included?', answer: 'Yes. The price includes monument tickets for both the Taj Mahal and Agra Fort, and the confirmed WhatsApp quote (starting from {usd:sunrise-luxury-innova} per person) is the all-in price per person, and every trip is custom.' },
+      { question: 'How many people fit in the Innova?', answer: 'The Toyota Innova seats up to 6 guests comfortably. For larger families or groups, choose the Sunrise Luxury Urbania (from {usd:sunrise-luxury-urbania} per person) which carries up to 13 guests.' },
       { question: 'Is there a security escort?', answer: 'Yes. We are accompanied by a security escort who allows our group to bypass the regular ticket queue at both the Taj Mahal east gate and Agra Fort.' },
       { question: 'Is the Taj Mahal open on Fridays?', answer: 'No — the Taj Mahal is closed every Friday for prayers. We schedule the sunrise tour for any other day of the week.' },
     ],
@@ -334,7 +334,7 @@ const RAW_SERVICES_DATA: Record<string, ServiceData> = {
     title: 'Taj Mahal Sunrise Luxury Urbania Tour | Delhi to Agra for Groups',
     description: 'Our flagship same-day sunrise tour from Delhi/NCR to Agra in a private Force Urbania luxury coach for larger families and groups.',
     quickAnswer:
-      'A same-day private sunrise tour from Delhi/NCR to Agra in a Force Urbania luxury coach for larger families and groups (up to 13 guests). Starting from {usd:sunrise-luxury-urbania} USD — exact quote confirmed on WhatsApp. Includes a Ministry of Tourism licensed guide and photographer, Taj Mahal and Agra Fort tickets, a private golf cart inside the Taj Mahal complex, and a security escort to skip the entry line. Reclining seats, A/C and Wi-Fi onboard.',
+      'A same-day private sunrise tour from Delhi/NCR to Agra in a Force Urbania luxury coach for larger families and groups (up to 13 guests). Starting from {usd:sunrise-luxury-urbania} USD per person — exact quote confirmed on WhatsApp. Includes a Ministry of Tourism licensed guide and photographer, Taj Mahal and Agra Fort tickets, a private golf cart inside the Taj Mahal complex, and a security escort to skip the entry line. Reclining seats, A/C and Wi-Fi onboard.',
     longDescription:
       'Built for larger families and travel groups, the Sunrise Luxury Urbania tour takes up to 13 guests from Delhi/NCR to Agra and back in a single day in a private Force Urbania — a premium luxury coach with reclining seats, climate control and Wi-Fi. The structure of the day mirrors our private Innova tour: a sunrise arrival at the Taj Mahal east gate, a private golf cart inside the complex, a Ministry of Tourism licensed guide for the historical narration, a licensed photographer to document the visit, monument tickets to both the Taj Mahal and Agra Fort, and a security escort that lets everyone skip the queue. Because the coach has the capacity, families travelling together no longer need to split across multiple vehicles. Pickup and drop are available across Delhi, Noida, Gurugram, Ghaziabad and Faridabad.',
     features: [
@@ -363,11 +363,72 @@ const RAW_SERVICES_DATA: Record<string, ServiceData> = {
       { time: '07:00–08:00 PM', title: 'Hotel drop in Delhi/NCR', detail: 'Group drop at your starting hotel.' },
     ],
     faqs: [
-      { question: 'How much does the Sunrise Luxury Urbania tour cost?', answer: 'The Sunrise Luxury Urbania tour from Delhi/NCR to Agra starts from {usd:sunrise-luxury-urbania} USD for up to 13 guests in a private Force Urbania luxury coach; the exact quote is confirmed on WhatsApp before you book.' },
+      { question: 'How much does the Sunrise Luxury Urbania tour cost?', answer: 'The Sunrise Luxury Urbania tour from Delhi/NCR to Agra starts from {usd:sunrise-luxury-urbania} USD per person for up to 13 guests in a private Force Urbania luxury coach; the exact quote is confirmed on WhatsApp before you book.' },
       { question: 'Why choose the Urbania over the Innova?', answer: 'The Force Urbania seats up to 13 guests in reclining seats with A/C and Wi-Fi, so larger families and friend groups stay together in one vehicle instead of splitting across multiple Innovas. The inclusions (guide, photographer, golf cart, tickets, security escort) are identical.' },
-      { question: 'How many people can the Urbania carry?', answer: 'Up to 13 guests. For couples or families under 6 guests, the Sunrise Luxury Tour in a private Toyota Innova (from {usd:sunrise-luxury-innova}) is the better fit.' },
-      { question: 'Are tickets included in the price?', answer: 'Yes. Taj Mahal and Agra Fort monument tickets are included in the confirmed quote, which starts from {usd:sunrise-luxury-urbania} USD.' },
+      { question: 'How many people can the Urbania carry?', answer: 'Up to 13 guests. For couples or families under 6 guests, the Sunrise Luxury Tour in a private Toyota Innova (from {usd:sunrise-luxury-innova} per person) is the better fit.' },
+      { question: 'Are tickets included in the price?', answer: 'Yes. Taj Mahal and Agra Fort monument tickets are included in the confirmed quote, which starts from {usd:sunrise-luxury-urbania} USD per person.' },
       { question: 'Where does the tour pick up from?', answer: 'We pick up from any hotel in Delhi, Noida, Gurugram, Ghaziabad or Faridabad. Pickup is around 2:30 AM to reach the Taj Mahal for sunrise.' },
+    ],
+  },
+  'winter-fog-photoshoot': {
+    title: 'Winter Taj Mahal Photoshoot with Guide (10 AM Start, December–January)',
+    description: 'The Taj Mahal Sunrise Photoshoot moved to 10 a.m. for December and January, with a licensed guide included, because fog often hides the monument early in the morning.',
+    metaDescription: fillRates('Taj Mahal winter photoshoot starting at 10 a.m. in December and January, with a licensed guide included: {usd:winter-fog-photoshoot}, 120+ photos, 3 to 5 reels and the photography permit.'),
+    quickAnswer:
+      'A Taj Mahal photoshoot for December and January that starts at 10 a.m. instead of sunrise, after the early-morning fog has had time to thin, with a licensed guide included. {usd:winter-fog-photoshoot} USD for a 1.5 to 2 hour photo session with 120+ photos and 3 to 5 reels, the official photography permit and a licensed guide for your day in Agra. Available in December and January only. Monument entry tickets are not included.',
+    longDescription:
+      'In December and January fog often hides the Taj Mahal in the early morning, and no source gives a dependable hour for it to clear. So for those two months we offer the Sunrise Photoshoot with a later start: 10 a.m., not sunrise. It is the same session, with 120+ photos and 3 to 5 reels, and a licensed guide is included for your day in Agra. Inside the Taj Mahal a guide is not permitted alongside a photographer, so there your photographer takes you through, and the guide is with you before and after and at the other places you visit. A later start gives the fog more time to thin but cannot promise it will; if it lingers we work with it, as our winter guide explains. The Taj Mahal is closed every Friday.',
+    features: ['10 a.m. start, December and January only', '1.5 to 2 hour photo session', '120+ photos', '3 to 5 reels (solo / couple / family)', 'Licensed guide included for your day in Agra', 'Official photography permit included', 'Delivery within 48 to 72 hours'],
+    price: usdOf('winter-fog-photoshoot'),
+    duration: '10 AM start · December and January only',
+    bestFor: 'Visitors in December or January who want a guide with them and a later, easier start than sunrise',
+    faqs: [
+      { question: 'Why does this tour start at 10 a.m.?', answer: 'In December and January fog often hides the Taj Mahal in the early morning. Starting at 10 a.m. gives the fog more time to thin. No one can promise when it clears, so if it lingers we plan the session around it.' },
+      { question: 'What is the difference from the Sunrise Photoshoot?', answer: 'The session is the same: 120+ photos and 3 to 5 reels. This version starts at 10 a.m. and includes a licensed guide for your day in Agra, which is why it costs {usd:winter-fog-photoshoot}.' },
+      { question: 'Is the guide with us inside the Taj Mahal?', answer: 'No. Inside the Taj Mahal a guide is not permitted alongside a photographer, so your photographer takes you through. The guide is with you before and after and at the other places you visit in Agra.' },
+      { question: 'Can I book it outside December and January?', answer: 'This 10 a.m. version is for December and January. For other months the Sunrise Photoshoot is the better fit; message us on WhatsApp if you are unsure.' },
+      { question: 'Are monument tickets included?', answer: 'No. Taj Mahal entry tickets are bought separately. Tell us if you would like help arranging them.' },
+    ],
+  },
+  'golden-triangle-tour': {
+    title: 'Golden Triangle Tour: Delhi, Agra and Jaipur with Guide, Photographer and Hotels',
+    description: 'A custom Golden Triangle tour of Delhi, Agra and Jaipur with a private car, licensed guide, photographer and hotels, planned around you.',
+    metaDescription: fillRates('Custom Golden Triangle tour of Delhi, Agra and Jaipur from {usd:golden-triangle-tour}: private car, licensed guide, photographer and hotels, planned around you.'),
+    quickAnswer:
+      'A custom Golden Triangle tour of Delhi, Agra and Jaipur with a private car, a licensed guide, a photographer and hotels, all arranged by us. Starting from {usd:golden-triangle-tour} USD. The final price depends on the number of days, the hotels, the car and the extras you choose, and we confirm an exact quote on WhatsApp before you pay anything.',
+    longDescription:
+      'The Golden Triangle is the classic first route through India: Delhi, Agra and Jaipur. We arrange the whole of it as one package: a private car with a driver, a licensed guide, a photographer in Agra, Delhi and Jaipur, and the hotels. Nothing is fixed. A short, simple trip and a long, luxurious one are both ordinary for us, so the price starts low and rises with the days, the hotels and what you add. The drive from Delhi to Agra on the Yamuna Expressway takes about three to three and a half hours, and from Agra to Jaipur is about 240 kilometres, four to five hours by road. Tell us your dates and what matters most and we plan the rest. The Taj Mahal is closed every Friday, so we build the route around that.',
+    features: ['Fully custom: days, hotels, car and extras set around you', 'Private car with a driver', 'Licensed guide', 'Photographer in Agra, Delhi and Jaipur', 'Hotels arranged by us, from simple to luxury', 'A Taj Mahal sunrise photoshoot can be added', 'Optional tanga ride (charged extra)'],
+    price: usdOf('golden-triangle-tour'),
+    fromPrice: true,
+    duration: 'Custom · Multi-day',
+    bestFor: 'First-time visitors to India, honeymooners and families who want one team to arrange the whole route',
+    faqs: [
+      { question: 'How much does the Golden Triangle tour cost?', answer: 'It starts from {usd:golden-triangle-tour} USD and the final price depends on the number of days, the hotels, the car and the extras. We confirm an exact quote on WhatsApp before you pay anything.' },
+      { question: 'What is included?', answer: 'You choose. We can include a private car with a driver, a licensed guide, a photographer in Agra, Delhi and Jaipur, and hotels. Tell us what you want in the quote and we price exactly that.' },
+      { question: 'How many days does it take?', answer: 'It is your decision. Delhi to Agra is about three to three and a half hours by road and Agra to Jaipur about four to five hours, so tell us how many days you have and we plan around them.' },
+      { question: 'Can you add a Taj Mahal sunrise photoshoot?', answer: 'Yes. A sunrise photoshoot at the Taj Mahal can be part of the trip. The Taj Mahal is closed on Fridays, so we plan the day around that.' },
+      { question: 'Are the hotels included?', answer: 'We arrange them for you, at the level you choose, and they are part of the quote.' },
+    ],
+  },
+  'last-minute-golden-triangle': {
+    title: 'Last-Minute Golden Triangle Tour: Delhi, Agra and Jaipur from Tomorrow',
+    description: 'The custom Golden Triangle tour arranged at short notice, from tomorrow and sometimes even the same day, subject to availability.',
+    metaDescription: fillRates('Last-minute Golden Triangle tour of Delhi, Agra and Jaipur from {usd:last-minute-golden-triangle}: private car, guide, photographer and hotels, often arranged for tomorrow.'),
+    quickAnswer:
+      'A last-minute Golden Triangle tour of Delhi, Agra and Jaipur, which we can often arrange for tomorrow and sometimes the same day, subject to availability. It is the same custom package as our Golden Triangle tour: a private car, a licensed guide, a photographer and hotels. Starting from {usd:last-minute-golden-triangle} USD, with an exact quote confirmed on WhatsApp.',
+    longDescription:
+      'Plans change, flights arrive early and trips get added at the last minute. If you need the Golden Triangle at short notice, message us as soon as you know. We can often arrange a private car, a licensed guide, a photographer and hotels for tomorrow, and sometimes for the same day, depending on availability on the dates you need. It is the same custom package as our standard Golden Triangle tour, so the price starts from the same figure and depends on the days, the hotels and the extras. Two things are limited: the Taj Mahal is closed every Friday, and photography permits at the Taj Mahal are limited each day, so tell us early if the photoshoot matters.',
+    features: ['Arranged at short notice, often for tomorrow', 'Sometimes possible the same day, subject to availability', 'Private car with a driver', 'Licensed guide', 'Photographer in Agra, Delhi and Jaipur', 'Hotels arranged by us', 'Exact quote on WhatsApp before you pay'],
+    price: usdOf('last-minute-golden-triangle'),
+    fromPrice: true,
+    duration: 'Custom · Starts tomorrow',
+    bestFor: 'Travellers who need the Golden Triangle arranged at short notice',
+    faqs: [
+      { question: 'How soon can the tour start?', answer: 'Often from tomorrow, and sometimes the same day. It depends on availability on your dates, so message us on WhatsApp as soon as you know and we tell you what is possible.' },
+      { question: 'How much does a last-minute Golden Triangle tour cost?', answer: 'It starts from {usd:last-minute-golden-triangle} USD, the same starting figure as the standard Golden Triangle tour. The final price depends on the days, the hotels and the extras, and we confirm an exact quote before you pay.' },
+      { question: 'Can I still have a Taj Mahal photoshoot?', answer: 'Often yes, but photography permits at the Taj Mahal are limited each day and the monument is closed on Fridays. Tell us early if the photoshoot matters.' },
+      { question: 'What if I only know the dates the day before?', answer: 'Message us anyway. If we cannot arrange everything we say so straight away, so you can make other plans.' },
     ],
   },
 };
@@ -529,7 +590,7 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
                 <div className="mt-12 bg-ink-900 text-white p-6 rounded-sm">
                   <p className="text-xs uppercase tracking-widest text-gold-400 font-bold mb-2">Compare</p>
                   <p className="mb-4 text-sm text-marble-300">
-                    Looking for a different group size? The {service.tourSlug === 'sunrise-luxury-innova' ? fillRates('Sunrise Luxury Urbania (from {usd:sunrise-luxury-urbania})') : fillRates('Sunrise Luxury Tour in a private Innova (from {usd:sunrise-luxury-innova})')} covers the same itinerary {service.tourSlug === 'sunrise-luxury-innova' ? 'in a 13-seat Force Urbania luxury coach for larger groups' : 'in a 6-seat private Toyota Innova for couples and small families'}.
+                    Looking for a different group size? The {service.tourSlug === 'sunrise-luxury-innova' ? fillRates('Sunrise Luxury Urbania (from {usd:sunrise-luxury-urbania} per person)') : fillRates('Sunrise Luxury Tour in a private Innova (from {usd:sunrise-luxury-innova} per person)')} covers the same itinerary {service.tourSlug === 'sunrise-luxury-innova' ? 'in a 13-seat Force Urbania luxury coach for larger groups' : 'in a 6-seat private Toyota Innova for couples and small families'}.
                   </p>
                   <Link
                     href={`/services/${service.tourSlug === 'sunrise-luxury-innova' ? 'sunrise-luxury-urbania' : 'sunrise-luxury-innova'}`}

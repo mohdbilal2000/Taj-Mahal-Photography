@@ -31,7 +31,7 @@ const GROUPS = [
     id: 'photography',
     title: 'Photography sessions',
     blurb: 'A licensed photographer with you throughout, permit included. Inside the Taj Mahal a guide is not permitted alongside a photographer, so these are photography-only.',
-    ids: ['solo-photoshoot', 'sunrise', 'romantic-couple-shoot', 'pre-wedding'],
+    ids: ['solo-photoshoot', 'sunrise', 'winter-fog-photoshoot', 'romantic-couple-shoot', 'pre-wedding'],
   },
   {
     id: 'guide-photo',
@@ -56,6 +56,12 @@ const GROUPS = [
     title: 'Same-day luxury from Delhi',
     blurb: 'Leave Delhi before dawn and be back by evening. Vehicle, guide, photographer, tickets and a golf cart are all included.',
     ids: ['sunrise-luxury-innova', 'sunrise-luxury-urbania'],
+  },
+  {
+    id: 'golden-triangle',
+    title: 'Golden Triangle tours',
+    blurb: 'Delhi, Agra and Jaipur with a private car, licensed guide, photographer and hotels. Every trip is custom, so you tell us what you want and we quote it on WhatsApp.',
+    ids: ['golden-triangle-tour', 'last-minute-golden-triangle'],
   },
 ] as const;
 

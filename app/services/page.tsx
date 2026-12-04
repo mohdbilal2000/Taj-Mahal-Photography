@@ -13,7 +13,7 @@ import { fillRates, usdOf } from '@/lib/rates';
 
 export const metadata: Metadata = {
   title: 'Services & Prices',
-  description: fillRates('Taj Mahal photography from {usd:sunrise}, Agra transport and a licensed guide from {usd:transport-guide}, and same-day Sunrise Luxury Tours from Delhi from {usd:sunrise-luxury-innova}.'),
+  description: fillRates('Taj Mahal photography from {usd:sunrise}, Agra transport and a licensed guide from {usd:transport-guide}, and same-day Sunrise Luxury Tours from Delhi from {usd:sunrise-luxury-innova} per person.'),
   alternates: { canonical: `${SITE.url}/services` },
   openGraph: {
     title: 'Taj Mahal Photography Services | Licensed Photographer',

@@ -126,6 +126,24 @@ export default function sitemap(): MetadataRoute.Sitemap {
       alternates: { languages: { ...serviceAlternates('sunrise-luxury-innova', SITE.url), 'x-default': `${SITE.url}/services/sunrise-luxury-innova` } },
     },
     {
+      url: `${SITE.url}/services/winter-fog-photoshoot`,
+      lastModified: now,
+      changeFrequency: 'monthly',
+      priority: 0.85,
+    },
+    {
+      url: `${SITE.url}/services/golden-triangle-tour`,
+      lastModified: now,
+      changeFrequency: 'monthly',
+      priority: 0.85,
+    },
+    {
+      url: `${SITE.url}/services/last-minute-golden-triangle`,
+      lastModified: now,
+      changeFrequency: 'monthly',
+      priority: 0.85,
+    },
+    {
       url: `${SITE.url}/services/sunrise-luxury-urbania`,
       lastModified: now,
       changeFrequency: 'monthly',

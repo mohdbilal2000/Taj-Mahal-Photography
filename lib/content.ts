@@ -76,7 +76,7 @@ const RAW_FAQS: Faq[] = [
   {
     question: 'How much does a Taj Mahal photoshoot cost?',
     answer:
-      'The Taj Mahal Sunrise Photoshoot is {usd:sunrise} USD for a 1.5–2 hour session with 120+ photos and 3–5 reels; the photographer meets you at your hotel and no transport is included. Couple and Pre-Wedding sessions start from {usd:pre-wedding} with 200+ high-resolution photos, 30 edited photos and a 30-second cinematic video. The Guide + Photo combo is from {usd:guided-photo-tour-small} for 1–5 guests and from {usd:guided-photo-tour-large} for 6–12 guests. Heritage Trail (Taj + Agra Fort) is {usd:taj-agra-fort} and Full Day Agra is {usd:full-day}. The Transport + Guide combo (private car + licensed guide, no photography) is a same-day Agra tour from {usd:transport-guide}. Every package is customisable and a 20% advance confirms the booking, with the balance paid after the tour. Same-day Sunrise Luxury Tours from Delhi start from {usd:sunrise-luxury-innova} (private Innova) and from {usd:sunrise-luxury-urbania} (Force Urbania luxury coach); exact quotes are confirmed on WhatsApp. All photography packages include the official permit; the luxury tours additionally include monument tickets and a private golf cart.',
+      'The Taj Mahal Sunrise Photoshoot is {usd:sunrise} USD for a 1.5–2 hour session with 120+ photos and 3–5 reels; the photographer meets you at your hotel and no transport is included. Couple and Pre-Wedding sessions start from {usd:pre-wedding} with 200+ high-resolution photos, 30 edited photos and a 30-second cinematic video. The Guide + Photo combo is from {usd:guided-photo-tour-small} for 1–5 guests and from {usd:guided-photo-tour-large} for 6–12 guests. Heritage Trail (Taj + Agra Fort) is {usd:taj-agra-fort} and Full Day Agra is {usd:full-day}. The Transport + Guide combo (private car + licensed guide, no photography) is a same-day Agra tour from {usd:transport-guide}. Every package is customisable and a 20% advance confirms the booking, with the balance paid after the tour. Same-day Sunrise Luxury Tours from Delhi start from {usd:sunrise-luxury-innova} per person (private Innova) and from {usd:sunrise-luxury-urbania} per person (Force Urbania luxury coach); exact quotes are confirmed on WhatsApp. All photography packages include the official permit; the luxury tours additionally include monument tickets and a private golf cart.',
   },
   {
     question: 'How do I book a Taj Mahal photographer?',
@@ -101,7 +101,7 @@ const RAW_FAQS: Faq[] = [
   {
     question: 'Can you do a same-day Taj Mahal tour from Delhi?',
     answer:
-      'Yes. Our Sunrise Luxury Tour (from {usd:sunrise-luxury-innova} in a private Toyota Innova for up to 6 guests) and Sunrise Luxury Urbania Tour (from {usd:sunrise-luxury-urbania} in a private Force Urbania luxury coach for up to 13 guests) both depart from Delhi/NCR around 2:30 AM, reach Agra for sunrise at the Taj Mahal, cover the Agra Fort, include monument tickets, a Ministry of Tourism licensed guide and photographer, a private golf cart inside the Taj complex, and a security escort to skip the entry line. Drop-off in Delhi/NCR is around 7–8 PM.',
+      'Yes. Our Sunrise Luxury Tour (from {usd:sunrise-luxury-innova} per person in a private Toyota Innova for up to 6 guests) and Sunrise Luxury Urbania Tour (from {usd:sunrise-luxury-urbania} per person in a private Force Urbania luxury coach for up to 13 guests) both depart from Delhi/NCR around 2:30 AM, reach Agra for sunrise at the Taj Mahal, cover the Agra Fort, include monument tickets, a Ministry of Tourism licensed guide and photographer, a private golf cart inside the Taj complex, and a security escort to skip the entry line. Drop-off in Delhi/NCR is around 7–8 PM.',
   },
   {
     question: 'What is included in the Sunrise Luxury Tour from Delhi?',
@@ -111,7 +111,7 @@ const RAW_FAQS: Faq[] = [
   {
     question: 'How many people can join the Force Urbania luxury tour?',
     answer:
-      'The Force Urbania is a 13-seater luxury coach with reclining seats, A/C and Wi-Fi, so the Sunrise Luxury Urbania tour (from {usd:sunrise-luxury-urbania}) comfortably accommodates families and groups of up to 13 guests.',
+      'The Force Urbania is a 13-seater luxury coach with reclining seats, A/C and Wi-Fi, so the Sunrise Luxury Urbania tour (from {usd:sunrise-luxury-urbania} per person) comfortably accommodates families and groups of up to 13 guests.',
   },
   {
     question: 'How far is Delhi from the Taj Mahal in Agra?',
@@ -131,7 +131,7 @@ const RAW_FAQS: Faq[] = [
   {
     question: 'Are monument entry tickets included in the photography packages?',
     answer:
-      'Monument entry tickets are not included in the standalone photography packages ({usd:guided-photo-tour-small} to {usd:full-day}). They ARE included in both Sunrise Luxury Tours from Delhi (from {usd:sunrise-luxury-innova} and from {usd:sunrise-luxury-urbania}). Foreign-national tickets to the Taj Mahal currently cost ₹1,100 plus ₹200 for the main mausoleum.',
+      'Monument entry tickets are not included in the standalone photography packages ({usd:guided-photo-tour-small} to {usd:full-day}). They ARE included in both Sunrise Luxury Tours from Delhi (both from {usd:sunrise-luxury-innova} per person). Foreign-national tickets to the Taj Mahal currently cost ₹1,100 plus ₹200 for the main mausoleum.',
   },
   {
     question: 'Do you offer pre-wedding photography at the Taj Mahal?',

@@ -22,6 +22,9 @@ export const PLAN_IMAGES: Record<string, string> = {
   'full-day': '/photos/full-day.jpg',
   'sunrise-luxury-innova': '/photos/sunrise-luxury-innova.jpg',
   'sunrise-luxury-urbania': '/photos/sunrise-luxury-urbania.jpg',
+  'winter-fog-photoshoot': '/photos/gallery/16.jpg',
+  'golden-triangle-tour': '/photos/gallery/04.jpg',
+  'last-minute-golden-triangle': '/photos/transport-guide.jpg',
 };
 
 /** Alternate slugs that share a plan's photograph (see PLAN_ALIASES in plans.ts). */

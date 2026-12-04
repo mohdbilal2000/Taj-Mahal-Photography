@@ -634,7 +634,7 @@ const CORE_POSTS: BlogPost[] = [
       {
         question: 'How much does a Delhi to Agra day tour cost?',
         answer:
-          'Our same-day Sunrise Luxury Tour starts from {usd:sunrise-luxury-innova} USD in a private Innova for up to 6 guests, including vehicle, guide, photographer, monument tickets, golf cart and skip-the-line escort.',
+          'Our same-day Sunrise Luxury Tour starts from {usd:sunrise-luxury-innova} USD per person in a private Innova for up to 6 guests, including vehicle, guide, photographer, monument tickets, golf cart and skip-the-line escort.',
       },
       {
         question: 'Can I do a Delhi to Agra day trip on a Friday?',

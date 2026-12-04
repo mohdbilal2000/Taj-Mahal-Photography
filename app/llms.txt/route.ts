@@ -50,8 +50,14 @@ const BODY = `# ${SITE.name}
 
 ## Same-Day Sunrise Luxury Tours from Delhi/NCR
 
-- [Sunrise Luxury Tour (Private Innova) — from {usd:sunrise-luxury-innova}](${SITE.url}/services/sunrise-luxury-innova): Same-day Delhi/NCR ↔ Agra in a private Toyota Innova (up to 6 guests), starting price with the exact quote confirmed on WhatsApp. Covers Taj Mahal and Agra Fort with a Ministry of Tourism licensed guide and photographer, monument tickets, a private golf cart inside the Taj complex, and a security escort that skips the entry line. Ideal for couples and small families.
-- [Sunrise Luxury Urbania Tour — from {usd:sunrise-luxury-urbania}](${SITE.url}/services/sunrise-luxury-urbania): Same-day Delhi/NCR ↔ Agra in a private Force Urbania luxury coach (up to 13 guests) with reclining seats, A/C and Wi-Fi. Same inclusions as the Innova tour — guide, photographer, tickets, golf cart, security escort — sized for larger families and groups.
+- [Sunrise Luxury Tour (Private Innova) — from {usd:sunrise-luxury-innova} per person](${SITE.url}/services/sunrise-luxury-innova): Same-day Delhi/NCR ↔ Agra in a private Toyota Innova (up to 6 guests), starting price with the exact quote confirmed on WhatsApp. Covers Taj Mahal and Agra Fort with a Ministry of Tourism licensed guide and photographer, monument tickets, a private golf cart inside the Taj complex, and a security escort that skips the entry line. Ideal for couples and small families.
+- [Sunrise Luxury Urbania Tour — from {usd:sunrise-luxury-urbania} per person](${SITE.url}/services/sunrise-luxury-urbania): Same-day Delhi/NCR ↔ Agra in a private Force Urbania luxury coach (up to 13 guests) with reclining seats, A/C and Wi-Fi. Same inclusions as the Innova tour — guide, photographer, tickets, golf cart, security escort — sized for larger families and groups.
+
+## Winter and Golden Triangle Tours
+
+- [Winter Photoshoot with Guide, 10 AM start (December and January) — {usd:winter-fog-photoshoot}](${SITE.url}/services/winter-fog-photoshoot): The Sunrise Photoshoot moved to 10 a.m. for fog season, with a licensed guide included.
+- [Golden Triangle Tour (Delhi, Agra, Jaipur) — from {usd:golden-triangle-tour}](${SITE.url}/services/golden-triangle-tour): Custom multi-day tour with a private car, licensed guide, photographer and hotels; the final price depends on days, hotels and extras.
+- [Last-Minute Golden Triangle Tour — from {usd:last-minute-golden-triangle}](${SITE.url}/services/last-minute-golden-triangle): The Golden Triangle arranged at short notice, tomorrow or sometimes the same day, subject to availability.
 
 ## Key Site Pages
 

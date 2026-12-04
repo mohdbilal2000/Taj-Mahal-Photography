@@ -275,18 +275,42 @@
     {
       "id": "sunrise-luxury-innova",
       "name": "Sunrise Luxury Tour · Private Innova",
-      "usd": 650,
+      "usd": 499,
       "fromPrice": true,
       "duration": "Same day from Delhi",
-      "summary": "Delhi ↔ Agra, up to 6 guests, tickets and golf cart included."
+      "summary": "Delhi ↔ Agra, up to 6 guests, tickets and golf cart included. Starting price per person; every trip is custom."
     },
     {
       "id": "sunrise-luxury-urbania",
       "name": "Sunrise Luxury Tour · Urbania Coach",
-      "usd": 899,
+      "usd": 499,
       "fromPrice": true,
       "duration": "Same day from Delhi",
-      "summary": "Delhi ↔ Agra for up to 13 guests, tickets and golf cart included."
+      "summary": "Delhi ↔ Agra for up to 13 guests, tickets and golf cart included. Starting price per person; every trip is custom."
+    },
+    {
+      "id": "winter-fog-photoshoot",
+      "name": "Winter Photoshoot with Guide · 10 AM start (Dec–Jan)",
+      "usd": 149.99,
+      "fromPrice": false,
+      "duration": "10 AM start · December and January only",
+      "summary": "The Sunrise Photoshoot moved to 10 AM for fog season, with a licensed guide included."
+    },
+    {
+      "id": "golden-triangle-tour",
+      "name": "Golden Triangle Tour · Delhi, Agra, Jaipur",
+      "usd": 99,
+      "fromPrice": true,
+      "duration": "Custom · multi-day",
+      "summary": "Private car, licensed guide, photographer and hotels, planned around you."
+    },
+    {
+      "id": "last-minute-golden-triangle",
+      "name": "Last-Minute Golden Triangle Tour",
+      "usd": 99,
+      "fromPrice": true,
+      "duration": "Custom · from tomorrow, sometimes today",
+      "summary": "The Golden Triangle arranged at short notice, subject to availability."
     }
   ],
   "addOns": [
@@ -317,7 +341,10 @@
         "guided-photo-tour-small",
         "guided-photo-tour-large",
         "taj-agra-fort",
-        "full-day"
+        "full-day",
+        "winter-fog-photoshoot",
+        "golden-triangle-tour",
+        "last-minute-golden-triangle"
       ]
     }
   ],
