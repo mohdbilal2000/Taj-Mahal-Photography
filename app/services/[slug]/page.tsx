@@ -314,7 +314,7 @@ const RAW_SERVICES_DATA: Record<string, ServiceData> = {
     audience: 'Couples and families up to 6 guests',
     itinerary: [
       { time: '02:30 AM', title: 'Hotel pickup in Delhi/NCR', detail: 'Private Toyota Innova collects you from your hotel in Delhi, Noida, Gurugram, Ghaziabad or Faridabad.' },
-      { time: '02:45 AM', title: 'Yamuna Expressway to Agra', detail: 'Smooth 3 to 3.5-hour drive on the Yamuna Expressway with a short refreshment stop.' },
+      { time: '02:45 AM', title: 'Yamuna Expressway to Agra', detail: 'Roughly 3.5 to 4 hours on the Yamuna Expressway, depending on traffic, with a short refreshment stop.' },
       { time: '06:00 AM', title: 'Sunrise at the Taj Mahal', detail: 'Skip the line with our security escort. Private golf cart ferries you inside the complex. The licensed photographer captures sunrise portraits.' },
       { time: '09:00 AM', title: 'Breakfast at a heritage hotel', detail: 'Optional breakfast at a heritage hotel in Agra (own account).' },
       { time: '10:30 AM', title: 'Agra Fort tour', detail: 'Licensed guide narrates the Mughal history at the Diwan-i-Khas, Sheesh Mahal and Musamman Burj — the famous balcony view of the Taj Mahal.' },
@@ -323,7 +323,7 @@ const RAW_SERVICES_DATA: Record<string, ServiceData> = {
     ],
     faqs: [
       { question: 'How much does the Sunrise Luxury Tour from Delhi cost?', answer: 'The Sunrise Luxury Tour in a private Toyota Innova starts from {usd:sunrise-luxury-innova} USD per person for up to 6 guests; the exact quote is confirmed on WhatsApp before you book. Includes vehicle, guide, photographer, Taj Mahal and Agra Fort tickets, golf cart inside the Taj complex, and security escort to skip the line.' },
-      { question: 'What time does the tour pick up from Delhi?', answer: 'Pickup is around 2:30 AM from your hotel in Delhi/NCR (Delhi, Noida, Gurugram, Ghaziabad or Faridabad). The drive to Agra on the Yamuna Expressway takes about 3 to 3.5 hours, so you arrive in time for sunrise at the Taj Mahal.' },
+      { question: 'What time does the tour pick up from Delhi?', answer: 'Pickup is around 2:30 AM from your hotel in Delhi/NCR (Delhi, Noida, Gurugram, Ghaziabad or Faridabad). The drive to Agra on the Yamuna Expressway takes roughly three and a half to four hours depending on traffic, so you arrive in time for sunrise at the Taj Mahal.' },
       { question: 'Are Taj Mahal entry tickets included?', answer: 'Yes. The price includes monument tickets for both the Taj Mahal and Agra Fort, and the confirmed WhatsApp quote (starting from {usd:sunrise-luxury-innova} per person) is the all-in price per person, and every trip is custom.' },
       { question: 'How many people fit in the Innova?', answer: 'The Toyota Innova seats up to 6 guests comfortably. For larger families or groups, choose the Sunrise Luxury Urbania (from {usd:sunrise-luxury-urbania} per person) which carries up to 13 guests.' },
       { question: 'Is there a security escort?', answer: 'Yes. We are accompanied by a security escort who allows our group to bypass the regular ticket queue at both the Taj Mahal east gate and Agra Fort.' },
@@ -368,6 +368,26 @@ const RAW_SERVICES_DATA: Record<string, ServiceData> = {
       { question: 'How many people can the Urbania carry?', answer: 'Up to 13 guests. For couples or families under 6 guests, the Sunrise Luxury Tour in a private Toyota Innova (from {usd:sunrise-luxury-innova} per person) is the better fit.' },
       { question: 'Are tickets included in the price?', answer: 'Yes. Taj Mahal and Agra Fort monument tickets are included in the confirmed quote, which starts from {usd:sunrise-luxury-urbania} USD per person.' },
       { question: 'Where does the tour pick up from?', answer: 'We pick up from any hotel in Delhi, Noida, Gurugram, Ghaziabad or Faridabad. Pickup is around 2:30 AM to reach the Taj Mahal for sunrise.' },
+    ],
+  },
+  'taj-fort-ada-point-couple': {
+    title: 'Taj Mahal + Agra Fort + ADA Point Photography Tour for Couples',
+    description: 'A photography-only tour for couples: the Taj Mahal, Agra Fort and ADA Point, with entry tickets for the two of you included.',
+    metaDescription: fillRates('Couples photography tour of the Taj Mahal, Agra Fort and ADA Point for {usd:taj-fort-ada-point-couple}, entry tickets for two included. Photography only, no videography.'),
+    quickAnswer:
+      'A photography-only tour for couples that covers the Taj Mahal, Agra Fort and ADA Point, a favourite photo point for the Taj Mahal. {usd:taj-fort-ada-point-couple} USD for the two of you, with entry tickets for two included. It is photographs, not videography: no reels or video. Photos are delivered within 48 to 72 hours.',
+    longDescription:
+      'This tour is for couples who want the whole of Agra in their photographs, not only one monument. Together we photograph the Taj Mahal, Agra Fort and ADA Point, which is a favourite photo point for the Taj Mahal, and your entry tickets are included. It is a photography tour: your photographer works through the places at your pace and you receive photographs, not video. Our lead photographer holds the Ministry of Tourism permit for professional equipment. Photography is prohibited inside the main mausoleum, and the Taj Mahal is closed every Friday, so we plan the day around that.',
+    features: ['The Taj Mahal, Agra Fort and ADA Point in one tour', 'Made for couples', 'Entry tickets for two included', 'Photography only: no videography', 'Official photography permit included', 'Delivery within 48 to 72 hours'],
+    price: usdOf('taj-fort-ada-point-couple'),
+    duration: 'Planned with you',
+    bestFor: 'Couples who want the whole of Agra in their photographs',
+    faqs: [
+      { question: 'What does the couples tour cover?', answer: 'The Taj Mahal, Agra Fort and ADA Point, a favourite photo point for the Taj Mahal, photographed for the two of you.' },
+      { question: 'Are entry tickets included?', answer: 'Yes. Entry tickets for the two of you are included in the {usd:taj-fort-ada-point-couple} price.' },
+      { question: 'Does it include video or reels?', answer: 'No. This tour is photography only. For reels, see the Sunrise Photoshoot.' },
+      { question: 'Can we add a tanga ride?', answer: 'Yes, as an optional extra. It is charged separately and we confirm the price on WhatsApp.' },
+      { question: 'Is the Taj Mahal open on Fridays?', answer: 'No. The Taj Mahal is closed every Friday, so we plan your day for any other day of the week.' },
     ],
   },
   'winter-fog-photoshoot': {

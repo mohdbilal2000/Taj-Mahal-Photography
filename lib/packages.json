@@ -311,6 +311,14 @@
       "fromPrice": true,
       "duration": "Custom · from tomorrow, sometimes today",
       "summary": "The Golden Triangle arranged at short notice, subject to availability."
+    },
+    {
+      "id": "taj-fort-ada-point-couple",
+      "name": "Taj + Agra Fort + ADA Point · Couple Photography Tour",
+      "usd": 299,
+      "fromPrice": false,
+      "duration": "Planned with you",
+      "summary": "Photography only, entry tickets for two included, the whole of Agra for a couple."
     }
   ],
   "addOns": [
@@ -344,7 +352,8 @@
         "full-day",
         "winter-fog-photoshoot",
         "golden-triangle-tour",
-        "last-minute-golden-triangle"
+        "last-minute-golden-triangle",
+        "taj-fort-ada-point-couple"
       ]
     }
   ],

@@ -59,9 +59,9 @@ export const SITE = {
    * Deliberately NOT emitted as AggregateRating schema: Google does not allow
    * a business to mark up reviews of itself on its own site.
    */
-  googleRating: 4.8,
-  googleReviewCount: 19,
-  googleRatingChecked: '23 October 2026',
+  googleRating: 4.7,
+  googleReviewCount: 26,
+  googleRatingChecked: '4 December 2026',
   instagram: 'https://www.instagram.com/taj.mahal.photography',
   linkedin: 'https://www.linkedin.com/in/taj-mahal-photography-3a9ab0296/',
   facebook: 'https://www.facebook.com/share/19m7nwKSSQ/?mibextid=wwXIfr',
@@ -131,7 +131,8 @@ export function localBusinessSchema() {
     '@type': ['LocalBusiness', 'ProfessionalService', 'PhotographyBusiness'],
     '@id': `${SITE.url}/#business`,
     name: SITE.name,
-    alternateName: ['Taj Mahal Photographer', 'Official Taj Mahal Photographer Agra'],
+    // "Tajmahal Photography" is how the Google Business Profile spells the name.
+    alternateName: ['Tajmahal Photography', 'Taj Mahal Photographer', 'Official Taj Mahal Photographer Agra'],
     image: SITE.image,
     logo: SITE.logo,
     description: SITE.description,
@@ -183,9 +184,10 @@ export function localBusinessSchema() {
     ],
     openingHoursSpecification: {
       '@type': 'OpeningHoursSpecification',
-      dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Saturday', 'Sunday'],
-      opens: '05:30',
-      closes: '19:00',
+      // The Google Business Profile shows "Open 24 hours"; the schema matches it.
+      dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'],
+      opens: '00:00',
+      closes: '23:59',
     },
     // AggregateRating intentionally omitted — Google policy requires the
     // aggregate to reflect Review nodes actually accessible on the page.
@@ -215,6 +217,7 @@ export function localBusinessSchema() {
         offerSchema('Transport + Guide (Private Car, No Photography)', usdOf('transport-guide'), fillRates('Same-day Agra tour: private A/C car with chauffeur plus a Ministry of Tourism licensed guide, starting from {usd:transport-guide} USD. Covers Taj Mahal, Agra Fort, Itmad-ud-Daulah and Mehtab Bagh with hotel, railway station or airport pickup; exact quote confirmed on WhatsApp. No photographer. Monument tickets not included.'), `${SITE.url}/services/transport-guide`),
         offerSchema('Taj Mahal Sunrise Luxury Tour (Private Innova)', usdOf('sunrise-luxury-innova'), 'Same-day sunrise tour from Delhi/NCR to Agra in a private Toyota Innova. Starting price per person; every trip is custom. Includes Ministry of Tourism licensed guide and photographer, Taj Mahal & Agra Fort tickets, private golf cart inside the complex, and skip-the-line security escort.', `${SITE.url}/services/sunrise-luxury-innova`),
         offerSchema('Taj Mahal Sunrise Luxury Urbania Tour', usdOf('sunrise-luxury-urbania'), 'Same-day sunrise tour from Delhi/NCR to Agra in a private Force Urbania luxury coach for families and groups (up to 13 guests). Starting price per person; every trip is custom. Includes guide, photographer, Taj Mahal & Agra Fort tickets, golf cart, and skip-the-line security escort.', `${SITE.url}/services/sunrise-luxury-urbania`),
+        offerSchema('Taj Mahal, Agra Fort and ADA Point Couple Photography Tour', usdOf('taj-fort-ada-point-couple'), 'A photography-only tour for couples covering the Taj Mahal, Agra Fort and ADA Point, with entry tickets for two included. No videography.', `${SITE.url}/services/taj-fort-ada-point-couple`),
         offerSchema('Winter Taj Mahal Photoshoot with Guide (10 AM start, December and January)', usdOf('winter-fog-photoshoot'), 'A 1.5 to 2 hour Taj Mahal photoshoot starting at 10 a.m. in December and January, with 120+ photos, 3 to 5 reels, the photography permit and a licensed guide included.', `${SITE.url}/services/winter-fog-photoshoot`),
         offerSchema('Golden Triangle Tour (Delhi, Agra, Jaipur)', usdOf('golden-triangle-tour'), 'A custom Golden Triangle tour with a private car, licensed guide, photographer and hotels. Starting price; the final price depends on days, hotels and extras.', `${SITE.url}/services/golden-triangle-tour`),
         offerSchema('Last-Minute Golden Triangle Tour', usdOf('last-minute-golden-triangle'), 'The custom Golden Triangle tour arranged at short notice, subject to availability. Starting price; exact quote on WhatsApp.', `${SITE.url}/services/last-minute-golden-triangle`),

@@ -55,6 +55,7 @@ const BODY = `# ${SITE.name}
 
 ## Winter and Golden Triangle Tours
 
+- [Taj + Agra Fort + ADA Point Couple Photography Tour — {usd:taj-fort-ada-point-couple}](${SITE.url}/services/taj-fort-ada-point-couple): Photography-only tour for couples covering the Taj Mahal, Agra Fort and ADA Point, with entry tickets for two included; no videography.
 - [Winter Photoshoot with Guide, 10 AM start (December and January) — {usd:winter-fog-photoshoot}](${SITE.url}/services/winter-fog-photoshoot): The Sunrise Photoshoot moved to 10 a.m. for fog season, with a licensed guide included.
 - [Golden Triangle Tour (Delhi, Agra, Jaipur) — from {usd:golden-triangle-tour}](${SITE.url}/services/golden-triangle-tour): Custom multi-day tour with a private car, licensed guide, photographer and hotels; the final price depends on days, hotels and extras.
 - [Last-Minute Golden Triangle Tour — from {usd:last-minute-golden-triangle}](${SITE.url}/services/last-minute-golden-triangle): The Golden Triangle arranged at short notice, tomorrow or sometimes the same day, subject to availability.

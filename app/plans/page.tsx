@@ -49,7 +49,7 @@ const GROUPS = [
     id: 'full-days',
     title: 'Full days in Agra',
     blurb: 'More time, more locations and more frames: the Taj Mahal, Agra Fort and the back-side sunset.',
-    ids: ['taj-agra-fort', 'full-day'],
+    ids: ['taj-agra-fort', 'taj-fort-ada-point-couple', 'full-day'],
   },
   {
     id: 'luxury',

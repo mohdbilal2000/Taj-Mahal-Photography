@@ -23,6 +23,7 @@ export const PLAN_IMAGES: Record<string, string> = {
   'sunrise-luxury-innova': '/photos/sunrise-luxury-innova.jpg',
   'sunrise-luxury-urbania': '/photos/sunrise-luxury-urbania.jpg',
   'winter-fog-photoshoot': '/photos/gallery/16.jpg',
+  'taj-fort-ada-point-couple': '/photos/gallery/24.jpg',
   'golden-triangle-tour': '/photos/gallery/04.jpg',
   'last-minute-golden-triangle': '/photos/transport-guide.jpg',
 };

@@ -675,7 +675,7 @@ export const WORLD_POSTS: BlogPost[] = [
         heading: 'Getting there',
         body: [
           'Several US cities have nonstop flights to Delhi, usually 14 to 17 hours depending on route and direction. Many travellers connect through Europe or the Gulf instead, which adds time but can lower the price. Delhi is the usual gateway for Agra.',
-          'From Delhi, the Taj Mahal is roughly 200 to 230 kilometres away. Most visitors travel by road in three to four hours, or by fast train in roughly two. A hotel pickup or a private car is the least stressful way to do it after a long flight.',
+          'From Delhi, the Taj Mahal is roughly 200 to 230 kilometres away. Most visitors travel by road in roughly three and a half to four hours depending on traffic, or by fast train in roughly two. A hotel pickup or a private car is the least stressful way to do it after a long flight.',
         ],
       },
       {
@@ -755,7 +755,7 @@ export const WORLD_POSTS: BlogPost[] = [
         heading: 'Cómo llegar (getting there)',
         body: [
           'Search results currently show no nonstop flight between Mexico City and Delhi, so plan one connection, typically through Europe, the Gulf or North America. Total travel time is usually about 21 hours or more, depending on the layover. Compare total journey time, not just price.',
-          'From Delhi, Agra is roughly 200 to 230 kilometres away. Most visitors take a private car (three to four hours) or a fast train (about two hours). A hotel pickup is the easiest way to do it after a long journey.',
+          'From Delhi, Agra is roughly 200 to 230 kilometres away. Most visitors take a private car (roughly three and a half to four hours depending on traffic) or a fast train (about two hours). A hotel pickup is the easiest way to do it after a long journey.',
         ],
       },
       {

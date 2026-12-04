@@ -144,6 +144,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.85,
     },
     {
+      url: `${SITE.url}/services/taj-fort-ada-point-couple`,
+      lastModified: now,
+      changeFrequency: 'monthly',
+      priority: 0.85,
+    },
+    {
       url: `${SITE.url}/services/sunrise-luxury-urbania`,
       lastModified: now,
       changeFrequency: 'monthly',

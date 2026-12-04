@@ -119,6 +119,14 @@ export const PLANS: Plan[] = [
     duration: 'Same Day · 14–16 Hours',
   },
   {
+    id: 'taj-fort-ada-point-couple',
+    name: 'Taj + Agra Fort + ADA Point · Couple Photography Tour',
+    price: usdOf('taj-fort-ada-point-couple'),
+    tagline: 'Photography only for couples: the Taj Mahal, Agra Fort and ADA Point, entry tickets for two included',
+    duration: 'Planned with you',
+    badge: 'Couples',
+  },
+  {
     id: 'winter-fog-photoshoot',
     name: 'Winter Photoshoot with Guide · 10 AM start (Dec–Jan)',
     price: usdOf('winter-fog-photoshoot'),

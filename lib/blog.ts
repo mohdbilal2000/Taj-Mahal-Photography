@@ -565,7 +565,7 @@ const CORE_POSTS: BlogPost[] = [
     excerpt:
       'A same-day Taj Mahal trip from Delhi is a sixteen-hour day. What it involves, what it costs, and when it is worth doing anyway.',
     answer:
-      'A same-day Taj Mahal trip from Delhi means leaving around 2:30am, reaching Agra for sunrise, and returning to Delhi by early evening — roughly sixteen hours, of which four to five are driving each way on the Yamuna Expressway. It works if you want the monument at its best without moving hotels, and it is genuinely hard if you are jet-lagged.',
+      'A same-day Taj Mahal trip from Delhi means leaving around 2:30am, reaching Agra for sunrise, and returning to Delhi by early evening — roughly sixteen hours, of which about three and a half to four hours, depending on traffic, are driving each way on the Yamuna Expressway. It works if you want the monument at its best without moving hotels, and it is genuinely hard if you are jet-lagged.',
     published: '2026-07-09',
     updated: '2026-11-27',
     readingMinutes: 6,

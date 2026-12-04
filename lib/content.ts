@@ -21,7 +21,7 @@ const RAW_FAQS: Faq[] = [
   {
     question: 'How early should I arrive for a sunrise session?',
     answer:
-      'Be at the gate as it opens, roughly thirty minutes before sunrise — between 5:15 and 6:15 depending on the month. We confirm the exact time the day before. The light that is worth being there for lasts about forty minutes, so arriving at the published sunrise time means queueing through it.',
+      'Be at the gate as it opens, roughly thirty minutes before sunrise, which is around 6:20 to 6:40 in December and January and earlier in summer. We confirm the exact time the day before. The light that is worth being there for lasts about forty minutes, so arriving at the published sunrise time means queueing through it.',
   },
   {
     question: 'Do I need the extra ₹200 ticket?',
@@ -116,7 +116,7 @@ const RAW_FAQS: Faq[] = [
   {
     question: 'How far is Delhi from the Taj Mahal in Agra?',
     answer:
-      'Agra is about 230 km (143 miles) south-east of Delhi. On the Yamuna Expressway the drive takes roughly 3 to 3.5 hours each way, which is why a same-day sunrise tour leaves Delhi at around 2:30 AM and returns by early evening.',
+      'Agra is about 230 km (143 miles) south-east of Delhi. On the Yamuna Expressway the drive takes roughly three and a half to four hours each way depending on traffic, which is why a same-day sunrise tour leaves Delhi at around 2:30 AM and returns by early evening.',
   },
   {
     question: 'Is photography allowed at Agra Fort?',
