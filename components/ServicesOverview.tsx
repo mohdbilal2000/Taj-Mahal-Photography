@@ -28,7 +28,7 @@ const services = [
     description:
       'A licensed local guide and a professional photographer together — natural photos and reels at every iconic spot.',
     image:
-      '/photos/gallery/13.jpg',
+      '/photos/gallery/41.jpg',
     link: '/services/guided-photo-tour-small',
   },
 ];
