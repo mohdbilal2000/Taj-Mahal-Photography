@@ -2080,7 +2080,7 @@ const CORE_POSTS: BlogPost[] = [
       {
         heading: 'Getting from the airport to Agra',
         body: [
-          'Most visitors from the United States land in Delhi and reach Agra by road. The drive on the Yamuna Expressway takes about three to three and a half hours, so a sunrise session means an overnight in Agra, or a very early start from Delhi.',
+          'Most visitors from the United States land in Delhi and reach Agra by road. The drive on the Yamuna Expressway takes roughly three and a half to four hours door to door, depending on traffic and where in Delhi you start, so a sunrise session means an overnight in Agra, or a very early start from Delhi.',
           'If you only have one day, we run a same-day Delhi to Agra tour with a car, a guide, a photographer and Taj Mahal tickets, from {usd:sunrise-luxury-innova} per person, planned around your group. For a longer trip, our Golden Triangle tour covers Delhi, Agra and Jaipur. The Taj Mahal is closed every Friday, so plan your Agra day around it.',
         ],
       },
@@ -2106,7 +2106,7 @@ const CORE_POSTS: BlogPost[] = [
       {
         heading: 'A simple plan',
         list: [
-          'Choose your month. October to March is the main season; December and January bring fog, which is why we start those sessions after 7 a.m.',
+          'Choose your month. Fog is most common in December and January, which is why we start those sessions after 7 a.m.; ask us about your month.',
           'Apply for the e-Visa at least four days before you fly, and check your passport.',
           'Book your session and tell us your dates on WhatsApp, in your own daytime.',
           'Fly into Delhi and plan the drive to Agra, or choose the same-day tour.',
@@ -2156,7 +2156,7 @@ const CORE_POSTS: BlogPost[] = [
     excerpt:
       'What the Government of Canada and the Government of India ask of a Canadian visitor, and how to plan a professional photoshoot at the Taj Mahal around it.',
     answer:
-      'A Canadian traveller needs an Indian e-Visa (Canada is on the Government of India’s eligible list), a passport valid for six months from the date of entry with two blank pages, and the e-Arrival Card, which the Government of Canada says to complete up to 72 hours before arrival. As of 6 November 2026 its advice for India is to exercise a high degree of caution, with regional advisories that do not name Agra or Delhi. Book your photoshoot in US dollars, from {usd:solo-photoshoot}, and plan around the 10.5 hour time difference from Toronto in winter.',
+      'A Canadian traveller needs an Indian e-Visa (Canada is on the Government of India’s eligible list), a passport valid for six months from the date of entry with two blank pages, and the e-Arrival Card, which the Government of Canada says to complete up to 72 hours before arrival. As of 6 November 2026 its advice for India is to exercise a high degree of caution, with regional advisories for Jammu and Kashmir, the Pakistan border areas and Manipur. Agra and Jaipur are not named in the advisories, and Delhi appears only in the safety advice for women. Book your photoshoot in US dollars, from {usd:solo-photoshoot}, and plan around the 10.5 hour time difference from Toronto in winter.',
     published: '2026-12-04',
     updated: '2026-12-04',
     readingMinutes: 6,
@@ -2175,7 +2175,7 @@ const CORE_POSTS: BlogPost[] = [
       {
         heading: 'What Canada asks of you',
         body: [
-          'The Government of Canada’s travel advice for India, on travel.gc.ca, is the place to start. As of 6 November 2026 it advises Canadians to exercise a high degree of caution in India, with regional advisories, and to avoid all travel to Jammu and Kashmir (except Ladakh) and to areas within 10 kilometres of the Pakistan border. It advises against non-essential travel to Manipur. The advice does not name Agra, Delhi or Jaipur. It can change, so read it again before you fly.',
+          'The Government of Canada’s travel advice for India, on travel.gc.ca, is the place to start. As of 6 November 2026 it advises Canadians to exercise a high degree of caution in India, with regional advisories, and to avoid all travel to Jammu and Kashmir (except Ladakh) and to areas within 10 kilometres of the Pakistan border. It advises against non-essential travel to Manipur. The advisories for Jammu and Kashmir, the Pakistan border areas and Manipur do not cover Agra. Agra and Jaipur are not named anywhere on the page. Delhi appears only in the women\u2019s safety advice, which asks travellers to be particularly vigilant. The page can change, so read it again before you fly.',
         ],
         table: {
           head: ['What', 'What travel.gc.ca says'],
@@ -2191,7 +2191,7 @@ const CORE_POSTS: BlogPost[] = [
         heading: 'What India asks of you',
         body: [
           'Canada is on the Government of India’s list of countries eligible for the online e-Visa, applied for at indianvisaonline.gov.in at least four days before you arrive. The portal offers 30-day, one-year and five-year visas, and the fee depends on your nationality. Read the portal for the current fee.',
-          'The portal says e-Visa holders may enter only through designated airports. Delhi is on the list and Agra is not, so most visitors fly into Delhi and drive to Agra, which takes about three to three and a half hours on the Yamuna Expressway.',
+          'The portal says e-Visa holders may enter only through designated airports. Delhi is on the list and Agra is not, so most visitors fly into Delhi and drive to Agra, which takes roughly three and a half to four hours door to door, depending on traffic and where in Delhi you start on the Yamuna Expressway.',
         ],
       },
       {
@@ -2233,7 +2233,7 @@ const CORE_POSTS: BlogPost[] = [
       {
         question: 'Is it safe to visit the Taj Mahal and Agra?',
         answer:
-          'As of 6 November 2026 the Government of Canada advises a high degree of caution in India with regional advisories, and none of them names Agra, Delhi or Jaipur. Read the current advice before you travel.',
+          'As of 6 November 2026 the Government of Canada advises a high degree of caution in India with regional advisories, and none of the regional advisories covers Agra; Agra and Jaipur are not named on the page at all. Read the current advice before you travel.',
       },
       {
         question: 'What is the time difference between Toronto and India?',
@@ -2283,7 +2283,7 @@ const CORE_POSTS: BlogPost[] = [
         heading: 'The e-Visa and the airports',
         body: [
           'Australia is on the Government of India’s list of countries eligible for the online e-Visa, applied for at indianvisaonline.gov.in at least four days before you arrive. The portal offers 30-day, one-year and five-year visas and asks for at least six months of passport validity when you apply. The fee depends on your nationality, so read the portal for the current amount.',
-          'The portal says e-Visa holders may enter only through designated airports; Delhi is on the list and Agra is not. Most visitors fly into Delhi and drive to Agra, about three to three and a half hours on the Yamuna Expressway. For current travel advice, read smartraveller.gov.au before you fly.',
+          'The portal says e-Visa holders may enter only through designated airports; Delhi is on the list and Agra is not. Most visitors fly into Delhi and drive to Agra, roughly three and a half to four hours door to door, depending on traffic and where in Delhi you start. For current travel advice, read smartraveller.gov.au before you fly.',
         ],
       },
       {
@@ -2332,7 +2332,7 @@ const CORE_POSTS: BlogPost[] = [
       {
         question: 'Which month is best for a Taj Mahal photoshoot from Australia?',
         answer:
-          'October and November, and February and March, are usually clearer than December and January. If your dates are the school holidays, plan a flexible morning.',
+          'Fog is most common in December and January, so those are the months to plan a flexible morning; ask us about your dates.',
       },
       {
         question: 'How much is a Taj Mahal photoshoot in US dollars?',

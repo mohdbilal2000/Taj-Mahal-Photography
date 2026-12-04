@@ -558,6 +558,11 @@ export const SOURCES: Record<string, Source[]> = {
   ],
   "taj-mahal-photoshoot-for-australian-travelers": [
     {
+      "label": "Smartraveller (Australian Government): India travel advice",
+      "url": "https://www.smartraveller.gov.au/destinations/asia/india",
+      "note": "Current travel advice for Australians travelling to India; read it before you fly"
+    },
+    {
       "label": "Government of India e-Visa portal: tourist e-Visa",
       "url": "https://indianvisaonline.gov.in/evisa/tvoa.html",
       "note": "Eligible countries, visa types, apply at least 4 days before arrival, 6 months passport validity, designated airports"

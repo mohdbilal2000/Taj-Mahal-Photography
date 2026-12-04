@@ -35,9 +35,15 @@ guide that states it is fixed in the same run.
 | Opening hours wording | "Opening time - 30 Minutes before sunrise"; "(Closed on Fridays)" | https://www.incredibleindia.gov.in/en/uttar-pradesh/agra/taj-mahal | 30 Nov 2026 |
 | IMD fog | "dense to very dense fog over Delhi, Punjab, Haryana, Chandigarh and Uttar Pradesh today"; no early-morning timing and no clearing hour | https://www.newsonair.gov.in/dense-fog-to-grip-north-india-cold-wave-conditions-to-persist-says-imd | 30 Nov 2026 |
 | ASI wording on stands | "One is not authorize to bring camera stand, extra lights ... with the permission granted by an archaeological officer in writing" | https://asi.nic.in/HQ/faq/ | 30 Nov 2026 |
+| India e-Visa | USA, Canada and Australia listed; types 30 days, 1 year, 5 years; apply minimum 4 days before arrival; 6 months passport validity at application; designated airports only (Delhi listed, Agra not); fee is country-specific | https://indianvisaonline.gov.in/evisa/tvoa.html | 4 Dec 2026 |
+| Canada advice for India | "Exercise a high degree of caution (with regional advisories)", 6 Nov 2026; avoid J&K (except Ladakh) and within 10 km of the Pakistan border; avoid non-essential travel to Manipur; Agra and Jaipur not named, Delhi named only in women's safety advice; passport valid 6 months from entry with 2 blank pages; e-Arrival Card up to 72 hours before arrival; 180-day cap | https://travel.gc.ca/destinations/india | 4 Dec 2026 |
+| IST offset | UTC+5:30, no daylight saving. Winter: +10.5 h vs New York/Toronto, +13.5 h vs Los Angeles/Vancouver; with US/Canada DST 9.5 and 12.5 h. Sydney/Melbourne +5.5 h in Australian summer, +4.5 h in winter; Brisbane +4.5 h; Perth +2.5 h | arithmetic from UTC offsets | 4 Dec 2026 |
 | Mexico City to Delhi | no nonstop flight | airline schedules (verify before stating) | Nov 2026 |
 
 ## Not confirmed — do not state as fact
+
+- Delhi to Agra drive time: no primary source. Travel sites say about 2 to 2.5 hours on the expressway and 3.5 to 4 hours door to door. Say "roughly three and a half to four hours door to door", never a tighter figure. Older guides still say other figures (see lib/blog.ts) and should be reconciled.
+- "October to March is the main season" and "Oct, Nov, Feb, Mar are clearer than Dec, Jan": no source.
 
 - The hour fog clears at the Taj Mahal: no source found. Say "can take until mid-morning or later", never a fixed hour.
 
