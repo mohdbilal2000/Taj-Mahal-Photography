@@ -10,7 +10,7 @@ export const GUIDE_POLICY = {
   lead:
     'We run every Taj Mahal photoshoot and tour with our own licensed team. Please read this before you confirm, so there are no surprises on the morning.',
   oneLine:
-    'The guide on your day is our licensed guide only. We cannot accept a booking where a guide arranged by someone else will join the tour or the shoot.',
+    'On your day we have either no tour guide, or only our own licensed guide. We cannot accept a booking where a guide arranged by someone else will join the tour or the shoot.',
   reasons: [
     {
       heading: 'The monument’s own rule',

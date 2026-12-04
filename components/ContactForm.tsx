@@ -1,5 +1,6 @@
 'use client';
 
+import Link from 'next/link';
 import { useState, useRef, useEffect } from 'react';
 import { motion, useInView } from 'motion/react';
 import { Send, CheckCircle, MessageCircle, Clock, Users, Sunrise, Sun, CloudSun, Sunset, MapPin, CalendarRange } from 'lucide-react';
@@ -20,6 +21,7 @@ const OWNER_WHATSAPP = '918393010125';
 /** Owner's inbox — a copy of every inquiry is emailed here via FormSubmit
  *  (no backend needed; the first submission triggers a one-time activation
  *  email from formsubmit.co that must be confirmed). */
+const GUIDE_AGREEMENT = 'We agree that on the day we will have either no tour guide, or only the guide arranged by Taj Mahal Photography.';
 const OWNER_EMAIL = 'mb9400900@gmail.com';
 
 export default function ContactForm() {
@@ -89,6 +91,7 @@ export default function ContactForm() {
       `*Package:* ${plan ? `${plan.name} (${plan.fromPrice ? 'from ' : ''}$${plan.price} USD)` : selectedPlan}`,
       ...(guideAdded ? [`*Add-on:* ${guideLine}`] : []),
       ...(tangaAdded ? [`*Add-on:* ${tangaLine}`] : []),
+      `*Guide policy:* ${GUIDE_AGREEMENT}`,
       `*Preferred Date:* ${date}`,
       `*Preferred Timing:* ${timingSlot?.label ?? timing} (exact hour flexible)`,
       `*Guests:* ${guests}`,
@@ -121,6 +124,7 @@ export default function ContactForm() {
         Package: plan ? `${plan.name} (${plan.fromPrice ? 'from ' : ''}$${plan.price} USD)` : selectedPlan,
         ...(guideAdded ? { 'Add-on': guideLine } : {}),
         ...(tangaAdded ? { 'Add-on (tanga)': tangaLine } : {}),
+        'Guide policy': GUIDE_AGREEMENT,
         'Preferred Date': date,
         'Preferred Timing': `${timingSlot?.label ?? timing} (exact hour flexible)`,
         Guests: guests,
@@ -636,6 +640,14 @@ export default function ContactForm() {
                     className={`${inputClass} resize-none`}
                   ></textarea>
                 </div>
+
+                <p className="text-xs leading-relaxed text-ink-600">
+                  By sending this you agree that on the day we will have either no tour guide, or only the guide
+                  arranged by Taj Mahal Photography.{' '}
+                  <Link href="/guide-policy" className="font-semibold text-gold-700 underline-offset-2 hover:underline">
+                    Why we ask
+                  </Link>
+                </p>
 
                 <motion.button
                   type="submit"

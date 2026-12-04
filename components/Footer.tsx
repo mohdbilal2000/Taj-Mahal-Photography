@@ -284,6 +284,13 @@ export default function Footer() {
           </div>
         </div>
 
+        <p className="mb-6 text-center text-xs leading-relaxed text-ink-400">
+          On the day of your tour or shoot we have either no tour guide, or only the licensed guide we arrange.{' '}
+          <Link href="/guide-policy" className="underline underline-offset-2 hover:text-white">
+            Why we ask
+          </Link>
+        </p>
+
         {/* Bottom bar */}
         <div className="border-t border-white/10 pt-8 flex flex-col md:flex-row justify-between items-center text-xs text-ink-500">
           <p>
