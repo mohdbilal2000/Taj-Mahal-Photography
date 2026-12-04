@@ -85,7 +85,7 @@ export default function BlogExplorer({
         </p>
       </div>
 
-      <div className="collage-grid grid gap-6 sm:grid-cols-2 sm:gap-7 lg:grid-cols-3">
+      <div className="collage-grid no-tilt grid gap-6 sm:grid-cols-2 sm:gap-7 lg:grid-cols-3">
         {posts.map((post) => (
           <Link
             key={post.slug}

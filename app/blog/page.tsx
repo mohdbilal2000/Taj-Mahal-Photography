@@ -80,12 +80,29 @@ export default function BlogPage() {
               gate most mornings. Plus where to shoot in your own country, how to plan India, and why
               attachment beats equipment.
             </p>
+            <nav aria-label="Planning from abroad" className="mt-8 flex flex-wrap items-center gap-2">
+              <span className="mr-1 text-sm font-semibold text-ink-700">Travelling from</span>
+              {[
+                ['USA', '/blog/taj-mahal-photoshoot-for-american-travelers'],
+                ['Canada', '/blog/taj-mahal-photoshoot-for-canadian-travelers'],
+                ['Australia', '/blog/taj-mahal-photoshoot-for-australian-travelers'],
+                ['Mexico', '/es/guias/viaje-fotografico-a-la-india-desde-mexico'],
+              ].map(([label, href]) => (
+                <Link
+                  key={label}
+                  href={href}
+                  className="inline-flex min-h-[2.75rem] items-center rounded-full border border-ink-900/15 bg-white px-4 text-sm font-semibold text-ink-700 transition-colors hover:border-gold-500 hover:text-gold-700"
+                >
+                  {label}
+                </Link>
+              ))}
+            </nav>
           </div>
         </div>
 
         {/* Start here — the three questions almost everyone arrives with. */}
         <section className="shell -mt-8 md:-mt-12" aria-label="Start here">
-          <div className="reveal reveal-stagger collage-grid grid gap-6 sm:grid-cols-3 sm:gap-7">
+          <div className="reveal reveal-stagger collage-grid no-tilt grid gap-6 sm:grid-cols-3 sm:gap-7">
             {startPosts.map(({ post, caption }) => (
               <Link key={post.slug} href={`/blog/${post.slug}`} className="collage-card taped group relative flex flex-col">
                 <div className="collage-media img-zoom relative aspect-[4/3]">

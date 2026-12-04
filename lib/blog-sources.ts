@@ -521,4 +521,56 @@ export const SOURCES: Record<string, Source[]> = {
       "note": "Camera stand or extra lights need written permission from an archaeological officer"
     }
   ]
+,
+  "taj-mahal-photoshoot-for-american-travelers": [
+    {
+      "label": "Government of India e-Visa portal: tourist e-Visa",
+      "url": "https://indianvisaonline.gov.in/evisa/tvoa.html",
+      "note": "Eligible countries, visa types, apply at least 4 days before arrival, 6 months passport validity, designated airports"
+    },
+    {
+      "label": "Taj Mahal official site: ticketing",
+      "url": "https://tajmahal.gov.in/ticketing.aspx",
+      "note": "Foreign visitor ticket and the extra mausoleum ticket; closed on Fridays"
+    },
+    {
+      "label": "Incredible India: Taj Mahal",
+      "url": "https://www.incredibleindia.gov.in/en/uttar-pradesh/agra/taj-mahal",
+      "note": "Opening hours and Friday closure"
+    }
+  ],
+  "taj-mahal-photoshoot-for-canadian-travelers": [
+    {
+      "label": "Government of Canada: travel advice for India",
+      "url": "https://travel.gc.ca/destinations/india",
+      "note": "Advice level, passport validity, e-Arrival Card and health notes for Canadian travellers"
+    },
+    {
+      "label": "Government of India e-Visa portal: tourist e-Visa",
+      "url": "https://indianvisaonline.gov.in/evisa/tvoa.html",
+      "note": "Eligible countries, visa types, apply at least 4 days before arrival, 6 months passport validity, designated airports"
+    },
+    {
+      "label": "Taj Mahal official site: ticketing",
+      "url": "https://tajmahal.gov.in/ticketing.aspx",
+      "note": "Foreign visitor ticket and the extra mausoleum ticket; closed on Fridays"
+    }
+  ],
+  "taj-mahal-photoshoot-for-australian-travelers": [
+    {
+      "label": "Government of India e-Visa portal: tourist e-Visa",
+      "url": "https://indianvisaonline.gov.in/evisa/tvoa.html",
+      "note": "Eligible countries, visa types, apply at least 4 days before arrival, 6 months passport validity, designated airports"
+    },
+    {
+      "label": "Taj Mahal official site: ticketing",
+      "url": "https://tajmahal.gov.in/ticketing.aspx",
+      "note": "Foreign visitor ticket and the extra mausoleum ticket; closed on Fridays"
+    },
+    {
+      "label": "Incredible India: Taj Mahal",
+      "url": "https://www.incredibleindia.gov.in/en/uttar-pradesh/agra/taj-mahal",
+      "note": "Opening hours and Friday closure"
+    }
+  ]
 };

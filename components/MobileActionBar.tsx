@@ -28,7 +28,7 @@ export default function MobileActionBar() {
 
   return (
     <div
-      className={`2xl:hidden fixed inset-x-0 bottom-0 z-40 transition-transform duration-500 ${
+      className={`2xl:hidden fixed inset-x-0 bottom-0 z-40 transition-transform duration-500 md:inset-x-auto md:left-1/2 md:bottom-4 md:w-[min(36rem,calc(100%-2rem))] md:-translate-x-1/2 md:overflow-hidden md:rounded-md md:shadow-2xl ${
         visible ? 'translate-y-0' : 'translate-y-full'
       }`}
       style={{ paddingBottom: 'env(safe-area-inset-bottom)' }}

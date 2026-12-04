@@ -46,4 +46,19 @@ export const SEO: Record<string, { seoTitle: string; seoDescription: string }> =
     seoDescription:
       'You get one morning at the Taj Mahal. What can go wrong with an unchecked photographer, the permit and gate rules, and what to compare before you pay.',
   },
+  'taj-mahal-photoshoot-for-american-travelers': {
+    seoTitle: 'Taj Mahal Photoshoot for American Travelers: Visa and Booking',
+    seoDescription:
+      'Indian e-Visa, time difference and prices in US dollars for Americans booking a professional Taj Mahal photoshoot. How to plan it, step by step.',
+  },
+  'taj-mahal-photoshoot-for-canadian-travelers': {
+    seoTitle: 'Taj Mahal Photoshoot for Canadian Travelers: Passport and Planning',
+    seoDescription:
+      'What Canada and India ask of you: e-Visa, passport, e-Arrival Card, plus prices in US dollars for a professional Taj Mahal photoshoot.',
+  },
+  'taj-mahal-photoshoot-for-australian-travelers': {
+    seoTitle: 'Taj Mahal Photoshoot for Australians: Summer Holiday Fog Plan',
+    seoDescription:
+      'Australian school holidays fall in Agra fog season. How to plan a Taj Mahal photoshoot around the e-Visa, the time difference and the December fog.',
+  },
 };

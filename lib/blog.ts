@@ -2038,6 +2038,317 @@ const CORE_POSTS: BlogPost[] = [
         'Hello, I read your guide on hiring a photographer at the Taj Mahal. I would like a quote for a photoshoot.',
     },
   },
+  {
+    slug: 'taj-mahal-photoshoot-for-american-travelers',
+    title: 'Taj Mahal Photoshoot for American Travelers: Visa, Time Zones and Booking',
+    excerpt:
+      'The paperwork, the time difference and the booking for a US traveller who wants a professional photoshoot at the Taj Mahal, with prices in dollars.',
+    answer:
+      'For an American traveller, a Taj Mahal photoshoot is one booking and some paperwork. The Government of India lists the USA among the countries eligible for the online e-Visa, which must be applied for at least four days before arrival on a passport with at least six months of validity. Fly into Delhi, then drive to Agra. Book your session in US dollars before you leave: the Sunrise Photoshoot is {usd:sunrise}, and in December and January the 10 a.m. version with a guide is {usd:winter-fog-photoshoot}. India is 10.5 hours ahead of New York and 13.5 hours ahead of Los Angeles in winter.',
+    published: '2026-12-04',
+    updated: '2026-12-04',
+    readingMinutes: 7,
+    image: '/photos/gallery/09.jpg',
+    imageAlt: 'A couple posed at the reflecting pool, the Taj Mahal centred behind',
+    category: 'India from abroad',
+    keywords: [
+      'taj mahal photoshoot for american tourists',
+      'taj mahal photographer for us travelers',
+      'india e-visa for us citizens taj mahal',
+      'taj mahal photoshoot price in usd',
+      'taj mahal trip from usa photographer',
+    ],
+    planIds: ['sunrise', 'solo-photoshoot', 'romantic-couple-shoot'],
+    sections: [
+      {
+        heading: 'Before you book: the e-Visa',
+        body: [
+          'The Government of India runs the e-Visa portal at indianvisaonline.gov.in, and its list of eligible countries includes the USA. This is the official route for a tourist visa for most American visitors. Rules and fees change, so read the portal for your own dates before you pay anyone.',
+        ],
+        table: {
+          head: ['What', 'What the official portal says'],
+          rows: [
+            ['Who can apply', 'The USA is on the list of eligible countries'],
+            ['Types', 'A 30-day visa, a one-year visa and a five-year visa'],
+            ['When to apply', 'At least four days before the date of arrival, online'],
+            ['Passport', 'At least six months of validity when you apply'],
+            ['Where you can enter', 'Only through the designated airports; Delhi is on the list and Agra is not'],
+            ['Fee', 'Depends on your nationality, so check the portal for the current amount'],
+          ],
+        },
+      },
+      {
+        heading: 'Getting from the airport to Agra',
+        body: [
+          'Most visitors from the United States land in Delhi and reach Agra by road. The drive on the Yamuna Expressway takes about three to three and a half hours, so a sunrise session means an overnight in Agra, or a very early start from Delhi.',
+          'If you only have one day, we run a same-day Delhi to Agra tour with a car, a guide, a photographer and Taj Mahal tickets, from {usd:sunrise-luxury-innova} per person, planned around your group. For a longer trip, our Golden Triangle tour covers Delhi, Agra and Jaipur. The Taj Mahal is closed every Friday, so plan your Agra day around it.',
+        ],
+      },
+      {
+        heading: 'The time difference, and when your session happens',
+        body: [
+          'India Standard Time is UTC+5:30 and does not change for daylight saving. In winter that puts India 10.5 hours ahead of New York and Toronto and 13.5 hours ahead of Los Angeles. When the US clocks change in spring, the gap becomes 9.5 and 12.5 hours.',
+          'A session that starts at 7 a.m. in Agra is 8:30 p.m. the evening before in New York and 5:30 p.m. the evening before in Los Angeles. In practice that means we plan details with you on WhatsApp in your daytime, and your morning in Agra is your evening back home.',
+        ],
+      },
+      {
+        heading: 'What it costs in US dollars',
+        list: [
+          'Solo Portrait Photoshoot: from {usd:solo-photoshoot}',
+          'Sunrise Photoshoot: {usd:sunrise}',
+          'Romantic Couple Photoshoot: {usd:romantic-couple-shoot}',
+          'Winter Photoshoot with Guide, 10 a.m. start, December and January: {usd:winter-fog-photoshoot}',
+        ],
+        body: [
+          'Monument tickets are separate on the standalone photography sessions. The Taj Mahal ticket for foreign visitors is ₹1,100, plus ₹200 more for the main mausoleum, and the Taj Mahal is closed on Fridays. A 20 percent advance confirms your date and the balance is paid after the session. Photos arrive within 48 to 72 hours.',
+        ],
+      },
+      {
+        heading: 'A simple plan',
+        list: [
+          'Choose your month. October to March is the main season; December and January bring fog, which is why we start those sessions after 7 a.m.',
+          'Apply for the e-Visa at least four days before you fly, and check your passport.',
+          'Book your session and tell us your dates on WhatsApp, in your own daytime.',
+          'Fly into Delhi and plan the drive to Agra, or choose the same-day tour.',
+          'Keep a spare morning if your dates allow; fog and the Friday closure are the two things that move a plan.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'Do American citizens need a visa for India?',
+        answer:
+          'Yes. The Government of India lists the USA among the countries eligible for the online e-Visa. Apply on indianvisaonline.gov.in at least four days before you arrive, and check the current fee and rules for your dates.',
+      },
+      {
+        question: 'Can I enter India through Agra on an e-Visa?',
+        answer:
+          'The portal says e-Visa holders may enter only through designated airports, and Delhi is on that list while Agra is not. Most visitors fly into Delhi and drive to Agra.',
+      },
+      {
+        question: 'What is the time difference between the US and India?',
+        answer:
+          'India is 10.5 hours ahead of New York and 13.5 hours ahead of Los Angeles in winter. When US daylight saving time is in effect the gap is 9.5 and 12.5 hours.',
+      },
+      {
+        question: 'How much is a Taj Mahal photoshoot in US dollars?',
+        answer:
+          'The Solo Portrait Photoshoot is from {usd:solo-photoshoot}, the Sunrise Photoshoot is {usd:sunrise} and the Romantic Couple Photoshoot is {usd:romantic-couple-shoot}. Monument tickets are separate.',
+      },
+      {
+        question: 'How much is the Taj Mahal ticket for foreigners?',
+        answer:
+          'The Taj Mahal ticket for foreign visitors is ₹1,100, plus ₹200 more for the main mausoleum, according to the official ticketing page.',
+      },
+    ],
+    pitch: {
+      heading: 'If you would like us to plan it with you',
+      body: [
+        'Tell us your dates and who is travelling and we reply on WhatsApp with a fixed price. Our lead photographer holds the Ministry of Tourism permit for professional equipment at the Taj Mahal and shoots every session. The Sunrise Photoshoot starts from {usd:sunrise}.',
+      ],
+      whatsappText:
+        'Hello, I am travelling from the USA and would like to book a Taj Mahal photoshoot. My dates are:',
+    },
+  },
+  {
+    slug: 'taj-mahal-photoshoot-for-canadian-travelers',
+    title: 'Taj Mahal Photoshoot for Canadian Travelers: Passport, e-Arrival Card and Planning',
+    excerpt:
+      'What the Government of Canada and the Government of India ask of a Canadian visitor, and how to plan a professional photoshoot at the Taj Mahal around it.',
+    answer:
+      'A Canadian traveller needs an Indian e-Visa (Canada is on the Government of India’s eligible list), a passport valid for six months from the date of entry with two blank pages, and the e-Arrival Card, which the Government of Canada says to complete up to 72 hours before arrival. As of 6 November 2026 its advice for India is to exercise a high degree of caution, with regional advisories that do not name Agra or Delhi. Book your photoshoot in US dollars, from {usd:solo-photoshoot}, and plan around the 10.5 hour time difference from Toronto in winter.',
+    published: '2026-12-04',
+    updated: '2026-12-04',
+    readingMinutes: 6,
+    image: '/photos/gallery/18.jpg',
+    imageAlt: 'A couple photographed on the lawns with the Taj Mahal behind them',
+    category: 'India from abroad',
+    keywords: [
+      'taj mahal photoshoot for canadian tourists',
+      'india travel from canada photographer',
+      'india e-visa for canadian citizens',
+      'canadian travelling to india passport requirements',
+      'taj mahal trip from toronto',
+    ],
+    planIds: ['sunrise', 'solo-photoshoot', 'romantic-couple-shoot'],
+    sections: [
+      {
+        heading: 'What Canada asks of you',
+        body: [
+          'The Government of Canada’s travel advice for India, on travel.gc.ca, is the place to start. As of 6 November 2026 it advises Canadians to exercise a high degree of caution in India, with regional advisories, and to avoid all travel to Jammu and Kashmir (except Ladakh) and to areas within 10 kilometres of the Pakistan border. It advises against non-essential travel to Manipur. The advice does not name Agra, Delhi or Jaipur. It can change, so read it again before you fly.',
+        ],
+        table: {
+          head: ['What', 'What travel.gc.ca says'],
+          rows: [
+            ['Passport', 'Valid for six months from your date of entry into India, with two blank pages'],
+            ['Arrival card', 'Complete the e-Arrival Card up to 72 hours before you arrive'],
+            ['Length of stay', 'Tourist stays are capped at 180 consecutive days'],
+            ['Health', 'Keep routine vaccines up to date, and ask a travel health clinic about the rest; the page lists hepatitis B and typhoid among those recommended'],
+          ],
+        },
+      },
+      {
+        heading: 'What India asks of you',
+        body: [
+          'Canada is on the Government of India’s list of countries eligible for the online e-Visa, applied for at indianvisaonline.gov.in at least four days before you arrive. The portal offers 30-day, one-year and five-year visas, and the fee depends on your nationality. Read the portal for the current fee.',
+          'The portal says e-Visa holders may enter only through designated airports. Delhi is on the list and Agra is not, so most visitors fly into Delhi and drive to Agra, which takes about three to three and a half hours on the Yamuna Expressway.',
+        ],
+      },
+      {
+        heading: 'Time difference and your Agra morning',
+        body: [
+          'India is 10.5 hours ahead of Toronto and Montreal in winter, and 13.5 hours ahead of Vancouver. When Canadian clocks change in spring, those gaps shrink by an hour. A session that starts at 7 a.m. in Agra is 8:30 p.m. the evening before in Toronto, so we plan details with you on WhatsApp during your day.',
+        ],
+      },
+      {
+        heading: 'Prices in dollars, and what is not included',
+        list: [
+          'Solo Portrait Photoshoot: from {usd:solo-photoshoot}',
+          'Sunrise Photoshoot: {usd:sunrise}',
+          'Romantic Couple Photoshoot: {usd:romantic-couple-shoot}',
+          'Winter Photoshoot with Guide, 10 a.m. start, December and January: {usd:winter-fog-photoshoot}',
+        ],
+        body: [
+          'Prices are in US dollars. Monument tickets are separate: the Taj Mahal ticket for foreign visitors is ₹1,100, plus ₹200 for the main mausoleum, and the monument is closed on Fridays. A 20 percent advance confirms the date and the balance is paid after the session. Photos arrive within 48 to 72 hours.',
+          'Canada’s winter and India’s fog season fall together. If you travel in December or January, read our winter guide first; it explains why we start those sessions after 7 a.m.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'Do Canadians need a visa for India?',
+        answer:
+          'Yes. Canada is on the Government of India’s list of countries eligible for the online e-Visa. Apply on indianvisaonline.gov.in at least four days before you arrive.',
+      },
+      {
+        question: 'How long must my passport be valid for India?',
+        answer:
+          'The Government of Canada says your passport must be valid for six months from your date of entry into India and have two blank pages. The e-Visa portal asks for at least six months of validity when you apply, so check both against your dates.',
+      },
+      {
+        question: 'Do I need to fill in an arrival card?',
+        answer:
+          'The Government of Canada says to complete the e-Arrival Card up to 72 hours before you arrive in India.',
+      },
+      {
+        question: 'Is it safe to visit the Taj Mahal and Agra?',
+        answer:
+          'As of 6 November 2026 the Government of Canada advises a high degree of caution in India with regional advisories, and none of them names Agra, Delhi or Jaipur. Read the current advice before you travel.',
+      },
+      {
+        question: 'What is the time difference between Toronto and India?',
+        answer:
+          'India is 10.5 hours ahead of Toronto in winter and 9.5 hours ahead when Canadian daylight saving time is in effect.',
+      },
+    ],
+    pitch: {
+      heading: 'If you would like us to plan it with you',
+      body: [
+        'Tell us your dates and who is travelling and we reply on WhatsApp with a fixed price. Our lead photographer holds the Ministry of Tourism permit for professional equipment at the Taj Mahal and shoots every session. Sessions start from {usd:solo-photoshoot}.',
+      ],
+      whatsappText:
+        'Hello, I am travelling from Canada and would like to book a Taj Mahal photoshoot. My dates are:',
+    },
+  },
+  {
+    slug: 'taj-mahal-photoshoot-for-australian-travelers',
+    title: 'Taj Mahal Photoshoot for Australian Travelers: Summer Holidays Meet Fog Season',
+    excerpt:
+      'Australian school holidays fall in India’s fog season. How to plan a professional photoshoot at the Taj Mahal around the time difference, the e-Visa and the December and January fog.',
+    answer:
+      'Australia’s summer holidays fall in December and January, which is also fog season at the Taj Mahal. If you travel then, book a session that starts after 7 a.m. and leaves room for the fog to thin; our 10 a.m. Winter Photoshoot with Guide is {usd:winter-fog-photoshoot}, and for other months the Sunrise Photoshoot is {usd:sunrise}. Australia is on the Government of India’s list of countries eligible for the online e-Visa, applied for at least four days before arrival. Sydney and Melbourne are 5.5 hours ahead of India in the Australian summer.',
+    published: '2026-12-04',
+    updated: '2026-12-04',
+    readingMinutes: 6,
+    image: '/photos/gallery/10.jpg',
+    imageAlt: 'A couple photographed on the marble platform at the Taj Mahal',
+    category: 'India from abroad',
+    keywords: [
+      'taj mahal photoshoot for australian tourists',
+      'india trip from australia photographer',
+      'india e-visa for australian citizens',
+      'taj mahal december school holidays fog',
+      'taj mahal trip from sydney',
+    ],
+    planIds: ['winter-fog-photoshoot', 'sunrise', 'romantic-couple-shoot'],
+    sections: [
+      {
+        heading: 'Summer holidays and fog season fall together',
+        body: [
+          'Many Australian families and couples travel over the December and January summer break, which is the same stretch when fog is common on Agra’s winter mornings and can hide the Taj Mahal until mid-morning or later. There is no reliable hour for it to clear.',
+          'So for those weeks we do two things. We start sessions after about 7 a.m., not in the dark at the gate opening, and for December and January we offer the Sunrise Photoshoot with a 10 a.m. start and a licensed guide included for {usd:winter-fog-photoshoot}. Our winter guide explains the reasoning, what to wear and a plan for a foggy morning.',
+        ],
+      },
+      {
+        heading: 'The e-Visa and the airports',
+        body: [
+          'Australia is on the Government of India’s list of countries eligible for the online e-Visa, applied for at indianvisaonline.gov.in at least four days before you arrive. The portal offers 30-day, one-year and five-year visas and asks for at least six months of passport validity when you apply. The fee depends on your nationality, so read the portal for the current amount.',
+          'The portal says e-Visa holders may enter only through designated airports; Delhi is on the list and Agra is not. Most visitors fly into Delhi and drive to Agra, about three to three and a half hours on the Yamuna Expressway. For current travel advice, read smartraveller.gov.au before you fly.',
+        ],
+      },
+      {
+        heading: 'Time difference from Australia',
+        table: {
+          head: ['Where', 'Compared with India (Australian summer)'],
+          rows: [
+            ['Sydney, Melbourne, Canberra, Hobart', '5.5 hours ahead of India'],
+            ['Brisbane', '4.5 hours ahead of India'],
+            ['Perth', '2.5 hours ahead of India'],
+          ],
+        },
+        body: [
+          'India Standard Time is UTC+5:30 and does not change. A 7 a.m. start in Agra is 12:30 p.m. the same day in Sydney, which makes planning details on WhatsApp easy. When Australian daylight saving ends in April the gap with Sydney and Melbourne shrinks by an hour.',
+        ],
+      },
+      {
+        heading: 'Prices in dollars, and what is not included',
+        list: [
+          'Winter Photoshoot with Guide, 10 a.m. start, December and January: {usd:winter-fog-photoshoot}',
+          'Sunrise Photoshoot: {usd:sunrise}',
+          'Romantic Couple Photoshoot: {usd:romantic-couple-shoot}',
+          'Solo Portrait Photoshoot: from {usd:solo-photoshoot}',
+        ],
+        body: [
+          'Prices are in US dollars. Monument tickets are separate: the Taj Mahal ticket for foreign visitors is ₹1,100, plus ₹200 for the main mausoleum, and the monument is closed on Fridays. A 20 percent advance confirms the date and the balance is paid after the session. Photos arrive within 48 to 72 hours.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'Do Australians need a visa for India?',
+        answer:
+          'Yes. Australia is on the Government of India’s list of countries eligible for the online e-Visa. Apply on indianvisaonline.gov.in at least four days before you arrive.',
+      },
+      {
+        question: 'Is the Taj Mahal foggy over the Australian summer holidays?',
+        answer:
+          'December and January are fog season in Agra. Fog can hide the Taj Mahal until mid-morning or later and there is no reliable hour for it to clear, which is why we start winter sessions after 7 a.m. and offer a 10 a.m. version.',
+      },
+      {
+        question: 'What is the time difference between Sydney and India?',
+        answer:
+          'Sydney and Melbourne are 5.5 hours ahead of India in the Australian summer and 4.5 hours ahead in the Australian winter.',
+      },
+      {
+        question: 'Which month is best for a Taj Mahal photoshoot from Australia?',
+        answer:
+          'October and November, and February and March, are usually clearer than December and January. If your dates are the school holidays, plan a flexible morning.',
+      },
+      {
+        question: 'How much is a Taj Mahal photoshoot in US dollars?',
+        answer:
+          'The Sunrise Photoshoot is {usd:sunrise} and the 10 a.m. Winter Photoshoot with Guide is {usd:winter-fog-photoshoot}. Monument tickets are separate.',
+      },
+    ],
+    pitch: {
+      heading: 'If you would like us to plan your holiday morning',
+      body: [
+        'Tell us your dates and who is travelling and we reply on WhatsApp with a fixed price and a plan for your morning, including what to do if the fog stays. The Winter Photoshoot with Guide is {usd:winter-fog-photoshoot}.',
+      ],
+      whatsappText:
+        'Hello, I am travelling from Australia and would like to book a Taj Mahal photoshoot. My dates are:',
+    },
+  },
 ];
 
 /** Agra articles first (the featured slot), then the world guides. */

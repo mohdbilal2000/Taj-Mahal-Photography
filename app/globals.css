@@ -396,6 +396,10 @@ html[data-reveal='on'] .reveal-stagger.is-in > *:nth-child(n + 6) { transition-d
 .collage-grid > *:nth-child(4n + 3) { --tilt: -0.9deg; }
 .collage-grid > *:nth-child(4n + 4) { --tilt: 1.5deg; }
 
+/* A list of articles is read, not browsed: tilted cards rotate the text and
+   blur it. Grids that carry reading text opt out and stay square. */
+.collage-grid.no-tilt > * { --tilt: 0deg; }
+
 /* A strip of washi tape over the top edge. Used sparingly — on the hero
    cluster and the moments wall, not on every card in a grid. */
 .taped::before {
