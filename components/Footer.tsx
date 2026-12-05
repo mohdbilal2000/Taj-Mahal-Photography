@@ -1,3 +1,4 @@
+import Image from 'next/image';
 import Link from 'next/link';
 import { Instagram, Mail, Phone, MapPin, Camera, Linkedin, Facebook } from 'lucide-react';
 import { SITE } from '@/lib/seo';
@@ -15,12 +16,13 @@ export default function Footer() {
           {/* Column 1 — Logo & Description */}
           <div>
             <Link href="/" className="flex flex-col items-start mb-6">
-              <span className="font-serif text-2xl font-bold tracking-tight text-white uppercase">
-                Taj Mahal
-              </span>
-              <span className="text-[10px] tracking-[0.2em] text-gold-400 uppercase">
-                Photography
-              </span>
+              <Image
+                src="/brand/logo-horizontal-light.png"
+                alt="Taj Mahal Photography"
+                width={484}
+                height={109}
+                className="h-12 w-auto"
+              />
             </Link>
             <p className="text-sm text-ink-400 leading-relaxed mb-6">
               Official Government Licensed Taj Mahal Photographer in Agra.

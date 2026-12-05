@@ -1,6 +1,7 @@
 'use client';
 
 import { useCallback, useEffect, useState } from 'react';
+import Image from 'next/image';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { Menu, X } from 'lucide-react';
@@ -92,20 +93,15 @@ export default function Header({ onLight = false }: { onLight?: boolean } = {}) 
               aria-label="Taj Mahal Photography — home"
               className="flex shrink-0 flex-col items-center"
             >
-              <span
-                className={`font-serif text-2xl font-bold uppercase tracking-tight transition-colors duration-300 ${
-                  dark ? 'text-ink-900' : 'text-white'
-                }`}
-              >
-                Taj Mahal
-              </span>
-              <span
-                className={`text-[10px] uppercase tracking-[0.2em] transition-colors duration-300 ${
-                  dark ? 'text-ink-800' : 'text-white'
-                }`}
-              >
-                Photography
-              </span>
+              {/* The mark on light backgrounds, the ivory version over the dark hero. */}
+              <Image
+                src={dark ? '/brand/logo-horizontal.png' : '/brand/logo-horizontal-light.png'}
+                alt="Taj Mahal Photography"
+                width={484}
+                height={109}
+                priority
+                className="h-11 w-auto sm:h-12"
+              />
             </Link>
 
             <nav aria-label="Main" className="hidden md:flex md:gap-6 lg:gap-8">
