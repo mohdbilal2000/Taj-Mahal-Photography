@@ -35,20 +35,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
       alternates: { languages: { ...serviceAlternates('sunrise', SITE.url), 'x-default': `${SITE.url}/services/sunrise` } },
     },
     {
-      url: `${SITE.url}/services/couple`,
-      lastModified: now,
-      changeFrequency: 'monthly',
-      priority: 0.8,
-      alternates: { languages: { ...serviceAlternates('couple', SITE.url), 'x-default': `${SITE.url}/services/couple` } },
-    },
-    {
-      url: `${SITE.url}/services/pre-wedding`,
-      lastModified: now,
-      changeFrequency: 'monthly',
-      priority: 0.8,
-      alternates: { languages: { ...serviceAlternates('pre-wedding', SITE.url), 'x-default': `${SITE.url}/services/pre-wedding` } },
-    },
-    {
       url: `${SITE.url}/services/taj-agra-fort`,
       lastModified: now,
       changeFrequency: 'monthly',

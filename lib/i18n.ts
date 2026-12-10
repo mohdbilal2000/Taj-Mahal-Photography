@@ -167,9 +167,9 @@ const RAW_LOCALES: LocaleContent[] = [
         name: 'Séance au lever du soleil',
         tagline: '120 photos et plus, 3 à 5 reels — le photographe vient à votre hôtel',
       },
-      'pre-wedding': {
-        name: 'Couple et pré-mariage',
-        tagline: '200 photos haute résolution, 30 clichés retouchés et une vidéo cinématographique',
+      'romantic-couple-shoot': {
+        name: 'Séance couple romantique',
+        tagline: 'Deux heures à deux : plus de 150 photos retouchées et 5 reels',
       },
       'guided-photo-tour-small': {
         name: 'Guide + photographe · 1 à 5 personnes',
@@ -299,9 +299,9 @@ const RAW_LOCALES: LocaleContent[] = [
         name: 'Sesión al amanecer',
         tagline: 'Más de 120 fotos y 3–5 reels — el fotógrafo va a tu hotel',
       },
-      'pre-wedding': {
-        name: 'Parejas y preboda',
-        tagline: '200 fotos en alta resolución, 30 editadas y un vídeo cinematográfico',
+      'romantic-couple-shoot': {
+        name: 'Sesión romántica de pareja',
+        tagline: 'Dos horas para los dos: más de 150 fotos editadas y 5 reels',
       },
       'guided-photo-tour-small': {
         name: 'Guía + fotógrafo · 1 a 5 personas',
@@ -430,9 +430,9 @@ const RAW_LOCALES: LocaleContent[] = [
         name: 'Sonnenaufgang-Shooting',
         tagline: '120+ Fotos und 3–5 Reels — der Fotograf kommt zu Ihrem Hotel',
       },
-      'pre-wedding': {
-        name: 'Paare und Pre-Wedding',
-        tagline: '200 Fotos in voller Auflösung, 30 bearbeitet, dazu ein cineastisches Video',
+      'romantic-couple-shoot': {
+        name: 'Romantisches Paarshooting',
+        tagline: 'Zwei Stunden für euch zwei: über 150 bearbeitete Fotos und 5 Reels',
       },
       'guided-photo-tour-small': {
         name: 'Guide + Fotograf · 1 bis 5 Personen',
@@ -561,9 +561,9 @@ const RAW_LOCALES: LocaleContent[] = [
         name: 'Servizio all’alba',
         tagline: 'Oltre 120 foto e 3–5 reel — il fotografo viene in hotel',
       },
-      'pre-wedding': {
-        name: 'Coppie e pre-matrimonio',
-        tagline: '200 foto in alta risoluzione, 30 ritoccate e un video cinematografico',
+      'romantic-couple-shoot': {
+        name: 'Servizio romantico di coppia',
+        tagline: 'Due ore per voi due: oltre 150 foto ritoccate e 5 reel',
       },
       'guided-photo-tour-small': {
         name: 'Guida + fotografo · 1–5 persone',
@@ -692,9 +692,9 @@ const RAW_LOCALES: LocaleContent[] = [
         name: 'Ensaio ao amanhecer',
         tagline: 'Mais de 120 fotos e 3–5 reels — o fotógrafo vai ao seu hotel',
       },
-      'pre-wedding': {
-        name: 'Casais e pré-wedding',
-        tagline: '200 fotos em alta resolução, 30 tratadas e um vídeo cinematográfico',
+      'romantic-couple-shoot': {
+        name: 'Ensaio romântico de casal',
+        tagline: 'Duas horas para vocês dois: mais de 150 fotos editadas e 5 reels',
       },
       'guided-photo-tour-small': {
         name: 'Guia + fotógrafo · 1 a 5 pessoas',
@@ -823,9 +823,9 @@ const RAW_LOCALES: LocaleContent[] = [
         name: 'Съёмка на рассвете',
         tagline: '120+ кадров и 3–5 рилсов — фотограф приезжает к вашему отелю',
       },
-      'pre-wedding': {
-        name: 'Пары и предсвадебная съёмка',
-        tagline: '200 кадров в высоком разрешении, 30 обработанных и кинематографичное видео',
+      'romantic-couple-shoot': {
+        name: 'Романтическая фотосессия для пар',
+        tagline: 'Два часа для двоих: более 150 обработанных фото и 5 рилсов',
       },
       'guided-photo-tour-small': {
         name: 'Гид + фотограф · 1–5 человек',
@@ -954,9 +954,9 @@ const RAW_LOCALES: LocaleContent[] = [
         name: '日の出の撮影',
         tagline: '120枚以上とリール3〜5本。カメラマンがホテルまで伺います',
       },
-      'pre-wedding': {
-        name: 'カップル・前撮り',
-        tagline: '高解像度200枚、補正済み30枚、シネマティック動画付き',
+      'romantic-couple-shoot': {
+        name: 'ロマンチック・カップルフォト',
+        tagline: '二人のための2時間：編集済み写真150枚以上とリール5本',
       },
       'guided-photo-tour-small': {
         name: 'ガイド＋撮影・1〜5名',
@@ -1084,9 +1084,9 @@ const RAW_LOCALES: LocaleContent[] = [
         name: '日出拍摄',
         tagline: '120张以上照片与3–5条短视频，摄影师到酒店与您会合',
       },
-      'pre-wedding': {
-        name: '情侣与婚纱写真',
-        tagline: '200张高清照片、30张精修，另含一条电影感视频',
+      'romantic-couple-shoot': {
+        name: '浪漫情侣拍摄',
+        tagline: '两人专属两小时：150多张精修照片和5条短视频',
       },
       'guided-photo-tour-small': {
         name: '导游＋摄影·1至5人',
@@ -1213,9 +1213,9 @@ const RAW_LOCALES: LocaleContent[] = [
         name: 'جلسة شروق الشمس',
         tagline: 'أكثر من 120 صورة و3 إلى 5 مقاطع قصيرة — المصوّر يأتي إلى فندقك',
       },
-      'pre-wedding': {
-        name: 'الأزواج وما قبل الزفاف',
-        tagline: '200 صورة بدقة عالية، 30 صورة معدّلة، وفيديو سينمائي',
+      'romantic-couple-shoot': {
+        name: 'جلسة تصوير رومانسية للأزواج',
+        tagline: 'ساعتان لكما: أكثر من 150 صورة معدّلة و5 مقاطع ريلز',
       },
       'guided-photo-tour-small': {
         name: 'مرشد + مصوّر · من 1 إلى 5 أشخاص',
@@ -1344,9 +1344,9 @@ const RAW_LOCALES: LocaleContent[] = [
         name: 'सनराइज़ शूट',
         tagline: '120+ फोटो और 3–5 रील — फोटोग्राफर आपके होटल पर मिलेगा',
       },
-      'pre-wedding': {
-        name: 'कपल और प्री-वेडिंग',
-        tagline: '200+ हाई-रेज़ोल्यूशन फोटो, 30 एडिटेड फोटो और एक सिनेमैटिक वीडियो',
+      'romantic-couple-shoot': {
+        name: 'रोमांटिक कपल फोटोशूट',
+        tagline: 'आप दोनों के लिए दो घंटे: 150+ एडिटेड फोटो और 5 रील',
       },
       'guided-photo-tour-small': {
         name: 'गाइड + फोटो · 1 से 5 लोग',

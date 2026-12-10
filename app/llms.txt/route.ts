@@ -32,7 +32,6 @@ const BODY = `# ${SITE.name}
 ## Photography Packages
 
 - [Sunrise Photoshoot — {usd:sunrise}](${SITE.url}/services/sunrise): 1.5–2 hour sunrise session, 120+ photos, 3–5 reels (solo/couple/family). The photographer meets you at your hotel; no car or transport is included. Customisable; 20% advance confirms the booking.
-- [Pre-Wedding & Couple — from {usd:pre-wedding}](${SITE.url}/services/couple): 2+ hour editorial session, 200+ high-resolution photos, 30 edited photos of your choice, 30-second cinematic video, posing direction. Customisable; 20% advance confirms the booking.
 - [Taj Mahal + Agra Fort Heritage Trail — {usd:taj-agra-fort}](${SITE.url}/services/taj-agra-fort): 5 hours, both UNESCO sites, 250+ photos.
 - [Full Day Agra Experience — {usd:full-day}](${SITE.url}/services/full-day): 8–10 hours, Taj Mahal + Agra Fort + Back Side of Taj, 350+ photos.
 

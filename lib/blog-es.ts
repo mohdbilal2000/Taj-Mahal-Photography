@@ -52,7 +52,7 @@ export const ES_GUIDES: LocaleGuide[] = [
       'taj mahal desde mexico',
       'como llegar al taj mahal desde mexico',
     ],
-    planIds: ['sunrise', 'romantic-couple-shoot', 'pre-wedding'],
+    planIds: ['sunrise', 'romantic-couple-shoot'],
     sections: [
       {
         heading: 'Cómo llegar',
@@ -210,7 +210,7 @@ export const ES_GUIDES: LocaleGuide[] = [
     excerpt:
       'Los precios reales de cada tipo de sesión, qué incluyen, qué se cobra aparte y las tres formas en que un presupuesto barato sale caro en la puerta.',
     answer:
-      'Un fotógrafo profesional en el Taj Mahal cuesta entre {usdc:min} y {usdc:max} según el paquete. Una sesión individual de una hora cuesta desde {usdc:solo-photoshoot}, la sesión al amanecer son {usdc:sunrise} con más de 120 fotos, una sesión romántica de pareja son {usdc:romantic-couple-shoot}, la de preboda parte de {usdc:pre-wedding}, guía y fotógrafo juntos desde {usdc:guided-photo-tour-small} para hasta cinco personas, y un día completo en el Taj Mahal, el Fuerte de Agra y el atardecer son {usdc:full-day}. Las entradas al monumento siempre se pagan aparte y las fija el Archaeological Survey of India, no el fotógrafo.',
+      'Un fotógrafo profesional en el Taj Mahal cuesta entre {usdc:min} y {usdc:max} según el paquete. Una sesión individual de una hora cuesta desde {usdc:solo-photoshoot}, la sesión al amanecer son {usdc:sunrise} con más de 120 fotos, una sesión romántica de pareja (también para preboda) son {usdc:romantic-couple-shoot}, guía y fotógrafo juntos desde {usdc:guided-photo-tour-small} para hasta cinco personas, y un día completo en el Taj Mahal, el Fuerte de Agra y el atardecer son {usdc:full-day}. Las entradas al monumento siempre se pagan aparte y las fija el Archaeological Survey of India, no el fotógrafo.',
     published: FECHA,
     updated: FECHA,
     readingMinutes: 7,
@@ -238,7 +238,7 @@ export const ES_GUIDES: LocaleGuide[] = [
             ['Sesión individual · 1 hora', 'Desde {usdc:solo-photoshoot}: 60+ fotos editadas y 2 reels, el fotógrafo te recibe en tu hotel'],
             ['Sesión al amanecer · 1.5–2 horas', '{usdc:sunrise}: más de 120 fotos en alta resolución, 3–5 reels, el fotógrafo te recibe en tu hotel'],
             ['Sesión romántica de pareja · 2 horas', '{usdc:romantic-couple-shoot}: 150+ fotos editadas y 5 reels'],
-            ['Pareja / preboda · 2+ horas', 'Desde {usdc:pre-wedding}: 200+ fotos, 30 editadas a tu elección y un video cinematográfico'],
+            ['Pareja / preboda · 2 horas', '{usdc:romantic-couple-shoot}: 150+ fotos editadas y 5 reels'],
             ['Guía + fotógrafo · 1–5 personas', 'Desde {usdc:guided-photo-tour-small}: guía con licencia y fotógrafo, 40 fotos, 5 reels, medio día'],
             ['Guía + fotógrafo · 6–12 personas', 'Desde {usdc:guided-photo-tour-large}: 60 fotos, 7 reels, retratos de grupo e individuales'],
             ['Transporte + guía, sin fotografía', 'Desde {usdc:transport-guide}: coche privado con A/C, chofer y guía con licencia todo el día'],

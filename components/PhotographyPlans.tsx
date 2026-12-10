@@ -32,23 +32,22 @@ const plans = [
     bestFor: 'Couples, Solo Travelers, First-time Visitors'
   },
   {
-    id: 'pre-wedding',
-    name: 'Pre-Wedding & Couple',
-    tagline: 'Editorial Romance',
-    price: usdOf('pre-wedding'),
-    fromPrice: true,
-    duration: '2+ Hours',
-    description: 'Editorial-style romantic portraits celebrating your love story against the ultimate monument of love.',
-    aiSnippet: fillRates('Pre-wedding photography at the Taj Mahal starts from {usd:pre-wedding} USD for a 2+ hour session with more than 200 high-resolution photos, 30 professionally edited photos of your choice, and a 30-second cinematic video. Our licensed service includes authorized access to exclusive vantage points for uninterrupted romantic portraits.'),
+    id: 'romantic-couple-shoot',
+    name: 'Romantic Couple',
+    tagline: 'Two Hours for Two',
+    price: usdOf('romantic-couple-shoot'),
+    duration: '2 Hours',
+    description: 'A private romantic session for the two of you, with a licensed photographer directing the pose, the light and the moment.',
+    aiSnippet: fillRates('The Romantic Couple Photoshoot at the Taj Mahal is {usd:romantic-couple-shoot} USD for a 2 hour private session with 150+ edited photos and 5 reels, with posing direction and the official photography permit included. It suits honeymoons, anniversaries and pre-wedding shoots.'),
     features: [
       'Official Photography Permit Included',
-      '200+ High-Resolution Photos',
-      '30 Edited Photos (You Choose Which)',
-      '30 Second Cinematic Video',
-      'Posing Direction & Creative Styling',
+      '2 Hour Private Session',
+      '150+ Edited Photos',
+      '5 Reels',
+      'Pose and Expression Direction',
       'Customisable · 20% Advance Confirms Booking'
     ],
-    bestFor: 'Engagements, Pre-Weddings, Anniversaries',
+    bestFor: 'Honeymoons, Anniversaries, Pre-Weddings',
     popular: true
   },
   {

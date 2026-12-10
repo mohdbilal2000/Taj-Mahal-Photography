@@ -58,48 +58,11 @@ type ServiceData = {
  */
 const PACKAGES_WITHOUT_GUIDE = new Set([
   ...packagesData.packages.filter((p) => !p.guideIncluded).map((p) => p.id),
-  'couple',
   'taj-agra-fort',
   'full-day',
 ]);
 
 const RAW_SERVICES_DATA: Record<string, ServiceData> = {
-  couple: {
-    title: 'Couple & Pre-Wedding Photography',
-    description: 'Editorial-style romantic portraits celebrating your love story against the ultimate monument of love.',
-    metaDescription: fillRates('Couple and pre-wedding photoshoot at the Taj Mahal from {usd:pre-wedding} (about {inr:pre-wedding}): 2+ hours, 200+ photos, 30 edited photos and a cinematic video. Permit included.'),
-    quickAnswer:
-      'A 2+ hour editorial couple or pre-wedding photoshoot at the Taj Mahal in Agra. From {usd:pre-wedding} USD, includes 200+ high-resolution photos, 30 professionally edited photos of your choice, a 30-second cinematic video, posing direction, and an official government photography permit. Government-licensed photographer authorized to bring professional equipment inside the monument.',
-    longDescription:
-      'The Taj Mahal is the greatest monument to love ever built, making it the perfect backdrop for couple and pre-wedding photography. Our editorial-style sessions combine natural posing with creative direction to capture authentic emotion. We guide couples through the best angles, manage crowd movement for clean backgrounds, and utilize the changing light to create a diverse, magazine-worthy gallery.',
-    features: ['2+ Hour Session', '200+ High-Resolution Photos', '30 Edited Photos (You Choose Which)', '30 Second Cinematic Video', 'Posing Direction & Creative Styling', 'Customisable — 20% advance confirms the booking'],
-    price: usdOf('pre-wedding'),
-    duration: '2+ Hours',
-    bestFor: 'Engagements, Pre-Weddings, Anniversaries',
-    faqs: [
-      { question: 'How much does a couple photoshoot at the Taj Mahal cost?', answer: 'The Couple & Pre-Wedding package starts from {usd:pre-wedding} USD for a 2+ hour editorial session including 200+ high-resolution photos, 30 edited photos of your choice, and a 30-second cinematic video. A 20% advance confirms the booking.' },
-      { question: 'Can we change outfits during the shoot?', answer: 'Yes. Outfit changes are allowed outside the monument gates. We plan the outfit sequence in advance so you maximise the session time inside the Taj Mahal complex.' },
-      { question: 'Which photos get edited?', answer: 'You choose. After the gallery is delivered you pick any 30 photos and we professionally edit those.' },
-      { question: 'When will we receive our photos?', answer: 'A private online gallery with your high-resolution photos is delivered within 48 to 72 hours. Your 30 chosen photos are professionally edited and delivered alongside the gallery.' },
-    ],
-  },
-  'pre-wedding': {
-    title: 'Pre-Wedding Photography at the Taj Mahal',
-    description: 'Editorial-style romantic portraits celebrating your upcoming wedding at the monument of love.',
-    metaDescription: fillRates('Pre-wedding photoshoot at the Taj Mahal from {usd:pre-wedding} (about {inr:pre-wedding}) with a licensed photographer: 200+ photos, 30 edited, cinematic video. Permit included.'),
-    quickAnswer:
-      'A pre-wedding photoshoot at the Taj Mahal in Agra by a government-licensed photographer. From {usd:pre-wedding} USD for a 2+ hour session, 200+ high-resolution photos, 30 edited photos of your choice, and a 30-second cinematic video. Authorized to bring professional photo equipment inside the complex.',
-    longDescription:
-      'A pre-wedding photoshoot at the Taj Mahal creates timeless images for your wedding invitations, save-the-dates, and personal collection. We specialize in creating diverse looks within a single session, guiding you through formal portraits, candid interactions, and creative compositions that tell your unique story. Our knowledge of the monument ensures we capture every iconic angle while avoiding crowds.',
-    features: ['2+ Hour Session', '200+ High-Resolution Photos', '30 Edited Photos (You Choose Which)', '30 Second Cinematic Video', 'Posing Direction & Creative Styling', 'Customisable — 20% advance confirms the booking'],
-    price: usdOf('pre-wedding'),
-    duration: '2+ Hours',
-    bestFor: 'Couples planning their wedding',
-    faqs: [
-      { question: 'Is the Taj Mahal a good location for pre-wedding photos?', answer: 'Yes. The Taj Mahal is the most iconic monument-to-love in the world. Sunrise gives you soft golden light, fewer crowds, and a clean backdrop ideal for editorial pre-wedding portraits.' },
-      { question: 'Do we need a permit for a pre-wedding shoot?', answer: 'Yes — professional photography inside the Taj Mahal requires a permit issued by the Ministry of Tourism. The permit is included in this package.' },
-    ],
-  },
   'taj-agra-fort': {
     title: 'Taj Mahal + Agra Fort Heritage Trail Photography',
     description: 'A 5-hour photography trail covering both UNESCO World Heritage sites — Taj Mahal at sunrise and Agra Fort in morning light.',
@@ -130,7 +93,7 @@ const RAW_SERVICES_DATA: Record<string, ServiceData> = {
     bestFor: 'Influencers, content creators, VIPs, full-portfolio visits',
     faqs: [
       { question: 'What is Mehtab Bagh and why is it included?', answer: 'Mehtab Bagh is the garden complex directly opposite the Taj Mahal across the Yamuna river, originally part of the same Mughal landscape design. It is the best sunset vantage point for the Taj Mahal and provides the famous "back side" view.' },
-      { question: 'Can we add a pre-wedding component to the full day?', answer: 'Yes. The Pre-Wedding & Couple package ({usd:pre-wedding}) can be combined with the Full Day Experience for a customised quote. Contact us on WhatsApp to discuss.' },
+      { question: 'Can we add a couple session to the full day?', answer: 'Yes. The Romantic Couple Photoshoot ({usd:romantic-couple-shoot}) can be combined with the Full Day Experience for a customised quote. Contact us on WhatsApp to discuss.' },
       { question: 'Is transport included between locations?', answer: 'Yes. Dedicated A/C transport with a driver is included for the day, covering the three monuments and any lunch/refreshment stops.' },
     ],
   },
@@ -213,7 +176,7 @@ const RAW_SERVICES_DATA: Record<string, ServiceData> = {
     ],
     faqs: [
       { question: 'How much is the Romantic Couple Photoshoot?', answer: 'It is {usd:romantic-couple-shoot} USD for a 2-hour private session for two, with 150+ edited photos and 5 reels. We confirm the exact quote on WhatsApp before you book. Monument entry tickets are not included.' },
-      { question: 'How is this different from the Couple and Pre-Wedding package?', answer: 'The Romantic Couple Photoshoot is a focused 2-hour session for honeymoons, anniversaries and date-day trips. The Couple and Pre-Wedding package is the bigger production for engaged couples: 2+ hours, 200+ photos, 30 edited photos of your choice and a cinematic video.' },
+      { question: 'Can we use this for a pre-wedding or engagement shoot?', answer: 'Yes. It is a 2 hour private session for the two of you, so it works for a pre-wedding or engagement shoot as well as a honeymoon or anniversary. Bring a second outfit if you like and tell us on WhatsApp what you have in mind.' },
       { question: 'Can we bring more than one outfit?', answer: 'Yes, tell us before the day and we will plan the time and the locations around your outfits.' },
       { question: 'Is a guide included?', answer: 'No. This is a photography-only session, and inside the Taj Mahal a guide is not permitted alongside a photographer. If you want a guide for Agra Fort and the rest of the day, choose a Guide + Photo tour.' },
       { question: 'Do I need a permit for a professional photographer?', answer: 'The official photography permit is included. Professional equipment needs a permit that only a licensed photographer can hold, so we arrange it.' },

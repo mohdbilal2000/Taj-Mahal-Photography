@@ -76,22 +76,6 @@ export default function Footer() {
               </li>
               <li>
                 <Link
-                  href="/services/couple"
-                  className="inline-flex items-center min-h-[40px] text-ink-400 hover:text-white transition-colors"
-                >
-                  Couple Photography
-                </Link>
-              </li>
-              <li>
-                <Link
-                  href="/services/pre-wedding"
-                  className="inline-flex items-center min-h-[40px] text-ink-400 hover:text-white transition-colors"
-                >
-                  Pre-Wedding Shoot
-                </Link>
-              </li>
-              <li>
-                <Link
                   href="/services/guided-photo-tour-small"
                   className="inline-flex items-center min-h-[40px] text-ink-400 hover:text-white transition-colors"
                 >

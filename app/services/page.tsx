@@ -32,13 +32,6 @@ const services = [
     price: usdOf('sunrise'),
   },
   {
-    id: 'couple',
-    title: 'Couple & Pre-Wedding Photography',
-    description: 'Celebrate your love story at the ultimate monument of love. We provide editorial-style posing guidance while capturing candid, romantic moments.',
-    features: ['2+ Hour Session', '200+ High-Resolution Photos', '30 Edited Photos (you choose which)', '30 Second Cinematic Video', 'Posing direction', 'Customisable — 20% advance confirms booking'],
-    price: usdOf('pre-wedding'),
-  },
-  {
     id: 'romantic-couple-shoot',
     title: 'Romantic Couple Photoshoot',
     description: 'A softer, shorter alternative to a full pre-wedding shoot: two hours for the two of you, with a licensed photographer directing the pose, the light and the moment. Made for honeymoons, anniversaries and date-day trips.',

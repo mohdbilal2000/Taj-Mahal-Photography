@@ -248,7 +248,7 @@ export const WORLD_POSTS: BlogPost[] = [
       'family portrait tips',
       'stiff photos fix',
     ],
-    planIds: ['pre-wedding', 'sunrise'],
+    planIds: ['romantic-couple-shoot', 'sunrise'],
     sections: [
       {
         heading: 'It is a feeling problem, not a posing problem',
@@ -365,7 +365,7 @@ export const WORLD_POSTS: BlogPost[] = [
     pitchIntro:
       'We welcome American photographers and travellers in Agra. If India is on your list, we can plan the sunrise and handle the permit for you.',
     waText: 'Hi, I am traveling from the USA and would like a photoshoot at the Taj Mahal. My dates are:',
-    planIds: ['sunrise', 'pre-wedding'],
+    planIds: ['sunrise', 'romantic-couple-shoot'],
   }),
   destination({
     slug: 'best-photography-locations-mexico',
@@ -422,7 +422,7 @@ export const WORLD_POSTS: BlogPost[] = [
     pitchIntro:
       'We welcome guests from Mexico and Latin America at the Taj Mahal. If you are planning a trip to India, we can plan the sunrise and handle the permit.',
     waText: 'Hola, viajo desde México y quiero una sesión de fotos en el Taj Mahal. Mis fechas son:',
-    planIds: ['sunrise', 'pre-wedding'],
+    planIds: ['sunrise', 'romantic-couple-shoot'],
   }),
   destination({
     slug: 'best-photography-locations-europe',
@@ -533,7 +533,7 @@ export const WORLD_POSTS: BlogPost[] = [
     pitchIntro:
       'We welcome British guests in Agra. If you are planning India, we can organise the shoot around your itinerary.',
     waText: 'Hi, I am traveling from the UK and would like a photoshoot at the Taj Mahal. My dates are:',
-    planIds: ['sunrise', 'pre-wedding'],
+    planIds: ['sunrise', 'romantic-couple-shoot'],
   }),
   destination({
     slug: 'best-photography-locations-canada',
@@ -644,7 +644,7 @@ export const WORLD_POSTS: BlogPost[] = [
     pitchIntro:
       'We welcome guests from Australia in Agra. If India is on your list, we can plan the shoot around your arrival and hotel.',
     waText: 'Hi, I am traveling from Australia and would like a photoshoot at the Taj Mahal. My dates are:',
-    planIds: ['sunrise', 'pre-wedding'],
+    planIds: ['sunrise', 'romantic-couple-shoot'],
   }),
 
   /* ───────────────────────── India from abroad ───────────────────────── */
@@ -669,7 +669,7 @@ export const WORLD_POSTS: BlogPost[] = [
       'india photography itinerary',
       'first time india photography trip',
     ],
-    planIds: ['sunrise', 'guided-photo-tour-small', 'pre-wedding'],
+    planIds: ['sunrise', 'guided-photo-tour-small', 'romantic-couple-shoot'],
     sections: [
       {
         heading: 'Getting there',
@@ -749,7 +749,7 @@ export const WORLD_POSTS: BlogPost[] = [
       'sesion de fotos taj mahal',
       'india travel from mexico',
     ],
-    planIds: ['sunrise', 'pre-wedding', 'guided-photo-tour-small'],
+    planIds: ['sunrise', 'romantic-couple-shoot', 'guided-photo-tour-small'],
     sections: [
       {
         heading: 'Cómo llegar (getting there)',
@@ -826,7 +826,7 @@ export const WORLD_POSTS: BlogPost[] = [
       'india photography itinerary uk',
       'golden triangle photography',
     ],
-    planIds: ['sunrise', 'guided-photo-tour-small', 'pre-wedding'],
+    planIds: ['sunrise', 'guided-photo-tour-small', 'romantic-couple-shoot'],
     sections: [
       {
         heading: 'Flights and the first day',

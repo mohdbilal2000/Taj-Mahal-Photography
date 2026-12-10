@@ -17,7 +17,7 @@ import { fillRates } from '@/lib/rates';
 export const metadata: Metadata = {
   title: { absolute: fillRates('Plans & Prices: Taj Mahal Photography Packages from {usd:min}') },
   description:
-    fillRates('Every Taj Mahal photography plan in one place: solo from {usd:solo-photoshoot}, sunrise {usd:sunrise}, romantic couple {usd:romantic-couple-shoot}, pre-wedding, guide + photo tours and same-day luxury tours, with what is included and how to choose.'),
+    fillRates('Every Taj Mahal photography plan in one place: solo from {usd:solo-photoshoot}, sunrise {usd:sunrise}, romantic couple {usd:romantic-couple-shoot}, guide + photo tours and same-day luxury tours, with what is included and how to choose.'),
   alternates: { canonical: `${SITE.url}/plans` },
   openGraph: {
     title: 'Plans & Prices | Taj Mahal Photography',
@@ -31,7 +31,7 @@ const GROUPS = [
     id: 'photography',
     title: 'Photography sessions',
     blurb: 'A licensed photographer with you throughout, permit included. Inside the Taj Mahal a guide is not permitted alongside a photographer, so these are photography-only.',
-    ids: ['solo-photoshoot', 'sunrise', 'winter-fog-photoshoot', 'romantic-couple-shoot', 'pre-wedding'],
+    ids: ['solo-photoshoot', 'sunrise', 'winter-fog-photoshoot', 'romantic-couple-shoot'],
   },
   {
     id: 'guide-photo',

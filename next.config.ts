@@ -25,6 +25,19 @@ const nextConfig: NextConfig = {
   transpilePackages: ['motion'],
   async redirects() {
     return [
+      // The Couple & Pre-Wedding plan was retired; its pages now lead to the Romantic Couple Photoshoot.
+      { source: '/services/couple', destination: '/services/romantic-couple-shoot', permanent: true },
+      { source: '/services/pre-wedding', destination: '/services/romantic-couple-shoot', permanent: true },
+      { source: '/fr/seance-photo-couple-taj-mahal', destination: '/services/romantic-couple-shoot', permanent: true },
+      { source: '/es/sesion-fotos-pareja-taj-mahal', destination: '/services/romantic-couple-shoot', permanent: true },
+      { source: '/de/paar-fotoshooting-taj-mahal', destination: '/services/romantic-couple-shoot', permanent: true },
+      { source: '/it/servizio-fotografico-coppia-taj-mahal', destination: '/services/romantic-couple-shoot', permanent: true },
+      { source: '/pt/ensaio-casal-taj-mahal', destination: '/services/romantic-couple-shoot', permanent: true },
+      { source: '/ru/fotosessiya-pary-tadzh-mahal', destination: '/services/romantic-couple-shoot', permanent: true },
+      { source: '/ja/taj-mahal-couple-maedori', destination: '/services/romantic-couple-shoot', permanent: true },
+      { source: '/zh/taji-ling-qinglv-hunsha', destination: '/services/romantic-couple-shoot', permanent: true },
+      { source: '/ar/jalsat-taswir-azwaj-taj-mahal', destination: '/services/romantic-couple-shoot', permanent: true },
+      { source: '/hi/tajmahal-couple-pre-wedding-shoot', destination: '/services/romantic-couple-shoot', permanent: true },
       // Hindi guides retired: the studio serves international visitors, so each
       // Hindi guide now points at its English original.
       { source: '/hi/guides', destination: '/blog', permanent: true },

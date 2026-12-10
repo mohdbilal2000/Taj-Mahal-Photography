@@ -36,15 +36,6 @@ export const PLANS: Plan[] = [
     popular: true,
   },
   {
-    id: 'pre-wedding',
-    name: 'Couple & Pre-Wedding',
-    price: usdOf('pre-wedding'),
-    fromPrice: true,
-    tagline: '200+ high-resolution photos, 30 edited photos and a cinematic video',
-    duration: '2+ Hours',
-    badge: 'Couples\u2019 Favourite',
-  },
-  {
     id: 'romantic-couple-shoot',
     name: 'Romantic Couple Photoshoot',
     price: usdOf('romantic-couple-shoot'),
@@ -184,7 +175,7 @@ export const TANGA_PHOTO = '/photos/tanga-ride.jpg';
 /** The 5 plans surfaced in the homepage quick-book rail. */
 export const QUICK_BOOK_IDS = [
   'sunrise',
-  'pre-wedding',
+  'romantic-couple-shoot',
   'guided-photo-tour-small',
   'guided-photo-tour-large',
   'transport-guide',
@@ -207,7 +198,8 @@ export const TIMING_SLOTS = [
 
 /** Alternate slugs that should resolve to a canonical plan. */
 const PLAN_ALIASES: Record<string, string> = {
-  couple: 'pre-wedding',
+  couple: 'romantic-couple-shoot',
+  'pre-wedding': 'romantic-couple-shoot',
   'transport-photography': 'transport-guide',
 };
 

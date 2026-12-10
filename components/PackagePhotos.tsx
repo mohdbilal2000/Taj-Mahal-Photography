@@ -7,7 +7,7 @@ import { GALLERY } from '@/lib/gallery';
  * take the result on trust; five frames from real sessions is the proof.
  */
 export default function PackagePhotos({ planId, heading = 'Photos from this session' }: { planId: string; heading?: string }) {
-  const canonical = planId === 'couple' ? 'pre-wedding' : planId;
+  const canonical = planId === 'couple' || planId === 'pre-wedding' ? 'romantic-couple-shoot' : planId;
   const photos = GALLERY.filter((g) => g.planId === canonical).slice(0, 6);
   if (photos.length < 2) return null;
 

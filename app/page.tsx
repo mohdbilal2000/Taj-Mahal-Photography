@@ -124,7 +124,7 @@ export default async function Home() {
     videoObjectSchema({
       name: 'Cinematic edit from a Taj Mahal couple session',
       description:
-        'A 30-second cinematic edit filmed during a couple session at the Taj Mahal in Agra by a government-licensed photographer. Included with the Couple & Pre-Wedding package.',
+        'A 30-second cinematic edit filmed during a couple session at the Taj Mahal in Agra by a government-licensed photographer.',
       contentUrl: `${SITE.url}/videos/cinematic.mp4`,
       thumbnailUrl: `${SITE.url}/photos/gallery/05.jpg`,
       duration: 'PT27S',

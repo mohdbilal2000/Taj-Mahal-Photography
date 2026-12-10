@@ -67,37 +67,6 @@
       "guideNotice": "This is a photography-only session, so no guide is included. Inside the Taj Mahal a guide is not permitted alongside a photographer — your licensed photographer is with you throughout."
     },
     {
-      "id": "pre-wedding",
-      "num": "02",
-      "category": "photography",
-      "name": "Couple & Pre-Wedding Photography",
-      "short": "Couple & Pre-Wedding",
-      "subtitle": "Couples · Engagements · Anniversaries",
-      "usd": 199,
-      "fromPrice": true,
-      "duration": "2+ hours",
-      "guide": "Not included — this is a photography-only session",
-      "guideShort": "Not included — photography only",
-      "photographer": "Government-licensed photographer with you throughout",
-      "includes": [
-        "2+ hour editorial session",
-        "More than 200 high-resolution photos",
-        "30 edited photos — you choose which",
-        "30-second cinematic video",
-        "Posing direction throughout",
-        "Official photography permit included"
-      ],
-      "excludes": [
-        "Tour guide — this is a photography-only session",
-        "Monument entry tickets",
-        "Outfits, hair and make-up"
-      ],
-      "bestFor": "Pre-wedding shoots, engagements and anniversaries at the monument of love.",
-      "photographerShort": "Licensed photographer, with you throughout",
-      "guideIncluded": false,
-      "guideNotice": "This is a photography-only session, so no guide is included. Inside the Taj Mahal a guide is not permitted alongside a photographer — your licensed photographer is with you throughout."
-    },
-    {
       "id": "romantic-couple-shoot",
       "num": "03",
       "category": "photography",
@@ -329,7 +298,6 @@
       "perBooking": true,
       "appliesTo": [
         "sunrise",
-        "pre-wedding",
         "romantic-couple-shoot",
         "solo-photoshoot",
         "taj-agra-fort",
@@ -343,7 +311,6 @@
       "perBooking": true,
       "appliesTo": [
         "sunrise",
-        "pre-wedding",
         "romantic-couple-shoot",
         "solo-photoshoot",
         "guided-photo-tour-small",

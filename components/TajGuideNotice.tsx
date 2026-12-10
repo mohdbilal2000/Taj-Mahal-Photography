@@ -2,7 +2,8 @@ import { AlertTriangle, BadgeCheck } from 'lucide-react';
 import packagesData from '@/lib/packages.json';
 
 const ALIASES: Record<string, string> = {
-  couple: 'pre-wedding',
+  couple: 'romantic-couple-shoot',
+  'pre-wedding': 'romantic-couple-shoot',
   'transport-photography': 'transport-guide',
 };
 

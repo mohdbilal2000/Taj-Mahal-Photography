@@ -39,7 +39,7 @@ export const SITE = {
   title: fillRates('Taj Mahal Photographer & Photoshoot in Agra | From {usd:solo-photoshoot}'),
   description:
     fillRates(
-      'Government-licensed Taj Mahal photographer in Agra. Sunrise, couple and pre-wedding shoots from {usd:solo-photoshoot}, permit included, photos in 48–72 hours.',
+      'Government-licensed Taj Mahal photographer in Agra. Sunrise, couple and solo shoots from {usd:solo-photoshoot}, permit included, photos in 48–72 hours.',
     ),
   phone: '+918393010125',
   phoneDisplay: '+91 83930 10125',
@@ -207,7 +207,6 @@ export function localBusinessSchema() {
       name: 'Taj Mahal Photography & Tour Packages',
       itemListElement: [
         offerSchema('Taj Mahal Sunrise Photoshoot', usdOf('sunrise'), 'Avoid crowds, best light. 1.5–2 hour session, 120+ photos, 3–5 reels. Photographer meets you at your hotel; no transport included.', `${SITE.url}/services/sunrise`),
-        offerSchema('Pre-Wedding & Couple Photography', usdOf('pre-wedding'), 'Editorial romance at the monument of love. 2+ hours, 200+ high-resolution photos, 30 edited photos of your choice, 30-second cinematic video.', `${SITE.url}/services/couple`),
         offerSchema('Taj Mahal + Agra Fort Heritage Trail', usdOf('taj-agra-fort'), 'Both UNESCO sites in one day. 5 hours, 250+ natural high-resolution photos, transport included.', `${SITE.url}/services/taj-agra-fort`),
         offerSchema('Full Day Agra Experience', usdOf('full-day'), 'Taj Mahal, Agra Fort & back side coverage. 8-10 hours, 350+ natural high-resolution photos, 48-hour delivery.', `${SITE.url}/services/full-day`),
         offerSchema('Romantic Couple Photoshoot', usdOf('romantic-couple-shoot'), fillRates('A 2-hour private romantic session for two at the Taj Mahal with a government-licensed photographer. 150+ edited photos and 5 reels, {usd:romantic-couple-shoot} USD. Photography only; monument tickets not included.'), `${SITE.url}/services/romantic-couple-shoot`),

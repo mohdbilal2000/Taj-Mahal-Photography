@@ -55,45 +55,6 @@ const RAW_LOCALE_SERVICES: Partial<Record<LocaleCode, LocaleService[]>> = {
       ],
     },
     {
-      planId: 'pre-wedding',
-      slug: 'seance-photo-couple-taj-mahal',
-      title: 'Séance photo de couple et pré-mariage au Taj Mahal | dès 199 $',
-      description:
-        'Séance de couple ou pré-mariage au Taj Mahal : 200 photos haute résolution, 30 clichés retouchés et une vidéo cinématographique. Photographe agréé, direction de pose incluse.',
-      keywords: [
-        'séance photo couple taj mahal',
-        'pré-mariage taj mahal',
-        'photo de fiançailles inde',
-        'photographe mariage agra',
-      ],
-      h1: 'Séance de couple et pré-mariage au Taj Mahal',
-      answer:
-        'La séance de couple dure deux heures ou plus et donne plus de 200 photos en haute résolution, 30 clichés retouchés de votre choix et une courte vidéo cinématographique. Elle se fait au lever du soleil, avec direction de pose du début à la fin, et commence à 199 $ US selon la durée et les lieux retenus.',
-      intro: [
-        'Un couple qui n’a jamais posé devant un objectif a besoin d’être guidé, pas photographié de loin. La séance est donc dirigée : où regarder, où poser la main, quand marcher. Les images qui vous plairont le plus seront presque toujours celles prises entre deux poses.',
-        'Si vous apportez une tenue de rechange — un sari, une robe longue, une sherwani — nous organisons la séance en deux temps, autour du bassin puis dans les arcades latérales, où la lumière reste douce plus longtemps.',
-      ],
-      includes: [
-        'Plus de 200 photos en haute résolution, livrées intégralement',
-        '30 clichés retouchés, choisis par vous',
-        'Une vidéo cinématographique courte, montée pour les réseaux',
-        'Direction de pose pendant toute la séance',
-        'Deuxième tenue possible, itinéraire adapté en conséquence',
-      ],
-      faqs: [
-        {
-          question: 'Peut-on faire la séance au coucher du soleil ?',
-          answer:
-            'Oui, mais la lumière du matin est nettement meilleure et le site beaucoup moins fréquenté. Si le coucher du soleil est votre seule possibilité, nous privilégions Mehtab Bagh, en face du monument.',
-        },
-        {
-          question: 'Combien de temps à l’avance faut-il réserver ?',
-          answer:
-            'Deux à trois semaines en haute saison, de octobre à mars. Un acompte de 20 % confirme la date.',
-        },
-      ],
-    },
-    {
       planId: 'guided-photo-tour-small',
       slug: 'visite-guidee-photos-taj-mahal-petit-groupe',
       title: 'Visite guidée + photos au Taj Mahal · 1 à 5 personnes | dès 89 $',
@@ -248,45 +209,6 @@ const RAW_LOCALE_SERVICES: Partial<Record<LocaleCode, LocaleService[]>> = {
           question: '¿A qué hora empieza la sesión?',
           answer:
             'Entre las 5:15 y las 6:15 según la época del año. Confirmamos la hora exacta el día anterior, según el amanecer de esa fecha.',
-        },
-      ],
-    },
-    {
-      planId: 'pre-wedding',
-      slug: 'sesion-fotos-pareja-taj-mahal',
-      title: 'Sesión de pareja y preboda en el Taj Mahal | desde {usdc:pre-wedding}',
-      description:
-        'Sesión de pareja o preboda en el Taj Mahal: 200 fotos en alta resolución, 30 editadas y un vídeo cinematográfico. Fotógrafo con licencia y dirección de poses incluida.',
-      keywords: [
-        'sesión de fotos pareja taj mahal',
-        'preboda taj mahal',
-        'fotos de compromiso india',
-        'fotógrafo de bodas agra',
-      ],
-      h1: 'Sesión de pareja y preboda en el Taj Mahal',
-      answer:
-        'La sesión de pareja dura dos horas o más y entrega más de 200 fotos en alta resolución, 30 editadas a tu elección y un vídeo cinematográfico corto. Se hace al amanecer, con dirección de poses de principio a fin, y empieza en {usdc:pre-wedding} según la duración y los lugares elegidos.',
-      intro: [
-        'Una pareja que nunca ha posado necesita que alguien la guíe, no que la fotografíen de lejos. Por eso la sesión es dirigida: dónde mirar, dónde poner la mano, cuándo caminar. Las fotos que más os gustarán casi siempre son las de entre pose y pose.',
-        'Si traéis un cambio de ropa —un sari, un vestido largo, una sherwani— organizamos la sesión en dos partes: primero el estanque y después las arcadas laterales, donde la luz se mantiene suave más tiempo.',
-      ],
-      includes: [
-        'Más de 200 fotos en alta resolución, todas entregadas',
-        '30 fotos editadas, elegidas por vosotros',
-        'Un vídeo cinematográfico corto, montado para redes',
-        'Dirección de poses durante toda la sesión',
-        'Posibilidad de un segundo cambio de ropa, con recorrido adaptado',
-      ],
-      faqs: [
-        {
-          question: '¿Se puede hacer al atardecer?',
-          answer:
-            'Sí, pero la luz de la mañana es claramente mejor y hay mucha menos gente. Si solo podéis por la tarde, preferimos Mehtab Bagh, enfrente del monumento.',
-        },
-        {
-          question: '¿Con cuánta antelación hay que reservar?',
-          answer:
-            'Dos o tres semanas en temporada alta, de octubre a marzo. Un 20 % de señal fija la fecha.',
         },
       ],
     },
@@ -449,45 +371,6 @@ const RAW_LOCALE_SERVICES: Partial<Record<LocaleCode, LocaleService[]>> = {
       ],
     },
     {
-      planId: 'pre-wedding',
-      slug: 'paar-fotoshooting-taj-mahal',
-      title: 'Paar- und Pre-Wedding-Shooting am Taj Mahal | ab {usdc:pre-wedding}',
-      description:
-        'Paar- oder Pre-Wedding-Shooting am Taj Mahal: 200 Fotos in voller Auflösung, 30 bearbeitet und ein cineastisches Video. Lizenzierter Fotograf, Posenführung inklusive.',
-      keywords: [
-        'paar fotoshooting taj mahal',
-        'pre wedding shooting indien',
-        'verlobungsfotos taj mahal',
-        'hochzeitsfotograf agra',
-      ],
-      h1: 'Paar- und Pre-Wedding-Shooting am Taj Mahal',
-      answer:
-        'Das Paar-Shooting dauert zwei Stunden oder länger und liefert über 200 Fotos in voller Auflösung, 30 bearbeitete Aufnahmen nach Ihrer Wahl und ein kurzes cineastisches Video. Es findet zum Sonnenaufgang statt, mit durchgehender Posenführung, und beginnt bei {usdc:pre-wedding} je nach Dauer und gewählten Orten.',
-      intro: [
-        'Ein Paar, das noch nie vor einer Kamera gestanden hat, braucht Anleitung und nicht jemanden, der aus der Ferne fotografiert. Deshalb wird geführt: wohin schauen, wohin die Hand, wann losgehen. Die Bilder, die Ihnen am Ende am liebsten sind, entstehen fast immer zwischen zwei Posen.',
-        'Wenn Sie ein zweites Outfit mitbringen — einen Sari, ein langes Kleid, eine Sherwani — teilen wir das Shooting: erst das Wasserbecken, dann die Seitenarkaden, wo das Licht länger weich bleibt.',
-      ],
-      includes: [
-        'Über 200 Fotos in voller Auflösung, vollständig übergeben',
-        '30 bearbeitete Aufnahmen, von Ihnen ausgewählt',
-        'Ein kurzes cineastisches Video, für Social Media geschnitten',
-        'Posenführung während des gesamten Shootings',
-        'Zweites Outfit möglich, Ablauf wird darauf abgestimmt',
-      ],
-      faqs: [
-        {
-          question: 'Geht das Shooting auch zum Sonnenuntergang?',
-          answer:
-            'Ja, aber das Morgenlicht ist deutlich besser und es sind viel weniger Menschen da. Wenn nur der Abend geht, bevorzugen wir Mehtab Bagh gegenüber dem Monument.',
-        },
-        {
-          question: 'Wie früh sollte man buchen?',
-          answer:
-            'In der Hauptsaison von Oktober bis März zwei bis drei Wochen vorher. 20 % Anzahlung sichert das Datum.',
-        },
-      ],
-    },
-    {
       planId: 'guided-photo-tour-small',
       slug: 'gefuehrte-fototour-taj-mahal-kleine-gruppe',
       title: 'Geführte Tour + Fotos am Taj Mahal · 1 bis 5 Personen | ab {usdc:guided-photo-tour-small}',
@@ -642,45 +525,6 @@ const RAW_LOCALE_SERVICES: Partial<Record<LocaleCode, LocaleService[]>> = {
           question: 'A che ora inizia?',
           answer:
             'Tra le 5:15 e le 6:15 secondo la stagione. Confermiamo l’ora esatta il giorno prima, in base all’alba di quella data.',
-        },
-      ],
-    },
-    {
-      planId: 'pre-wedding',
-      slug: 'servizio-fotografico-coppia-taj-mahal',
-      title: 'Servizio di coppia e pre-matrimonio al Taj Mahal | da {usdc:pre-wedding}',
-      description:
-        'Servizio di coppia o pre-matrimonio al Taj Mahal: 200 foto in alta risoluzione, 30 ritoccate e un video cinematografico. Fotografo autorizzato, guida alle pose inclusa.',
-      keywords: [
-        'servizio fotografico coppia taj mahal',
-        'pre matrimonio taj mahal',
-        'foto fidanzamento india',
-        'fotografo matrimonio agra',
-      ],
-      h1: 'Servizio di coppia e pre-matrimonio al Taj Mahal',
-      answer:
-        'Il servizio di coppia dura due ore o più e consegna oltre 200 foto in alta risoluzione, 30 scatti ritoccati a vostra scelta e un breve video cinematografico. Si svolge all’alba, con guida alle pose dall’inizio alla fine, e parte da {usdc:pre-wedding} secondo durata e luoghi scelti.',
-      intro: [
-        'Una coppia che non ha mai posato davanti a un obiettivo va guidata, non fotografata da lontano. Per questo il servizio è diretto: dove guardare, dove mettere la mano, quando camminare. Le immagini che vi piaceranno di più saranno quasi sempre quelle tra una posa e l’altra.',
-        'Se portate un cambio d’abito — un sari, un vestito lungo, una sherwani — dividiamo il servizio in due parti: prima la vasca, poi le arcate laterali, dove la luce resta morbida più a lungo.',
-      ],
-      includes: [
-        'Oltre 200 foto in alta risoluzione, consegnate tutte',
-        '30 scatti ritoccati, scelti da voi',
-        'Un breve video cinematografico, montato per i social',
-        'Guida alle pose per tutta la durata',
-        'Secondo cambio d’abito possibile, con percorso adattato',
-      ],
-      faqs: [
-        {
-          question: 'Si può fare al tramonto?',
-          answer:
-            'Sì, ma la luce del mattino è decisamente migliore e il sito molto meno affollato. Se potete solo di sera, preferiamo Mehtab Bagh, di fronte al monumento.',
-        },
-        {
-          question: 'Quanto prima conviene prenotare?',
-          answer:
-            'Due o tre settimane in alta stagione, da ottobre a marzo. Un acconto del 20% blocca la data.',
         },
       ],
     },
@@ -843,45 +687,6 @@ const RAW_LOCALE_SERVICES: Partial<Record<LocaleCode, LocaleService[]>> = {
       ],
     },
     {
-      planId: 'pre-wedding',
-      slug: 'ensaio-casal-taj-mahal',
-      title: 'Ensaio de casal e pré-wedding no Taj Mahal | a partir de {usdc:pre-wedding}',
-      description:
-        'Ensaio de casal ou pré-wedding no Taj Mahal: 200 fotos em alta resolução, 30 tratadas e um vídeo cinematográfico. Fotógrafo licenciado, direção de poses incluída.',
-      keywords: [
-        'ensaio casal taj mahal',
-        'pré wedding taj mahal',
-        'ensaio noivado índia',
-        'fotógrafo casamento agra',
-      ],
-      h1: 'Ensaio de casal e pré-wedding no Taj Mahal',
-      answer:
-        'O ensaio de casal dura duas horas ou mais e entrega mais de 200 fotos em alta resolução, 30 tratadas à sua escolha e um vídeo cinematográfico curto. É feito ao amanhecer, com direção de poses do início ao fim, e começa em {usdc:pre-wedding} conforme a duração e os locais escolhidos.',
-      intro: [
-        'Um casal que nunca posou precisa de direção, não de alguém fotografando de longe. Por isso o ensaio é conduzido: para onde olhar, onde pôr a mão, quando caminhar. As fotos de que vocês vão gostar mais são quase sempre as de entre uma pose e outra.',
-        'Se levarem uma segunda roupa — um sári, um vestido longo, uma sherwani — dividimos o ensaio: primeiro o espelho d’água, depois as arcadas laterais, onde a luz continua suave por mais tempo.',
-      ],
-      includes: [
-        'Mais de 200 fotos em alta resolução, todas entregues',
-        '30 fotos tratadas, escolhidas por vocês',
-        'Um vídeo cinematográfico curto, editado para redes sociais',
-        'Direção de poses durante todo o ensaio',
-        'Segunda troca de roupa possível, com roteiro ajustado',
-      ],
-      faqs: [
-        {
-          question: 'Dá para fazer ao pôr do sol?',
-          answer:
-            'Dá, mas a luz da manhã é bem melhor e há muito menos gente. Se só o fim do dia for possível, preferimos Mehtab Bagh, em frente ao monumento.',
-        },
-        {
-          question: 'Com quanta antecedência reservar?',
-          answer:
-            'Duas a três semanas na alta temporada, de outubro a março. Um sinal de 20% garante a data.',
-        },
-      ],
-    },
-    {
       planId: 'guided-photo-tour-small',
       slug: 'tour-guiado-fotos-taj-mahal-grupo-pequeno',
       title: 'Tour guiado + fotos no Taj Mahal · 1 a 5 pessoas | a partir de {usdc:guided-photo-tour-small}',
@@ -1036,45 +841,6 @@ const RAW_LOCALE_SERVICES: Partial<Record<LocaleCode, LocaleService[]>> = {
           question: 'Во сколько начинаем?',
           answer:
             'Между 5:15 и 6:15 в зависимости от сезона. Точное время подтверждаем накануне, по рассвету этого дня.',
-        },
-      ],
-    },
-    {
-      planId: 'pre-wedding',
-      slug: 'fotosessiya-pary-tadzh-mahal',
-      title: 'Парная и предсвадебная фотосессия у Тадж-Махала | от {usdc:pre-wedding}',
-      description:
-        'Парная или предсвадебная съёмка у Тадж-Махала: 200 кадров в высоком разрешении, 30 обработанных и кинематографичное видео. Лицензированный фотограф, помощь с позами.',
-      keywords: [
-        'парная фотосессия тадж махал',
-        'предсвадебная съёмка индия',
-        'фото на годовщину тадж махал',
-        'свадебный фотограф агра',
-      ],
-      h1: 'Парная и предсвадебная съёмка у Тадж-Махала',
-      answer:
-        'Парная съёмка длится два часа и более и даёт более 200 кадров в высоком разрешении, 30 обработанных по вашему выбору и короткое кинематографичное видео. Проходит на рассвете, с подсказками по позам от начала до конца, и начинается от {usdc:pre-wedding} в зависимости от длительности и локаций.',
-      intro: [
-        'Паре, которая никогда не позировала, нужна не съёмка издалека, а режиссура: куда смотреть, куда положить руку, когда идти. Самыми любимыми почти всегда оказываются кадры между позами.',
-        'Если берёте вторую смену одежды — сари, длинное платье, шервани — делим съёмку на две части: сначала бассейн, затем боковые аркады, где свет дольше остаётся мягким.',
-      ],
-      includes: [
-        'Более 200 кадров в высоком разрешении, отдаём все',
-        '30 обработанных кадров по вашему выбору',
-        'Короткое кинематографичное видео, смонтированное для соцсетей',
-        'Подсказки по позам в течение всей съёмки',
-        'Возможна вторая смена одежды, маршрут подстраиваем',
-      ],
-      faqs: [
-        {
-          question: 'Можно на закате?',
-          answer:
-            'Можно, но утренний свет заметно лучше, а людей значительно меньше. Если подходит только вечер, предпочитаем Мехтаб Багх напротив монумента.',
-        },
-        {
-          question: 'За сколько бронировать?',
-          answer:
-            'За две-три недели в высокий сезон, с октября по март. Предоплата 20% закрепляет дату.',
         },
       ],
     },
@@ -1237,45 +1003,6 @@ const RAW_LOCALE_SERVICES: Partial<Record<LocaleCode, LocaleService[]>> = {
       ],
     },
     {
-      planId: 'pre-wedding',
-      slug: 'taj-mahal-couple-maedori',
-      title: 'タージ・マハルのカップル撮影・前撮り｜199米ドルから',
-      description:
-        'タージ・マハルでのカップル撮影・前撮り。高解像度200枚、補正済み30枚、シネマティック動画付き。公認カメラマンがポーズまでご案内します。',
-      keywords: [
-        'タージマハル カップル 撮影',
-        'タージマハル 前撮り',
-        'インド 前撮り ロケーション',
-        'アーグラ ウェディングフォト',
-      ],
-      h1: 'タージ・マハルのカップル撮影・前撮り',
-      answer:
-        'カップル撮影は2時間以上で、高解像度の写真200枚以上、ご指定の補正済み30枚、短いシネマティック動画をお渡しします。日の出の時間帯に、最初から最後までポーズをご案内しながら進め、所要時間と撮影場所に応じて199米ドルからとなります。',
-      intro: [
-        'カメラの前に立ち慣れていないお二人に必要なのは、遠くから撮られることではなく、案内されることです。どこを見るか、手をどこに置くか、いつ歩き出すか。あとで一番気に入る一枚は、たいていポーズの合間に生まれます。',
-        'お着替えをお持ちでしたら——サリー、ロングドレス、シェルワニ——撮影を二部に分けます。先に池、そのあと光が長くやわらかい側廊へ移ります。',
-      ],
-      includes: [
-        '高解像度の写真200枚以上、すべてお渡し',
-        'お選びいただいた補正済み30枚',
-        'SNS用に編集した短いシネマティック動画',
-        '撮影中ずっとポーズのご案内',
-        '二着目のお着替えも可能、進行を合わせます',
-      ],
-      faqs: [
-        {
-          question: '夕方の撮影もできますか。',
-          answer:
-            '可能ですが、朝の光のほうが明らかに良く、人も大幅に少ないです。夕方しかご都合がつかない場合は、対岸のメヘターブ・バーグをおすすめします。',
-        },
-        {
-          question: 'どれくらい前に予約すべきですか。',
-          answer:
-            '繁忙期の10月から3月は2〜3週間前が目安です。20%のお預かり金で日程が確定します。',
-        },
-      ],
-    },
-    {
       planId: 'guided-photo-tour-small',
       slug: 'gaido-tsuki-foto-tour-shoninzu',
       title: 'ガイド付きフォトツアー・1〜5名｜89米ドルから',
@@ -1428,39 +1155,6 @@ const RAW_LOCALE_SERVICES: Partial<Record<LocaleCode, LocaleService[]>> = {
       ],
     },
     {
-      planId: 'pre-wedding',
-      slug: 'taji-ling-qinglv-hunsha',
-      title: '泰姬陵情侣写真与婚纱前拍｜199美元起',
-      description:
-        '泰姬陵情侣写真或婚纱前拍：200张高清照片、30张精修、一条电影感视频。持证摄影师全程引导姿势。',
-      keywords: ['泰姬陵 情侣 写真', '泰姬陵 婚纱 拍摄', '印度 婚纱 旅拍', '阿格拉 婚纱摄影'],
-      h1: '泰姬陵情侣写真与婚纱前拍',
-      answer:
-        '情侣拍摄两小时以上，交付200张以上高清照片、由您挑选的30张精修，以及一条简短的电影感视频。在日出时段进行，全程引导姿势，依时长与取景地点，199美元起。',
-      intro: [
-        '没在镜头前站过的两个人需要的是引导，而不是被远远地拍。所以我们会说：看哪里、手放哪里、什么时候往前走。最后您最喜欢的那张，往往是两个姿势之间拍到的。',
-        '如果带了换装——纱丽、长裙、谢尔瓦尼——我们把拍摄分成两段：先水池，再到侧廊，那里的光线柔和得更久。',
-      ],
-      includes: [
-        '200张以上高清照片，全部交付',
-        '由您挑选的30张精修',
-        '一条为社交平台剪辑的电影感短视频',
-        '全程姿势引导',
-        '可换第二套服装，行程相应调整',
-      ],
-      faqs: [
-        {
-          question: '可以在日落时拍吗？',
-          answer:
-            '可以，但早晨的光线明显更好，人也少得多。如果只能傍晚，我们建议到对岸的月光花园（Mehtab Bagh）。',
-        },
-        {
-          question: '要提前多久预订？',
-          answer: '10月至次年3月旺季建议提前两到三周。支付20%定金即可锁定日期。',
-        },
-      ],
-    },
-    {
       planId: 'guided-photo-tour-small',
       slug: 'daoyou-sheying-tuan-xiao',
       title: '导游＋摄影一日游·1至5人｜89美元起',
@@ -1596,45 +1290,6 @@ const RAW_LOCALE_SERVICES: Partial<Record<LocaleCode, LocaleService[]>> = {
           question: 'في أي ساعة تبدأ الجلسة؟',
           answer:
             'بين 5:15 و6:15 حسب الموسم. نؤكد الوقت بدقة في اليوم السابق، بحسب شروق ذلك اليوم.',
-        },
-      ],
-    },
-    {
-      planId: 'pre-wedding',
-      slug: 'jalsat-taswir-azwaj-taj-mahal',
-      title: 'جلسة تصوير للأزواج وما قبل الزفاف في تاج محل | من 199 دولارًا',
-      description:
-        'جلسة للأزواج أو ما قبل الزفاف في تاج محل: 200 صورة بدقة عالية، 30 صورة معدّلة وفيديو سينمائي. مصوّر مرخّص وتوجيه كامل للوقفات.',
-      keywords: [
-        'تصوير أزواج تاج محل',
-        'تصوير ما قبل الزفاف الهند',
-        'صور ذكرى زواج تاج محل',
-        'مصور أعراس أجرا',
-      ],
-      h1: 'جلسة الأزواج وما قبل الزفاف في تاج محل',
-      answer:
-        'تستمر جلسة الأزواج ساعتين أو أكثر وتسلّم أكثر من 200 صورة بدقة عالية، و30 صورة معدّلة من اختيارك، وفيديو سينمائي قصير. تُنفَّذ عند الشروق مع توجيه للوقفات من البداية إلى النهاية، وتبدأ من 199 دولارًا حسب المدة والمواقع.',
-      intro: [
-        'الزوجان اللذان لم يقفا أمام كاميرا من قبل يحتاجان إلى توجيه، لا إلى من يصوّرهما من بعيد. لذلك تُدار الجلسة: إلى أين تنظر، وأين تضع يدك، ومتى تمشي. أحبّ الصور إليكما ستكون غالبًا تلك التي بين وقفة وأخرى.',
-        'إن أحضرتما ملابس ثانية — ساري أو فستانًا طويلًا أو شيرواني — نقسم الجلسة إلى جزأين: البركة أولًا، ثم الأروقة الجانبية حيث يبقى الضوء ناعمًا وقتًا أطول.',
-      ],
-      includes: [
-        'أكثر من 200 صورة بدقة عالية، تُسلَّم كاملة',
-        '30 صورة معدّلة تختارونها بأنفسكم',
-        'فيديو سينمائي قصير، مونتاج مناسب لوسائل التواصل',
-        'توجيه للوقفات خلال الجلسة كلها',
-        'إمكان تغيير ثانٍ للملابس مع تعديل المسار',
-      ],
-      faqs: [
-        {
-          question: 'هل يمكن التصوير عند الغروب؟',
-          answer:
-            'نعم، لكن ضوء الصباح أفضل بكثير والموقع أقل ازدحامًا. وإن كان الغروب وقتكم الوحيد، نفضّل حدائق مهتاب باغ المقابلة للضريح.',
-        },
-        {
-          question: 'كم قبل الموعد يُفضّل الحجز؟',
-          answer:
-            'من أسبوعين إلى ثلاثة في الموسم المرتفع، من أكتوبر إلى مارس. عربون 20% يثبّت التاريخ.',
         },
       ],
     },
@@ -1788,45 +1443,6 @@ const RAW_LOCALE_SERVICES: Partial<Record<LocaleCode, LocaleService[]>> = {
           question: 'शूट कितने बजे शुरू होता है?',
           answer:
             'मौसम के हिसाब से 5:15 से 6:15 के बीच। उस दिन के सूर्योदय के मुताबिक़ सही समय हम एक दिन पहले बता देते हैं।',
-        },
-      ],
-    },
-    {
-      planId: 'pre-wedding',
-      slug: 'tajmahal-couple-pre-wedding-shoot',
-      title: 'ताजमहल कपल और प्री-वेडिंग शूट | {usd:pre-wedding} से',
-      description:
-        'ताजमहल पर कपल या प्री-वेडिंग शूट: 200+ हाई-रेज़ोल्यूशन फोटो, 30 एडिटेड फोटो और एक सिनेमैटिक वीडियो। लाइसेंसी फोटोग्राफर, पोज़ की पूरी गाइडेंस।',
-      keywords: [
-        'ताजमहल कपल शूट',
-        'प्री वेडिंग शूट ताजमहल',
-        'आगरा प्री वेडिंग फोटोग्राफर',
-        'ताजमहल एनिवर्सरी शूट',
-      ],
-      h1: 'ताजमहल कपल और प्री-वेडिंग शूट',
-      answer:
-        'कपल शूट दो घंटे या उससे ज़्यादा का होता है और इसमें 200 से ज़्यादा हाई-रेज़ोल्यूशन फोटो, आपकी पसंद के 30 एडिटेड फोटो और एक छोटा सिनेमैटिक वीडियो मिलता है। यह सूर्योदय के समय होता है, शुरू से आख़िर तक पोज़ बताते हुए, और समय व लोकेशन के हिसाब से {usd:pre-wedding} से शुरू होता है।',
-      intro: [
-        'जिस जोड़े ने पहले कैमरे के सामने पोज़ नहीं दिया, उसे दूर से शूट किए जाने की नहीं, गाइडेंस की ज़रूरत होती है — कहाँ देखना है, हाथ कहाँ रखना है, कब चलना है। जो फोटो आपको सबसे ज़्यादा पसंद आएँगी, वो आम तौर पर दो पोज़ के बीच की होती हैं।',
-        'अगर दूसरा आउटफिट लाते हैं — साड़ी, लहंगा, शेरवानी — तो शूट दो हिस्सों में करते हैं: पहले हौज़ की तरफ़, फिर साइड के आर्च में, जहाँ रोशनी देर तक नरम रहती है।',
-      ],
-      includes: [
-        '200+ हाई-रेज़ोल्यूशन फोटो, सभी दी जाती हैं',
-        'आपकी चुनी हुई 30 एडिटेड फोटो',
-        'सोशल मीडिया के लिए कटा एक छोटा सिनेमैटिक वीडियो',
-        'पूरे शूट में पोज़ की गाइडेंस',
-        'दूसरा आउटफिट संभव, उसी हिसाब से रूट',
-      ],
-      faqs: [
-        {
-          question: 'सनसेट में शूट हो सकता है?',
-          answer:
-            'हो सकता है, पर सुबह की रोशनी साफ़ तौर पर बेहतर होती है और भीड़ बहुत कम। अगर शाम ही संभव है तो हम सामने वाले मेहताब बाग़ को चुनते हैं।',
-        },
-        {
-          question: 'कितने पहले बुक करना चाहिए?',
-          answer:
-            'अक्टूबर से मार्च के सीज़न में दो-तीन हफ़्ते पहले। 20% एडवांस से तारीख़ पक्की हो जाती है।',
         },
       ],
     },

@@ -86,7 +86,7 @@ const CORE_POSTS: BlogPost[] = [
       'tripod taj mahal',
       'taj mahal photo permission cost',
     ],
-    planIds: ['sunrise', 'pre-wedding'],
+    planIds: ['sunrise', 'romantic-couple-shoot'],
     sections: [
       {
         heading: 'The line between a tourist and a professional',
@@ -187,7 +187,7 @@ const CORE_POSTS: BlogPost[] = [
       'when to visit taj mahal for photos',
       'taj mahal weather by month',
     ],
-    planIds: ['sunrise', 'pre-wedding'],
+    planIds: ['sunrise', 'romantic-couple-shoot'],
     sections: [
       {
         heading: 'Why sunrise is not just a nice idea',
@@ -274,7 +274,7 @@ const CORE_POSTS: BlogPost[] = [
       'taj mahal photoshoot dress',
       'saree taj mahal photos',
     ],
-    planIds: ['pre-wedding', 'sunrise'],
+    planIds: ['romantic-couple-shoot', 'sunrise'],
     sections: [
       {
         heading: 'Colour is the whole decision',
@@ -348,7 +348,7 @@ const CORE_POSTS: BlogPost[] = [
       'engagement shoot agra',
       'taj mahal pre wedding cost',
     ],
-    planIds: ['pre-wedding', 'taj-agra-fort'],
+    planIds: ['romantic-couple-shoot', 'taj-agra-fort'],
     sections: [
       {
         heading: 'Start earlier than feels reasonable',
@@ -386,10 +386,9 @@ const CORE_POSTS: BlogPost[] = [
       {
         heading: 'What you leave with',
         list: [
-          'A 2+ hour session with a licensed photographer',
-          '200+ high-resolution photographs from the morning',
-          '30 edited photographs, the ones you choose',
-          'A 30-second cinematic edit and reels for the way you post',
+          'A 2 hour private session with a licensed photographer',
+          '150+ edited photographs',
+          '5 reels for the way you post',
           'Delivery inside 48 to 72 hours, to a private gallery',
         ],
       },
@@ -398,7 +397,7 @@ const CORE_POSTS: BlogPost[] = [
       {
         question: 'How much does a pre-wedding shoot at the Taj Mahal cost?',
         answer:
-          'Our Couple & Pre-Wedding package starts from {usd:pre-wedding} USD for a 2+ hour session with 200+ photographs, 30 edited images and a 30-second cinematic video. The photography permit is included; monument tickets are separate.',
+          'Our Romantic Couple Photoshoot is {usd:romantic-couple-shoot} USD for a 2 hour private session with 150+ edited photos and 5 reels. The photography permit is included; monument tickets are separate.',
       },
       {
         question: 'How far in advance should I book a pre-wedding shoot?',
@@ -649,7 +648,7 @@ const CORE_POSTS: BlogPost[] = [
     excerpt:
       'Real numbers for every kind of shoot, what is bundled into them, what is charged separately, and the three ways a cheap quote gets expensive at the gate.',
     answer:
-      'A professional photographer at the Taj Mahal costs between {usd:min} and {usd:max} USD depending on the package (about {inr:min} to {inr:max}). A two-hour sunrise session is {usd:sunrise} and includes 120+ edited photos; a couple or pre-wedding session starts at {usd:pre-wedding}; a guide and photographer together start at {usd:guided-photo-tour-small} for up to five guests; a full day covering the Taj Mahal, Agra Fort and the sunset view is {usd:full-day}. Monument entry tickets are always separate and are set by the Archaeological Survey of India, not by the photographer.',
+      'A professional photographer at the Taj Mahal costs between {usd:min} and {usd:max} USD depending on the package (about {inr:min} to {inr:max}). A two-hour sunrise session is {usd:sunrise} and includes 120+ edited photos; a couple session is {usd:romantic-couple-shoot}; a guide and photographer together start at {usd:guided-photo-tour-small} for up to five guests; a full day covering the Taj Mahal, Agra Fort and the sunset view is {usd:full-day}. Monument entry tickets are always separate and are set by the Archaeological Survey of India, not by the photographer.',
     published: '2026-02-02',
     updated: '2026-11-28',
     readingMinutes: 7,
@@ -663,7 +662,7 @@ const CORE_POSTS: BlogPost[] = [
       'agra photographer rates',
       'taj mahal photography package price',
     ],
-    planIds: ['sunrise', 'pre-wedding', 'guided-photo-tour-small'],
+    planIds: ['sunrise', 'romantic-couple-shoot', 'guided-photo-tour-small'],
     sections: [
       {
         heading: 'What each package actually costs',
@@ -676,7 +675,7 @@ const CORE_POSTS: BlogPost[] = [
             ['Solo portrait · 1 hour', 'From {both:solo-photoshoot} — 60+ edited photos, 2 reels, photographer meets you at your hotel'],
             ['Sunrise session · 1.5–2 hours', '{both:sunrise} — 120+ high-resolution photos, 3–5 reels, photographer meets you at your hotel'],
             ['Romantic couple · 2 hours', '{both:romantic-couple-shoot} — 150+ edited photos, 5 reels, photographer meets you at your hotel'],
-            ['Couple / pre-wedding · 2+ hours', 'From {both:pre-wedding} — 200+ photos, 30 edited to your choice, a cinematic video'],
+            ['Couple / pre-wedding · 2 hours', '{both:romantic-couple-shoot} — 150+ edited photos and 5 reels'],
             ['Guide + photographer · 1–5 guests', 'From {both:guided-photo-tour-small} — licensed guide and photographer, 40 photos, 5 reels, half day'],
             ['Guide + photographer · 6–12 guests', 'From {both:guided-photo-tour-large} — 60 photos, 7 reels, group and individual portraits'],
             ['Transport + guide, no photography', 'From {both:transport-guide} — private A/C car, driver and licensed guide for the day'],
@@ -744,7 +743,7 @@ const CORE_POSTS: BlogPost[] = [
       {
         question: 'Do you charge more for a pre-wedding shoot than a regular one?',
         answer:
-          'Yes, and the reason is the deliverable, not the occasion: a couple session runs longer, includes 30 photographs edited to your own selection and a cinematic video, and usually covers a second outfit change.',
+          'Yes, and the reason is the deliverable, not the occasion: a couple session runs two hours, includes 150+ edited photos and 5 reels, and usually covers a second outfit change.',
       },
       {
         question: 'Can I pay in Indian rupees?',
@@ -877,7 +876,7 @@ const CORE_POSTS: BlogPost[] = [
       'taj mahal instagram spots',
       'taj mahal photo locations',
     ],
-    planIds: ['sunrise', 'pre-wedding', 'guided-photo-tour-small'],
+    planIds: ['sunrise', 'romantic-couple-shoot', 'guided-photo-tour-small'],
     sections: [
       {
         heading: 'Walk them in this order, not the obvious one',
@@ -1134,7 +1133,7 @@ const CORE_POSTS: BlogPost[] = [
       'best weather taj mahal photos',
       'taj mahal in rain',
     ],
-    planIds: ['sunrise', 'pre-wedding'],
+    planIds: ['sunrise', 'romantic-couple-shoot'],
     sections: [
       {
         heading: 'What each season actually gives you',
@@ -1383,7 +1382,7 @@ const CORE_POSTS: BlogPost[] = [
       'weekend trip taj mahal from mumbai',
       'agra airport flights',
     ],
-    planIds: ['sunrise', 'pre-wedding', 'transport-guide'],
+    planIds: ['sunrise', 'romantic-couple-shoot', 'transport-guide'],
     sections: [
       {
         heading: 'The 36 hours',
@@ -1462,7 +1461,7 @@ const CORE_POSTS: BlogPost[] = [
       'asi permission taj mahal shoot',
       'couple photoshoot taj mahal rules',
     ],
-    planIds: ['pre-wedding', 'sunrise'],
+    planIds: ['romantic-couple-shoot', 'sunrise'],
     sections: [
       {
         heading: 'Why the internet contradicts itself',
@@ -1554,7 +1553,7 @@ const CORE_POSTS: BlogPost[] = [
       'maternity shoot agra',
       'babymoon india taj mahal',
     ],
-    planIds: ['sunrise', 'pre-wedding'],
+    planIds: ['sunrise', 'romantic-couple-shoot'],
     sections: [
       {
         heading: 'Why sunrise is not negotiable here',
@@ -1717,7 +1716,7 @@ const CORE_POSTS: BlogPost[] = [
       'taj mahal photographer scam',
       'approved photographer taj mahal identity card',
     ],
-    planIds: ['sunrise', 'pre-wedding', 'solo-photoshoot'],
+    planIds: ['sunrise', 'romantic-couple-shoot', 'solo-photoshoot'],
     sections: [
       {
         heading: 'What you can and cannot verify online',
@@ -1828,7 +1827,7 @@ const CORE_POSTS: BlogPost[] = [
       'taj mahal january sunrise time',
       'best time for taj mahal photoshoot in fog',
     ],
-    planIds: ['sunrise', 'romantic-couple-shoot', 'pre-wedding'],
+    planIds: ['sunrise', 'romantic-couple-shoot'],
     sections: [
       {
         heading: 'What winter gives you, in numbers',

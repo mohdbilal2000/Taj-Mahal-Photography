@@ -16,12 +16,12 @@ const services = [
     link: '/services/sunrise',
   },
   {
-    title: 'Couple & Pre-Wedding',
+    title: 'Romantic Couple Photoshoot',
     description:
       'Romantic, editorial-style portraits celebrating your love story against the ultimate monument of love.',
     image:
       '/photos/gallery/11.jpg',
-    link: '/services/couple',
+    link: '/services/romantic-couple-shoot',
   },
   {
     title: 'Guide + Photo Tour',

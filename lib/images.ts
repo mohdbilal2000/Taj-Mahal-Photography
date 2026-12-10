@@ -12,7 +12,6 @@ export const HERO_IMAGE = '/photos/hero.jpg';
 /** Card image per plan id. Keys match the ids in lib/plans.ts. */
 export const PLAN_IMAGES: Record<string, string> = {
   sunrise: '/photos/sunrise.jpg',
-  'pre-wedding': '/photos/pre-wedding.jpg',
   'romantic-couple-shoot': '/photos/romantic-couple-shoot.jpg',
   'solo-photoshoot': '/photos/solo-photoshoot.jpg',
   'guided-photo-tour-small': '/photos/gallery/41.jpg',
@@ -30,7 +29,8 @@ export const PLAN_IMAGES: Record<string, string> = {
 
 /** Alternate slugs that share a plan's photograph (see PLAN_ALIASES in plans.ts). */
 const IMAGE_ALIASES: Record<string, string> = {
-  couple: 'pre-wedding',
+  couple: 'romantic-couple-shoot',
+  'pre-wedding': 'romantic-couple-shoot',
   'transport-photography': 'transport-guide',
 };
 
