@@ -57,7 +57,7 @@ const RAW_LOCALE_SERVICES: Partial<Record<LocaleCode, LocaleService[]>> = {
     {
       planId: 'guided-photo-tour-small',
       slug: 'visite-guidee-photos-taj-mahal-petit-groupe',
-      title: 'Visite guidée + photos au Taj Mahal · 1 à 5 personnes | dès 89 $',
+      title: 'Visite guidée + photos au Taj Mahal · 1 à 5 personnes | dès 99 $',
       description:
         'Guide agréé et photographe réunis : Taj Mahal, Agra Fort et Mehtab Bagh pour 1 à 5 personnes, séance d’1 h 30. À l’intérieur du Taj Mahal, le guide ne peut pas accompagner le photographe.',
       keywords: [
@@ -68,7 +68,7 @@ const RAW_LOCALE_SERVICES: Partial<Record<LocaleCode, LocaleService[]>> = {
       ],
       h1: 'Visite guidée avec photographe · 1 à 5 personnes',
       answer:
-        'Cette formule réunit un guide agréé et un photographe professionnel sur une demi-journée, à partir de 89 $ US pour un à cinq participants, et couvre le Taj Mahal, Agra Fort et Mehtab Bagh ou Itimad-ud-Daulah. À l’intérieur du Taj Mahal, le règlement interdit qu’un guide accompagne un photographe : c’est donc le photographe qui vous accompagne, et le guide vous rejoint sur tous les autres monuments.',
+        'Cette formule réunit un guide agréé et un photographe professionnel sur une demi-journée, à partir de 99 $ US pour un à cinq participants, et couvre le Taj Mahal, Agra Fort et Mehtab Bagh ou Itimad-ud-Daulah. À l’intérieur du Taj Mahal, le règlement interdit qu’un guide accompagne un photographe : c’est donc le photographe qui vous accompagne, et le guide vous rejoint sur tous les autres monuments.',
       intro: [
         'La plupart des visiteurs repartent d’Agra avec soit des explications, soit des photographies. Ici vous avez les deux, pour le prix d’un guide et d’un photographe pris séparément, et sans deux réservations à coordonner.',
         'Comptez environ 1 h 30 de séance, sans poses figées. Le guide raconte la construction, les inscriptions et les détails que l’on ne remarque pas seul ; le photographe suit le groupe pendant ce temps.',
