@@ -187,7 +187,7 @@ export default function PhotographyPlans() {
                 <div className="mb-6">
                   <div className="flex items-end gap-2 mb-2">
                     <span className="text-3xl font-light text-ink-900">
-                      <Price planId={plan.id} usd={plan.price} hideCode />
+                      <Price planId={plan.id} usd={plan.price} fromPrice hideCode />
                     </span>
                     <span className="text-sm text-ink-500 mb-1">/ {plan.duration}</span>
                   </div>

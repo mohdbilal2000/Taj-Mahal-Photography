@@ -76,7 +76,7 @@ const RAW_FAQS: Faq[] = [
   {
     question: 'How much does a Taj Mahal photoshoot cost?',
     answer:
-      'The Taj Mahal Sunrise Photoshoot is {usd:sunrise} USD for a 1.5–2 hour session with 120+ photos and 3–5 reels; the photographer meets you at your hotel and no transport is included. The Romantic Couple Photoshoot is {usd:romantic-couple-shoot} for a 2 hour private session with 150+ edited photos and 5 reels. The Guide + Photo combo is from {usd:guided-photo-tour-small} for 1–5 guests and from {usd:guided-photo-tour-large} for 6–12 guests. Heritage Trail (Taj + Agra Fort) is {usd:taj-agra-fort} and Full Day Agra is {usd:full-day}. The Transport + Guide combo (private car + licensed guide, no photography) is a same-day Agra tour from {usd:transport-guide}. Every package is customisable and a 20% advance confirms the booking, with the balance paid after the tour. Same-day Sunrise Luxury Tours from Delhi start from {usd:sunrise-luxury-innova} per person (private Innova) and from {usd:sunrise-luxury-urbania} per person (Force Urbania luxury coach); exact quotes are confirmed on WhatsApp. All photography packages include the official permit; the luxury tours additionally include monument tickets and a private golf cart.',
+      'The Taj Mahal Sunrise Photoshoot is from {usd:sunrise} USD for a 1.5–2 hour session with 120+ photos and 3–5 reels; the photographer meets you at your hotel and no transport is included. The Romantic Couple Photoshoot is from {usd:romantic-couple-shoot} for a 2 hour private session with 150+ edited photos and 5 reels. The Guide + Photo combo is from {usd:guided-photo-tour-small} for 1–5 guests and from {usd:guided-photo-tour-large} for 6–12 guests. Heritage Trail (Taj + Agra Fort) is from {usd:taj-agra-fort} and Full Day Agra is from {usd:full-day}. The Transport + Guide combo (private car + licensed guide, no photography) is a same-day Agra tour from {usd:transport-guide}. Every package is customisable and a 20% advance confirms the booking, with the balance paid after the tour. Same-day Sunrise Luxury Tours from Delhi start from {usd:sunrise-luxury-innova} per person (private Innova) and from {usd:sunrise-luxury-urbania} per person (Force Urbania luxury coach); exact quotes are confirmed on WhatsApp. All photography packages include the official permit; the luxury tours additionally include monument tickets and a private golf cart.',
   },
   {
     question: 'How do I book a Taj Mahal photographer?',
@@ -131,17 +131,17 @@ const RAW_FAQS: Faq[] = [
   {
     question: 'Are monument entry tickets included in the photography packages?',
     answer:
-      'Monument entry tickets are not included in the standalone photography packages ({usd:guided-photo-tour-small} to {usd:full-day}). They ARE included in both Sunrise Luxury Tours from Delhi (both from {usd:sunrise-luxury-innova} per person). Foreign-national tickets to the Taj Mahal currently cost ₹1,100 plus ₹200 for the main mausoleum.',
+      'Monument entry tickets are not included in the standalone photography packages (from {usd:guided-photo-tour-small} to {usd:full-day}). They ARE included in both Sunrise Luxury Tours from Delhi (both from {usd:sunrise-luxury-innova} per person). Foreign-national tickets to the Taj Mahal currently cost ₹1,100 plus ₹200 for the main mausoleum.',
   },
   {
     question: 'Do you offer pre-wedding photography at the Taj Mahal?',
     answer:
-      'Yes. Our Romantic Couple Photoshoot ({usd:romantic-couple-shoot}) is a 2 hour private session that includes 150+ edited photos, 5 reels and posing direction, and it works well as a pre-wedding or engagement shoot. It is one of our most popular packages alongside the sunrise session.',
+      'Yes. Our Romantic Couple Photoshoot (from {usd:romantic-couple-shoot}) is a 2 hour private session that includes 150+ edited photos, 5 reels and posing direction, and it works well as a pre-wedding or engagement shoot. It is one of our most popular packages alongside the sunrise session.',
   },
   {
     question: 'Do you have a budget package that combines a guide and a photographer?',
     answer:
-      'Yes. Our Guided Tour + Photo combo covers the Taj Mahal, Agra Fort and Mehtab Bagh / Itmad-ud-Daulah with a licensed local guide and a professional photographer, both included. Inside the Taj Mahal itself a guide is not permitted alongside a photographer, so there your photographer takes you through; the guide is with you at every other monument. The small-group package starts from {usd:guided-photo-tour-small} USD for up to 5 guests (couples or small families) with 40 natural digital photos and 5 reels, and the large-group package starts from {usd:guided-photo-tour-large} USD for groups of 6 to 12 guests with 60 natural digital photos and 7 reels. A 20% advance confirms the booking and the balance is paid after the tour. Monument entry tickets are not included.',
+      'Yes. Our Guided Tour + Photo combo covers the Taj Mahal, Agra Fort and Mehtab Bagh / Itmad-ud-Daulah with a licensed local guide and a professional photographer, both included. Inside the Taj Mahal itself a guide is not permitted alongside a photographer, so there your photographer takes you through; the guide is with you at every other monument. The small-group package starts from {usd:guided-photo-tour-small} USD for up to 5 guests (couples or small families) with a 1.5-hour session, and the large-group package starts from {usd:guided-photo-tour-large} USD for groups of 6 to 12 guests with a 1.5-hour session. A 20% advance confirms the booking and the balance is paid after the tour. Monument entry tickets are not included.',
   },
   {
     question: 'Do you provide transport within Agra with a photographer or guide?',

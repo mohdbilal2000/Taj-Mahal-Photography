@@ -25,7 +25,8 @@ export type Plan = {
   needsRoute?: boolean;
 };
 
-export const PLANS: Plan[] = [
+// Every rate is a starting rate: all plans are customisable to the guest's day.
+export const PLANS: Plan[] = ([
   {
     id: 'sunrise',
     name: 'Taj Mahal Sunrise Photoshoot',
@@ -57,7 +58,7 @@ export const PLANS: Plan[] = [
     name: 'Guide + Photo · Small Group (1–5)',
     price: usdOf('guided-photo-tour-small'),
     fromPrice: true,
-    tagline: 'Licensed guide + photographer, 40 natural digital photos and 5 reels',
+    tagline: 'Licensed guide + photographer, 1.5 hour session',
     duration: 'Half Day',
     badge: 'Best Value',
   },
@@ -66,7 +67,7 @@ export const PLANS: Plan[] = [
     name: 'Guide + Photo · Large Group (6–12)',
     price: usdOf('guided-photo-tour-large'),
     fromPrice: true,
-    tagline: 'Same combo for bigger groups — 60 natural digital photos and 7 reels',
+    tagline: 'Same combo for bigger groups — 1.5 hour session',
     duration: 'Half Day',
   },
   {
@@ -145,7 +146,7 @@ export const PLANS: Plan[] = [
     badge: 'Last Minute',
     needsRoute: true,
   },
-];
+] as Plan[]).map((p) => ({ ...p, fromPrice: true }));
 
 /**
  * The optional licensed-guide add-on: one flat fee per booking, offered only

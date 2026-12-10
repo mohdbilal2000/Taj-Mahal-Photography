@@ -4,7 +4,7 @@ import { useRef } from 'react';
 import { motion, useInView } from 'motion/react';
 import Image from 'next/image';
 import Link from 'next/link';
-import { Check, Users, Camera, ShieldCheck, MapPin, Film } from 'lucide-react';
+import { Check, Users, Camera, ShieldCheck, MapPin } from 'lucide-react';
 import Price from './Price';
 import { planImage } from '@/lib/images';
 import { usdOf } from '@/lib/rates';
@@ -18,18 +18,16 @@ const packages = [
     capacity: 'Up to 5 guests',
     icon: Users,
     description:
-      'A guided walk through the Taj Mahal, Agra Fort and Mehtab Bagh / Itmad-ud-Daulah with a licensed local guide and a professional photographer. Includes 40 natural digital photos and 5 reels. Inside the Taj Mahal a guide is not allowed with a photographer, so your photographer takes you through the Taj.',
+      'A guided walk through the Taj Mahal, Agra Fort and Mehtab Bagh / Itmad-ud-Daulah with a licensed local guide and a professional photographer. Includes a 1.5-hour session. Inside the Taj Mahal a guide is not allowed with a photographer, so your photographer takes you through the Taj.',
     features: [
       'Licensed guide at Agra Fort, Mehtab Bagh & Itmad-ud-Daulah',
       'Professional photographer alongside',
-      '40 natural digital photos',
-      '5 reels (couple / solo / family)',
+      '1.5 hour session',
       'Best photo locations & pose assistance',
       'Up to 5 guests · customisable to your plans',
     ],
     bestFor: 'Couples, solo travellers, small families (1–5 guests)',
-    photos: '40 natural digital photos',
-    reels: '5 reels, cut for social',
+    photos: '1.5 hour session',
   },
   {
     id: 'guided-photo-tour-large',
@@ -39,18 +37,16 @@ const packages = [
     capacity: 'Up to 12 guests',
     icon: Users,
     description:
-      'The same guided tour and photography combo scaled up for larger groups of 6 to 12 guests. Group portraits plus individual portraits at the Taj Mahal, Agra Fort and Mehtab Bagh / Itmad-ud-Daulah, with 60 natural digital photos and 7 reels. Guides are not allowed inside the Taj Mahal alongside a photographer.',
+      'The same guided tour and photography combo scaled up for larger groups of 6 to 12 guests. Group portraits plus individual portraits at the Taj Mahal, Agra Fort and Mehtab Bagh / Itmad-ud-Daulah, with a 1.5-hour session. Guides are not allowed inside the Taj Mahal alongside a photographer.',
     features: [
       'Licensed guide at Agra Fort, Mehtab Bagh & Itmad-ud-Daulah',
       'Professional photographer alongside',
-      '60 natural digital photos',
-      '7 reels (group / solo / couple / kids / family)',
+      '1.5 hour session',
       'Group portraits AND individual portraits',
       'Best photo locations & pose assistance',
     ],
     bestFor: 'Families and groups travelling together (6–12 guests)',
-    photos: '60 natural digital photos',
-    reels: '7 reels, cut for social',
+    photos: '1.5 hour session',
     popular: true,
   },
 ];
@@ -86,8 +82,7 @@ export default function GuidedPhotoTours() {
             className="text-ink-700 text-lg"
           >
             Pair a licensed local guide with a professional photographer for a single, simple
-            price. Both packages cover the Taj Mahal and Agra Fort, deliver 30 natural digital
-            photos plus 30 premium printed copies, and include pose assistance at every iconic
+            price. Both packages cover the Taj Mahal and Agra Fort, are a 1.5-hour session, and include pose assistance at every iconic
             spot.
           </motion.p>
         </div>
@@ -128,7 +123,7 @@ export default function GuidedPhotoTours() {
                   </h3>
                   <div className="flex items-end gap-2 mb-1">
                     <span className="text-4xl font-light text-ink-900">
-                      <Price planId={pkg.id} usd={pkg.price} hideCode />
+                      <Price planId={pkg.id} usd={pkg.price} fromPrice hideCode />
                     </span>
                     <span className="text-sm text-ink-500 mb-1.5">/ from · {pkg.capacity}</span>
                   </div>
@@ -155,13 +150,6 @@ export default function GuidedPhotoTours() {
                       <div>
                         <p className="font-bold text-ink-900 uppercase tracking-wider mb-0.5">Guide</p>
                         <p className="text-ink-700">Licensed local guide</p>
-                      </div>
-                    </div>
-                    <div className="flex items-start gap-2 bg-marble-50 border border-marble-200 p-3 rounded">
-                      <Film className="w-4 h-4 text-gold-500 flex-shrink-0 mt-0.5" />
-                      <div>
-                        <p className="font-bold text-ink-900 uppercase tracking-wider mb-0.5">Reels</p>
-                        <p className="text-ink-700">{pkg.reels}</p>
                       </div>
                     </div>
                   </div>

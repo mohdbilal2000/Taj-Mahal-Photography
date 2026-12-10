@@ -44,7 +44,7 @@
       "short": "Sunrise Photoshoot",
       "subtitle": "Solo · Couple · Family",
       "usd": 120,
-      "fromPrice": false,
+      "fromPrice": true,
       "duration": "1.5–2 hours",
       "guide": "Not included — this is a photography-only session",
       "guideShort": "Not included — photography only",
@@ -74,7 +74,7 @@
       "short": "Romantic Couple Shoot",
       "subtitle": "Honeymoons · Anniversaries · Date-day",
       "usd": 200,
-      "fromPrice": false,
+      "fromPrice": true,
       "duration": "2 hours",
       "guide": "Not included — this is a photography-only session",
       "guideShort": "Not included — photography only",
@@ -144,8 +144,7 @@
       "includes": [
         "Licensed local guide for the monuments",
         "Professional photographer throughout",
-        "40 natural digital photos",
-        "5 reels (couple / solo / family)",
+        "1.5 hour session",
         "Taj Mahal, Agra Fort, Mehtab Bagh / Itmad-ud-Daulah",
         "Best photo locations & pose assistance",
         "Up to 5 guests"
@@ -176,8 +175,7 @@
       "includes": [
         "Licensed local guide for the monuments",
         "Professional photographer throughout",
-        "60 natural digital photos",
-        "7 reels (group / solo / couple / kids / family)",
+        "1.5 hour session",
         "Group portraits and individual portraits",
         "Taj Mahal, Agra Fort, Mehtab Bagh / Itmad-ud-Daulah",
         "Up to 12 guests"
@@ -229,7 +227,7 @@
       "id": "taj-agra-fort",
       "name": "Heritage Trail · Taj + Agra Fort",
       "usd": 399,
-      "fromPrice": false,
+      "fromPrice": true,
       "duration": "5 hours",
       "summary": "Both UNESCO sites, 250+ photos, transport between monuments."
     },
@@ -237,7 +235,7 @@
       "id": "full-day",
       "name": "Full Day Agra Experience",
       "usd": 499,
-      "fromPrice": false,
+      "fromPrice": true,
       "duration": "8–10 hours",
       "summary": "Taj Mahal, Agra Fort and the back-side sunset, 350+ photos."
     },
@@ -261,7 +259,7 @@
       "id": "winter-fog-photoshoot",
       "name": "Winter Photoshoot with Guide · 10 AM start (Dec–Jan)",
       "usd": 149.99,
-      "fromPrice": false,
+      "fromPrice": true,
       "duration": "10 AM start · December and January only",
       "summary": "The Sunrise Photoshoot moved to 10 AM for fog season, with a licensed guide included."
     },
@@ -285,7 +283,7 @@
       "id": "taj-fort-ada-point-couple",
       "name": "Taj + Agra Fort + ADA Point · Couple Photography Tour",
       "usd": 299,
-      "fromPrice": false,
+      "fromPrice": true,
       "duration": "Planned with you",
       "summary": "Photography only, entry tickets for two included, the whole of Agra for a couple."
     }

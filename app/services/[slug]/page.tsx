@@ -67,7 +67,7 @@ const RAW_SERVICES_DATA: Record<string, ServiceData> = {
     title: 'Taj Mahal + Agra Fort Heritage Trail Photography',
     description: 'A 5-hour photography trail covering both UNESCO World Heritage sites — Taj Mahal at sunrise and Agra Fort in morning light.',
     quickAnswer:
-      'A 5-hour Heritage Trail photography session covering the Taj Mahal at sunrise and Agra Fort in morning light. {usd:taj-agra-fort} USD, includes 250+ high-resolution photos, photography permits for both monuments, transport between them, historical context during the shoot, and 48-hour gallery delivery. Monument entry tickets not included.',
+      'A 5-hour Heritage Trail photography session covering the Taj Mahal at sunrise and Agra Fort in morning light. From {usd:taj-agra-fort} USD, includes 250+ high-resolution photos, photography permits for both monuments, transport between them, historical context during the shoot, and 48-hour gallery delivery. Monument entry tickets not included.',
     longDescription:
       'The Heritage Trail combines the two most iconic Mughal monuments in Agra into one visual story. We start at the Taj Mahal east gate for sunrise, capturing the changing colours on the marble for about two hours, then move to Agra Fort while the morning light is still soft. The licensed photographer is authorised at both monuments and knows the angles that frame the Taj Mahal from the fort balconies — the same view from which Shah Jahan reportedly gazed at the mausoleum during his imprisonment. 250+ high-resolution photos delivered within 48 to 72 hours.',
     features: ['5 Hour Session', '250+ High-Resolution Photos', 'Permits for Taj Mahal AND Agra Fort', 'Sunrise at Taj, Morning at Fort', 'Transport between monuments', 'Historical context during the shoot', '48-Hour Gallery Delivery'],
@@ -77,14 +77,14 @@ const RAW_SERVICES_DATA: Record<string, ServiceData> = {
     faqs: [
       { question: 'Are tickets to both monuments included?', answer: 'Monument entry tickets are not included in the Heritage Trail package; only the photography permits for both Taj Mahal and Agra Fort are included. Tickets can be purchased on the day, or upgrade to a Sunrise Luxury Tour from Delhi which bundles tickets.' },
       { question: 'How long is the gap between Taj Mahal and Agra Fort?', answer: 'Roughly 15 minutes by car. We aim to finish the Taj Mahal session by 8:30 AM and begin Agra Fort by 9:00 AM so the light is still soft.' },
-      { question: 'Can we add Mehtab Bagh (back side of the Taj)?', answer: 'Mehtab Bagh is included in the Full Day Agra Experience ({usd:full-day}). For the Heritage Trail, focus is on the two UNESCO sites.' },
+      { question: 'Can we add Mehtab Bagh (back side of the Taj)?', answer: 'Mehtab Bagh is included in the Full Day Agra Experience (from {usd:full-day}). For the Heritage Trail, focus is on the two UNESCO sites.' },
     ],
   },
   'full-day': {
     title: 'Full Day Agra Photography Experience',
     description: 'Complete photographic coverage of Agra — Taj Mahal, Agra Fort, and Mehtab Bagh (back side of Taj) — in a single 8–10 hour day.',
     quickAnswer:
-      'A full-day Agra photography experience covering the Taj Mahal at sunrise, Agra Fort in the morning, and Mehtab Bagh (back side of the Taj Mahal) at sunset. {usd:full-day} USD for 8–10 hours, 350+ high-resolution photos, monument permits, multiple outfit changes, dedicated A/C transport, and 48-hour gallery delivery.',
+      'A full-day Agra photography experience covering the Taj Mahal at sunrise, Agra Fort in the morning, and Mehtab Bagh (back side of the Taj Mahal) at sunset. From {usd:full-day} USD for 8–10 hours, 350+ high-resolution photos, monument permits, multiple outfit changes, dedicated A/C transport, and 48-hour gallery delivery.',
     longDescription:
       'The Full Day Agra Experience is our most comprehensive photography package for visitors based in Agra. Beginning at the Taj Mahal east gate for sunrise, the day moves through Agra Fort in the morning, an optional lunch break, and ends at Mehtab Bagh across the Yamuna river for the famous back-side sunset shot. The licensed photographer brings professional equipment to all three monuments. Multiple outfit changes are accommodated between locations, dedicated A/C transport handles the logistics, and 350+ high-resolution photos are delivered within 48 to 72 hours.',
     features: ['8–10 Hour Session', '350+ High-Resolution Photos', 'All Monument Photography Permits', 'Taj Mahal + Agra Fort + Mehtab Bagh', 'Multiple Outfit Changes', 'Dedicated A/C Transport', '48-Hour Gallery Delivery'],
@@ -93,22 +93,21 @@ const RAW_SERVICES_DATA: Record<string, ServiceData> = {
     bestFor: 'Influencers, content creators, VIPs, full-portfolio visits',
     faqs: [
       { question: 'What is Mehtab Bagh and why is it included?', answer: 'Mehtab Bagh is the garden complex directly opposite the Taj Mahal across the Yamuna river, originally part of the same Mughal landscape design. It is the best sunset vantage point for the Taj Mahal and provides the famous "back side" view.' },
-      { question: 'Can we add a couple session to the full day?', answer: 'Yes. The Romantic Couple Photoshoot ({usd:romantic-couple-shoot}) can be combined with the Full Day Experience for a customised quote. Contact us on WhatsApp to discuss.' },
+      { question: 'Can we add a couple session to the full day?', answer: 'Yes. The Romantic Couple Photoshoot (from {usd:romantic-couple-shoot}) can be combined with the Full Day Experience for a customised quote. Contact us on WhatsApp to discuss.' },
       { question: 'Is transport included between locations?', answer: 'Yes. Dedicated A/C transport with a driver is included for the day, covering the three monuments and any lunch/refreshment stops.' },
     ],
   },
   'guided-photo-tour-small': {
     title: 'Guided Tour + Photo Combo · Small Group (1–5 Guests)',
-    description: 'A licensed local guide across Agra plus a professional photographer at the Taj Mahal, with 40 natural digital photos and 5 reels. From {usd:guided-photo-tour-small} for up to 5 guests.',
+    description: 'A licensed local guide across Agra plus a professional photographer at the Taj Mahal, with a 1.5-hour session. From {usd:guided-photo-tour-small} for up to 5 guests.',
     quickAnswer:
-      'A budget-friendly guide + photographer combo at the Taj Mahal, Agra Fort and Mehtab Bagh / Itmad-ud-Daulah for 1 to 5 guests, from {usd:guided-photo-tour-small} USD. Includes a licensed local guide, a professional photographer, 40 natural digital photos and 5 reels. Inside the Taj Mahal itself a guide is not permitted alongside a photographer, so there your photographer takes you through; the guide is with you at Agra Fort, Mehtab Bagh and Itmad-ud-Daulah. A 20% advance confirms the booking and the balance is paid after the tour. Monument entry tickets are not included.',
+      'A budget-friendly guide + photographer combo at the Taj Mahal, Agra Fort and Mehtab Bagh / Itmad-ud-Daulah for 1 to 5 guests, from {usd:guided-photo-tour-small} USD. Includes a licensed local guide, a professional photographer and a 1.5-hour session. Inside the Taj Mahal itself a guide is not permitted alongside a photographer, so there your photographer takes you through; the guide is with you at Agra Fort, Mehtab Bagh and Itmad-ud-Daulah. A 20% advance confirms the booking and the balance is paid after the tour. Monument entry tickets are not included.',
     longDescription:
-      'This combo package pairs a licensed local guide with a professional photographer for a single fixed price across the Taj Mahal, Agra Fort and Mehtab Bagh / Itmad-ud-Daulah. A licensed local guide is included throughout and narrates the Mughal history at Agra Fort, Mehtab Bagh and Itmad-ud-Daulah, while the photographer captures you at every iconic vantage point — the reflecting pool, the elevated platform, the gardens at the Taj, the Diwan-i-Khas, Sheesh Mahal and the famous balcony view of the Taj from Agra Fort. You receive 40 natural digital photos and 5 reels (couple, solo or family). Best for couples, solo travellers and small families up to 5 guests, and the itinerary is customisable. A 20% advance confirms the booking; the balance is paid after the tour. Monument entry tickets are separate.',
+      'This combo package pairs a licensed local guide with a professional photographer for a single fixed price across the Taj Mahal, Agra Fort and Mehtab Bagh / Itmad-ud-Daulah. A licensed local guide is included throughout and narrates the Mughal history at Agra Fort, Mehtab Bagh and Itmad-ud-Daulah, while the photographer captures you at every iconic vantage point — the reflecting pool, the elevated platform, the gardens at the Taj, the Diwan-i-Khas, Sheesh Mahal and the famous balcony view of the Taj from Agra Fort. The session runs about 1.5 hours. Best for couples, solo travellers and small families up to 5 guests, and the itinerary is customisable. A 20% advance confirms the booking; the balance is paid after the tour. Monument entry tickets are separate.',
     features: [
       'Licensed local guide included — Agra Fort, Mehtab Bagh & Itmad-ud-Daulah',
       'Professional photographer alongside',
-      '40 natural digital photos',
-      '5 reels (couple / solo / family)',
+      '1.5 hour session',
       'Best photo locations & pose assistance',
       'Up to 5 guests — customisable to your plans',
       '20% advance confirms the booking, balance after the tour',
@@ -119,7 +118,7 @@ const RAW_SERVICES_DATA: Record<string, ServiceData> = {
     faqs: [
       { question: 'How many people does the small-group package cover?', answer: 'The from-{usd:guided-photo-tour-small} USD price is for up to 5 guests in total. For groups of 6 or more, the from-{usd:guided-photo-tour-large} large-group package is the right choice.' },
       { question: 'Are monument entry tickets included?', answer: 'No. Taj Mahal and Agra Fort entry tickets are not included and must be purchased separately. Photography permits ARE included.' },
-      { question: 'What do I receive?', answer: '40 natural digital photos delivered to a private gallery, plus 5 reels you can post straight to social media.' },
+      { question: 'What do I receive?', answer: 'The session runs about 1.5 hours across the monuments. Your photos are delivered to a private gallery after the tour, and the plan can be customised to your day.' },
       { question: 'Which monuments does it cover?', answer: 'The Taj Mahal, Agra Fort and Mehtab Bagh / Itmad-ud-Daulah. The photographer is with you at every monument; the guide joins you everywhere except inside the Taj Mahal, where guides are not allowed alongside a photographer. The itinerary can be customised to your plans.' },
     ],
   },
@@ -127,14 +126,13 @@ const RAW_SERVICES_DATA: Record<string, ServiceData> = {
     title: 'Guided Tour + Photo Combo · Large Group (6–12 Guests)',
     description: 'The same guide + photographer combo at the Taj Mahal, Agra Fort and Mehtab Bagh / Itmad-ud-Daulah, scaled up for groups of 6 to 12 guests. Group portraits plus individual portraits. From {usd:guided-photo-tour-large}.',
     quickAnswer:
-      'A guide + photographer combo at the Taj Mahal, Agra Fort and Mehtab Bagh / Itmad-ud-Daulah for groups of 6 to 12 guests, from {usd:guided-photo-tour-large} USD. Includes a licensed local guide, a professional photographer, group portraits and individual portraits, 60 natural digital photos and 7 reels. Inside the Taj Mahal itself a guide is not permitted alongside a photographer, so there your photographer takes you through; the guide is with you at Agra Fort, Mehtab Bagh and Itmad-ud-Daulah. A 20% advance confirms the booking and the balance is paid after the tour. Monument entry tickets are not included.',
+      'A guide + photographer combo at the Taj Mahal, Agra Fort and Mehtab Bagh / Itmad-ud-Daulah for groups of 6 to 12 guests, from {usd:guided-photo-tour-large} USD. Includes a licensed local guide, a professional photographer, group portraits and individual portraits, in a 1.5-hour session. Inside the Taj Mahal itself a guide is not permitted alongside a photographer, so there your photographer takes you through; the guide is with you at Agra Fort, Mehtab Bagh and Itmad-ud-Daulah. A 20% advance confirms the booking and the balance is paid after the tour. Monument entry tickets are not included.',
     longDescription:
-      'Built for larger families and friend groups visiting Agra together, this package covers up to 12 guests for a single fixed price. A licensed local guide is included throughout and narrates the Mughal history at Agra Fort, Mehtab Bagh and Itmad-ud-Daulah, while the photographer captures group portraits alongside individual portraits at every iconic spot. You receive 60 natural digital photos and 7 reels (group, solo, couple, kids or family) for the group. A 20% advance confirms the booking; the balance is paid after the tour. Monument entry tickets are separate. For groups of 5 or fewer, the from-{usd:guided-photo-tour-small} small-group package is the right pick.',
+      'Built for larger families and friend groups visiting Agra together, this package covers up to 12 guests for a single fixed price. A licensed local guide is included throughout and narrates the Mughal history at Agra Fort, Mehtab Bagh and Itmad-ud-Daulah, while the photographer captures group portraits alongside individual portraits at every iconic spot. The session runs about 1.5 hours for the whole group. A 20% advance confirms the booking; the balance is paid after the tour. Monument entry tickets are separate. For groups of 5 or fewer, the from-{usd:guided-photo-tour-small} small-group package is the right pick.',
     features: [
       'Licensed local guide included — Agra Fort, Mehtab Bagh & Itmad-ud-Daulah',
       'Professional photographer alongside',
-      '60 natural digital photos',
-      '7 reels (group / solo / couple / kids / family)',
+      '1.5 hour session',
       'Group portraits AND individual portraits',
       'Up to 12 guests — customisable to your plans',
       '20% advance confirms the booking, balance after the tour',
@@ -146,18 +144,18 @@ const RAW_SERVICES_DATA: Record<string, ServiceData> = {
       { question: 'How many people does the large-group package cover?', answer: 'Up to 12 guests in total. Larger groups can be split into multiple packages — message us on WhatsApp for a tailored quote.' },
       { question: 'Do we get group portraits and individual portraits?', answer: 'Yes. The photographer captures group portraits of everyone together AND individual portraits during the walk through the Taj Mahal, Agra Fort and Mehtab Bagh / Itmad-ud-Daulah. The guide is with you at every monument except inside the Taj Mahal, where guides cannot accompany a photographer.' },
       { question: 'Are monument tickets included?', answer: 'No. Taj Mahal and Agra Fort entry tickets are purchased separately. The photography permits and the guide are included.' },
-      { question: 'How is this different from the Heritage Trail ({usd:taj-agra-fort})?', answer: 'This from-{usd:guided-photo-tour-large} combo focuses on a guided walk plus 60 photos and 7 reels. The Heritage Trail is a 5-hour dedicated photography session with 250+ high-resolution photos and a fully managed schedule — more output, no group cap.' },
+      { question: 'How is this different from the Heritage Trail (from {usd:taj-agra-fort})?', answer: 'This from-{usd:guided-photo-tour-large} combo focuses on a guided walk plus a 1.5-hour photo session. The Heritage Trail is a 5-hour dedicated photography session with 250+ high-resolution photos and a fully managed schedule — more output, no group cap.' },
     ],
   },
   'romantic-couple-shoot': {
-    title: 'Romantic Couple Photoshoot at the Taj Mahal | {usd:romantic-couple-shoot}',
-    description: 'A 2-hour private romantic photoshoot for two at the Taj Mahal with a government-licensed photographer, {usd:romantic-couple-shoot} USD. 150+ edited photos and 5 reels. Photography only; monument tickets are not included.',
+    title: 'Romantic Couple Photoshoot at the Taj Mahal | from {usd:romantic-couple-shoot}',
+    description: 'A 2-hour private romantic photoshoot for two at the Taj Mahal with a government-licensed photographer, from {usd:romantic-couple-shoot} USD. 150+ edited photos and 5 reels. Photography only; monument tickets are not included.',
     quickAnswer:
-      'A 2-hour private romantic photoshoot for two at the Taj Mahal, {usd:romantic-couple-shoot} USD. A Ministry of Tourism licensed photographer meets you at your hotel, handles the official photography permit, directs the pose and the light so it feels natural, and delivers 150+ edited photos and 5 reels within 48 to 72 hours. It is photography only: no guide is included and monument entry tickets are separate.',
+      'A 2-hour private romantic photoshoot for two at the Taj Mahal, from {usd:romantic-couple-shoot} USD. A Ministry of Tourism licensed photographer meets you at your hotel, handles the official photography permit, directs the pose and the light so it feels natural, and delivers 150+ edited photos and 5 reels within 48 to 72 hours. It is photography only: no guide is included and monument entry tickets are separate.',
     longDescription:
       'The Taj Mahal was built by an emperor for the woman he loved, and couples tend to feel it the moment they walk in. The Romantic Couple Photoshoot is built around that feeling rather than around a shot list. Your licensed photographer meets you at your hotel, takes you through security with the professional equipment already cleared, and spends two hours with the two of you: the reflecting pool, the red sandstone gateways, the quiet steps and corners that most visitors walk past. There is no stiff posing. You are given small, human directions, such as walk, whisper something, look at each other, and the camera keeps moving so you forget it. The result is 150+ edited photos and 5 reels that look like the best day of the trip. Planning a wedding shoot with a cinematic video and 200+ photos? The Couple and Pre-Wedding package is the bigger production. Want the history of the monument as well? Add a licensed guide through the Guide + Photo tours.',
     features: [
-      '{usd:romantic-couple-shoot} USD — exact quote confirmed on WhatsApp',
+      'from {usd:romantic-couple-shoot} USD — exact quote confirmed on WhatsApp',
       '2-hour private session for two',
       '150+ edited photos',
       '5 reels',
@@ -175,7 +173,7 @@ const RAW_SERVICES_DATA: Record<string, ServiceData> = {
       { time: 'Step 4', title: 'Your photos', detail: 'Edited photos and reels arrive by private gallery within 48 to 72 hours.' },
     ],
     faqs: [
-      { question: 'How much is the Romantic Couple Photoshoot?', answer: 'It is {usd:romantic-couple-shoot} USD for a 2-hour private session for two, with 150+ edited photos and 5 reels. We confirm the exact quote on WhatsApp before you book. Monument entry tickets are not included.' },
+      { question: 'How much is the Romantic Couple Photoshoot?', answer: 'It is from {usd:romantic-couple-shoot} USD for a 2-hour private session for two, with 150+ edited photos and 5 reels. We confirm the exact quote on WhatsApp before you book. Monument entry tickets are not included.' },
       { question: 'Can we use this for a pre-wedding or engagement shoot?', answer: 'Yes. It is a 2 hour private session for the two of you, so it works for a pre-wedding or engagement shoot as well as a honeymoon or anniversary. Bring a second outfit if you like and tell us on WhatsApp what you have in mind.' },
       { question: 'Can we bring more than one outfit?', answer: 'Yes, tell us before the day and we will plan the time and the locations around your outfits.' },
       { question: 'Is a guide included?', answer: 'No. This is a photography-only session, and inside the Taj Mahal a guide is not permitted alongside a photographer. If you want a guide for Agra Fort and the rest of the day, choose a Guide + Photo tour.' },
@@ -211,7 +209,7 @@ const RAW_SERVICES_DATA: Record<string, ServiceData> = {
     ],
     faqs: [
       { question: 'How much is a solo photoshoot at the Taj Mahal?', answer: 'It starts from {usd:solo-photoshoot} USD for a 1-hour private session for one person, with 60+ edited photos and 2 reels. We confirm one all-in quote on WhatsApp before you book. Monument entry tickets are not included.' },
-      { question: 'What is the difference between the Solo Portrait and Sunrise photoshoots?', answer: 'The Solo Portrait is a shorter, one-person session from {usd:solo-photoshoot}. The Sunrise Photoshoot is {usd:sunrise}, runs 1.5 to 2 hours, includes 120+ photos and 3 to 5 reels, and suits solo travellers, couples and families.' },
+      { question: 'What is the difference between the Solo Portrait and Sunrise photoshoots?', answer: 'The Solo Portrait is a shorter, one-person session from {usd:solo-photoshoot}. The Sunrise Photoshoot is from {usd:sunrise}, runs 1.5 to 2 hours, includes 120+ photos and 3 to 5 reels, and suits solo travellers, couples and families.' },
       { question: 'Is a guide included?', answer: 'No. This is a photography-only session. Inside the Taj Mahal a guide is not permitted alongside a photographer. If you want a guide for Agra Fort and the rest of the day, choose a Guide + Photo tour.' },
       { question: 'Do I need a permit for a professional photographer?', answer: 'The official photography permit is included. Professional equipment needs a permit that only a licensed photographer can hold, so we arrange it.' },
       { question: 'Are monument entry tickets included?', answer: 'No. Taj Mahal entry tickets are purchased separately and are set by the Archaeological Survey of India.' },
@@ -336,9 +334,9 @@ const RAW_SERVICES_DATA: Record<string, ServiceData> = {
   'taj-fort-ada-point-couple': {
     title: 'Taj Mahal + Agra Fort + ADA Point Photography Tour for Couples',
     description: 'A photography-only tour for couples: the Taj Mahal, Agra Fort and ADA Point, with entry tickets for the two of you included.',
-    metaDescription: fillRates('Couples photography tour of the Taj Mahal, Agra Fort and ADA Point for {usd:taj-fort-ada-point-couple}, entry tickets for two included. Photography only, no videography.'),
+    metaDescription: fillRates('Couples photography tour of the Taj Mahal, Agra Fort and ADA Point, from {usd:taj-fort-ada-point-couple}, entry tickets for two included. Photography only, no videography.'),
     quickAnswer:
-      'A photography-only tour for couples that covers the Taj Mahal, Agra Fort and ADA Point, a favourite photo point for the Taj Mahal. {usd:taj-fort-ada-point-couple} USD for the two of you, with entry tickets for two included. It is photographs, not videography: no reels or video. Photos are delivered within 48 to 72 hours.',
+      'A photography-only tour for couples that covers the Taj Mahal, Agra Fort and ADA Point, a favourite photo point for the Taj Mahal. From {usd:taj-fort-ada-point-couple} USD for the two of you, with entry tickets for two included. It is photographs, not videography: no reels or video. Photos are delivered within 48 to 72 hours.',
     longDescription:
       'This tour is for couples who want the whole of Agra in their photographs, not only one monument. Together we photograph the Taj Mahal, Agra Fort and ADA Point, which is a favourite photo point for the Taj Mahal, and your entry tickets are included. It is a photography tour: your photographer works through the places at your pace and you receive photographs, not video. Our lead photographer holds the Ministry of Tourism permit for professional equipment. Photography is prohibited inside the main mausoleum, and the Taj Mahal is closed every Friday, so we plan the day around that.',
     features: ['The Taj Mahal, Agra Fort and ADA Point in one tour', 'Made for couples', 'Entry tickets for two included', 'Photography only: no videography', 'Official photography permit included', 'Delivery within 48 to 72 hours'],
@@ -347,7 +345,7 @@ const RAW_SERVICES_DATA: Record<string, ServiceData> = {
     bestFor: 'Couples who want the whole of Agra in their photographs',
     faqs: [
       { question: 'What does the couples tour cover?', answer: 'The Taj Mahal, Agra Fort and ADA Point, a favourite photo point for the Taj Mahal, photographed for the two of you.' },
-      { question: 'Are entry tickets included?', answer: 'Yes. Entry tickets for the two of you are included in the {usd:taj-fort-ada-point-couple} price.' },
+      { question: 'Are entry tickets included?', answer: 'Yes. Entry tickets for the two of you are included in the from {usd:taj-fort-ada-point-couple} price.' },
       { question: 'Does it include video or reels?', answer: 'No. This tour is photography only. For reels, see the Sunrise Photoshoot.' },
       { question: 'Can we add a tanga ride?', answer: 'Yes, as an optional extra. It is charged separately and we confirm the price on WhatsApp.' },
       { question: 'Is the Taj Mahal open on Fridays?', answer: 'No. The Taj Mahal is closed every Friday, so we plan your day for any other day of the week.' },
@@ -356,9 +354,9 @@ const RAW_SERVICES_DATA: Record<string, ServiceData> = {
   'winter-fog-photoshoot': {
     title: 'Winter Taj Mahal Photoshoot with Guide (10 AM Start, December–January)',
     description: 'The Taj Mahal Sunrise Photoshoot moved to 10 a.m. for December and January, with a licensed guide included, because fog often hides the monument early in the morning.',
-    metaDescription: fillRates('Taj Mahal winter photoshoot starting at 10 a.m. in December and January, with a licensed guide included: {usd:winter-fog-photoshoot}, 120+ photos, 3 to 5 reels and the photography permit.'),
+    metaDescription: fillRates('Taj Mahal winter photoshoot starting at 10 a.m. in December and January, with a licensed guide included: from {usd:winter-fog-photoshoot}, 120+ photos, 3 to 5 reels and the photography permit.'),
     quickAnswer:
-      'A Taj Mahal photoshoot for December and January that starts at 10 a.m. instead of sunrise, after the early-morning fog has had time to thin, with a licensed guide included. {usd:winter-fog-photoshoot} USD for a 1.5 to 2 hour photo session with 120+ photos and 3 to 5 reels, the official photography permit and a licensed guide for your day in Agra. Available in December and January only. Monument entry tickets are not included.',
+      'A Taj Mahal photoshoot for December and January that starts at 10 a.m. instead of sunrise, after the early-morning fog has had time to thin, with a licensed guide included. From {usd:winter-fog-photoshoot} USD for a 1.5 to 2 hour photo session with 120+ photos and 3 to 5 reels, the official photography permit and a licensed guide for your day in Agra. Available in December and January only. Monument entry tickets are not included.',
     longDescription:
       'In December and January fog often hides the Taj Mahal in the early morning, and no source gives a dependable hour for it to clear. So for those two months we offer the Sunrise Photoshoot with a later start: 10 a.m., not sunrise. It is the same session, with 120+ photos and 3 to 5 reels, and a licensed guide is included for your day in Agra. Inside the Taj Mahal a guide is not permitted alongside a photographer, so there your photographer takes you through, and the guide is with you before and after and at the other places you visit. A later start gives the fog more time to thin but cannot promise it will; if it lingers we work with it, as our winter guide explains. The Taj Mahal is closed every Friday.',
     features: ['10 a.m. start, December and January only', '1.5 to 2 hour photo session', '120+ photos', '3 to 5 reels (solo / couple / family)', 'Licensed guide included for your day in Agra', 'Official photography permit included', 'Delivery within 48 to 72 hours'],
@@ -367,7 +365,7 @@ const RAW_SERVICES_DATA: Record<string, ServiceData> = {
     bestFor: 'Visitors in December or January who want a guide with them and a later, easier start than sunrise',
     faqs: [
       { question: 'Why does this tour start at 10 a.m.?', answer: 'In December and January fog often hides the Taj Mahal in the early morning. Starting at 10 a.m. gives the fog more time to thin. No one can promise when it clears, so if it lingers we plan the session around it.' },
-      { question: 'What is the difference from the Sunrise Photoshoot?', answer: 'The session is the same: 120+ photos and 3 to 5 reels. This version starts at 10 a.m. and includes a licensed guide for your day in Agra, which is why it costs {usd:winter-fog-photoshoot}.' },
+      { question: 'What is the difference from the Sunrise Photoshoot?', answer: 'The session is the same: 120+ photos and 3 to 5 reels. This version starts at 10 a.m. and includes a licensed guide for your day in Agra, which is why it costs from {usd:winter-fog-photoshoot}.' },
       { question: 'Is the guide with us inside the Taj Mahal?', answer: 'No. Inside the Taj Mahal a guide is not permitted alongside a photographer, so your photographer takes you through. The guide is with you before and after and at the other places you visit in Agra.' },
       { question: 'Can I book it outside December and January?', answer: 'This 10 a.m. version is for December and January. For other months the Sunrise Photoshoot is the better fit; message us on WhatsApp if you are unsure.' },
       { question: 'Are monument tickets included?', answer: 'No. Taj Mahal entry tickets are bought separately. Tell us if you would like help arranging them.' },
@@ -459,7 +457,7 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
   /** The solo photographs are portrait frames: text goes top (desktop) or bottom (phone), clear of the face. */
   const PORTRAIT_HEROES: Record<string, { title: string; sub: string }> = {
     'solo-photoshoot': { title: 'Solo Portrait Photoshoot', sub: 'Just you, a licensed photographer and the best hour of light at the Taj Mahal. From {usd:solo-photoshoot}.' },
-    'romantic-couple-shoot': { title: 'Romantic Couple Photoshoot', sub: 'Two of you, one licensed photographer and the Taj Mahal at its softest. {usd:romantic-couple-shoot}.' },
+    'romantic-couple-shoot': { title: 'Romantic Couple Photoshoot', sub: 'Two of you, one licensed photographer and the Taj Mahal at its softest. From {usd:romantic-couple-shoot}.' },
   };
   const portraitHero = slug in PORTRAIT_HEROES;
   const heroTitle = PORTRAIT_HEROES[slug]?.title ?? service.title;
@@ -609,7 +607,7 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
               <div className="bg-marble-50 p-8 border border-marble-200 rounded-sm sticky top-32">
                 <h3 className="font-serif text-2xl font-semibold text-ink-900 mb-2">{isLuxuryTour ? 'Tour Details' : 'Package Details'}</h3>
                 <div className="text-3xl font-light text-ink-900 mb-1">
-                  <Price planId={slug} usd={service.price} fromPrice={isLuxuryTour || service.fromPrice} />
+                  <Price planId={slug} usd={service.price} fromPrice />
                 </div>
                 <InrRateNote className="mb-2" />
                 <p className="text-sm text-ink-500 mb-6">Duration: {service.duration}</p>
