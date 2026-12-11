@@ -8,6 +8,7 @@ import { Menu, X } from 'lucide-react';
 import { AnimatePresence, motion } from 'motion/react';
 import ScarcityBanner from './ScarcityBanner';
 import WhatsAppIcon from './WhatsAppIcon';
+import LanguageMenu from './LanguageMenu';
 import { whatsappUrl, WHATSAPP_MESSAGES } from '@/lib/contact';
 
 /**
@@ -132,11 +133,13 @@ export default function Header({ onLight = false }: { onLight?: boolean } = {}) 
             </nav>
 
             <div className="hidden shrink-0 md:flex md:items-center md:gap-3">
+              <LanguageMenu className={dark ? 'text-ink-800' : 'text-white'} />
               <Link href="/book" className="btn btn-gold btn-sm">
                 Book Now
               </Link>
             </div>
 
+            <LanguageMenu className={`ml-auto md:hidden ${dark ? 'text-ink-800' : 'text-white'}`} />
             <button
               type="button"
               onClick={() => setIsMenuOpen((open) => !open)}

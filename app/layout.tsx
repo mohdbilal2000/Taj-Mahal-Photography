@@ -4,6 +4,8 @@ import { Analytics } from '@vercel/analytics/next';
 import ScrollReveal from '@/components/ScrollReveal';
 import { SITE } from '@/lib/seo';
 import { CurrencyProvider } from '@/lib/currency';
+import { LangNavProvider } from '@/components/LanguageMenu';
+import { buildLangNav } from '@/lib/lang-nav';
 import './globals.css';
 
 const inter = Inter({
@@ -178,7 +180,9 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       </head>
       <body className="font-sans bg-[#FAFAFA] text-[#1A1A1A] antialiased" suppressHydrationWarning>
         <ScrollReveal />
-        <CurrencyProvider>{children}</CurrencyProvider>
+        <LangNavProvider data={buildLangNav()}>
+          <CurrencyProvider>{children}</CurrencyProvider>
+        </LangNavProvider>
         <Analytics />
       </body>
     </html>

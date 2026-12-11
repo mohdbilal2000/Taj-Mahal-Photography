@@ -1,4 +1,5 @@
 import Image from 'next/image';
+import LanguageMenu from '@/components/LanguageMenu';
 import Link from 'next/link';
 import Price from '@/components/Price';
 import InrRateNote from '@/components/InrRateNote';
@@ -73,6 +74,7 @@ export default function LocaleLanding({ locale, after }: { locale: LocaleContent
     <div lang={locale.hreflang} dir={locale.dir} className="min-h-screen bg-white">
       {/* Hero */}
       <header className="relative isolate flex min-h-[78svh] items-end">
+        <div className="absolute right-4 top-4 z-30 rounded-full bg-black/35 text-white backdrop-blur"><LanguageMenu /></div>
         <Image
           src={HERO_IMAGE}
           alt={locale.headline}
