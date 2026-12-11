@@ -26,8 +26,8 @@ const inrOk = new Set(packages.map((p) => toInr(p.usd)));
 // Figures that are not our rates: ASI ticket prices, the mausoleum ticket, the
 // exchange-rate line, and the "$20 offers outside the gate" the cost guides warn about.
 const allow = new Set([
-  // rupees
-  5, 25, 30, 40, 50, 90, 200, 300, 310, 540, 600, 610, 650, 1100, 500, 1000, usdToInr,
+  // rupees (100 = fixed price of one extra photo on the Guide + Photo tours)
+  5, 25, 30, 40, 50, 90, 100, 200, 300, 310, 540, 600, 610, 650, 1100, 500, 1000, usdToInr,
   // dollars
   1, 13, 20,
 ]);

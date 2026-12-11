@@ -46,7 +46,7 @@ export default function GuideAddOn({
           </p>
           <p className="leading-relaxed text-ink-800">
             Add a Ministry of Tourism licensed guide to this booking for a flat ${GUIDE_ADDON_USD}, once,
-            not per guest. The guide is with you at Agra Fort, Mehtab Bagh and Itmad-ud-Daulah. Inside
+            not per guest. The guide is with you at Agra Fort and the other monuments. Inside
             the Taj Mahal a guide is not permitted alongside a photographer, so there your photographer
             takes you through.
           </p>

@@ -7,7 +7,7 @@
     "rateUpdatedShort": "15 Sep 2026"
   },
   "notices": {
-    "tajGuide": "Inside the Taj Mahal, a guide is not permitted alongside a photographer. On the guide + photo tours your guide is included and covers Agra Fort, Mehtab Bagh and Itmad-ud-Daulah, and your photographer takes you through the Taj Mahal itself. The photography-only sessions include no guide."
+    "tajGuide": "Inside the Taj Mahal, a guide is not permitted alongside a photographer. On the guide + photo tours your guide is included and covers Agra Fort, and your photographer takes you through the Taj Mahal itself. The photography-only sessions include no guide."
   },
   "tickets": "Monument entry tickets are not included in any package. Taj Mahal entry is ₹50 for Indian nationals, ₹540 for SAARC and BIMSTEC nationals and ₹1,100 for other foreign nationals, plus ₹200 to enter the main mausoleum. Rates are set by the ASI and can change.",
   "terms": [
@@ -136,7 +136,7 @@
       "short": "Guide + Photo · Small Group",
       "subtitle": "1–5 guests",
       "usd": 99,
-      "fromPrice": true,
+      "fromPrice": false,
       "duration": "Half day",
       "guide": "INCLUDED — licensed local guide with you across Agra",
       "guideShort": "Included — licensed local guide",
@@ -144,10 +144,11 @@
       "includes": [
         "Licensed local guide for the monuments",
         "Professional photographer throughout",
-        "1.5 hour session",
-        "Taj Mahal, Agra Fort, Mehtab Bagh / Itmad-ud-Daulah",
+        "40 photos",
+        "Taj Mahal, Agra Fort",
         "Best photo locations & pose assistance",
-        "Up to 5 guests"
+        "Up to 5 guests",
+        "Extra photos at ₹100 each"
       ],
       "excludes": [
         "Monument entry tickets",
@@ -157,7 +158,7 @@
       "bestFor": "Couples, solo travellers and small families who want the history and the photos in one tour.",
       "photographerShort": "Professional photographer throughout",
       "guideIncluded": true,
-      "guideNotice": "Your licensed local guide is included and covers Agra Fort, Mehtab Bagh and Itmad-ud-Daulah. Inside the Taj Mahal itself, guides are not permitted alongside a photographer — so there your photographer takes you through."
+      "guideNotice": "Your licensed local guide is included and covers Agra Fort. Inside the Taj Mahal itself, guides are not permitted alongside a photographer — so there your photographer takes you through."
     },
     {
       "id": "guided-photo-tour-large",
@@ -167,7 +168,7 @@
       "short": "Guide + Photo · Large Group",
       "subtitle": "6–12 guests",
       "usd": 119,
-      "fromPrice": true,
+      "fromPrice": false,
       "duration": "Half day",
       "guide": "INCLUDED — licensed local guide with you across Agra",
       "guideShort": "Included — licensed local guide",
@@ -175,10 +176,11 @@
       "includes": [
         "Licensed local guide for the monuments",
         "Professional photographer throughout",
-        "1.5 hour session",
+        "60 photos",
         "Group portraits and individual portraits",
-        "Taj Mahal, Agra Fort, Mehtab Bagh / Itmad-ud-Daulah",
-        "Up to 12 guests"
+        "Taj Mahal, Agra Fort",
+        "Up to 12 guests",
+        "Extra photos at ₹100 each"
       ],
       "excludes": [
         "Monument entry tickets",
@@ -188,7 +190,7 @@
       "bestFor": "Families and friend groups travelling together who want one price for everyone.",
       "photographerShort": "Professional photographer throughout",
       "guideIncluded": true,
-      "guideNotice": "Your licensed local guide is included and covers Agra Fort, Mehtab Bagh and Itmad-ud-Daulah. Inside the Taj Mahal itself, guides are not permitted alongside a photographer — so there your photographer takes you through."
+      "guideNotice": "Your licensed local guide is included and covers Agra Fort. Inside the Taj Mahal itself, guides are not permitted alongside a photographer — so there your photographer takes you through."
     },
     {
       "id": "transport-guide",

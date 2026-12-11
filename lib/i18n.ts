@@ -173,11 +173,11 @@ const RAW_LOCALES: LocaleContent[] = [
       },
       'guided-photo-tour-small': {
         name: 'Guide + photographe · 1 à 5 personnes',
-        tagline: 'Guide agréé et photographe, séance d’1 h 30',
+        tagline: 'Guide agréé et photographe, 40 photos',
       },
       'guided-photo-tour-large': {
         name: 'Guide + photographe · 6 à 12 personnes',
-        tagline: 'La même formule pour les groupes — séance d’1 h 30',
+        tagline: 'La même formule pour les groupes — 60 photos',
       },
       'transport-guide': {
         name: 'Transport + guide, sans photographe',
@@ -305,11 +305,11 @@ const RAW_LOCALES: LocaleContent[] = [
       },
       'guided-photo-tour-small': {
         name: 'Guía + fotógrafo · 1 a 5 personas',
-        tagline: 'Guía autorizado y fotógrafo, sesión de 1,5 horas',
+        tagline: 'Guía autorizado y fotógrafo, 40 fotos',
       },
       'guided-photo-tour-large': {
         name: 'Guía + fotógrafo · 6 a 12 personas',
-        tagline: 'Lo mismo para grupos grandes — sesión de 1,5 horas',
+        tagline: 'Lo mismo para grupos grandes — 60 fotos',
       },
       'transport-guide': {
         name: 'Transporte + guía, sin fotógrafo',
@@ -436,11 +436,11 @@ const RAW_LOCALES: LocaleContent[] = [
       },
       'guided-photo-tour-small': {
         name: 'Guide + Fotograf · 1 bis 5 Personen',
-        tagline: 'Lizenzierter Guide und Fotograf, 1,5-Stunden-Session',
+        tagline: 'Lizenzierter Guide und Fotograf, 40 Fotos',
       },
       'guided-photo-tour-large': {
         name: 'Guide + Fotograf · 6 bis 12 Personen',
-        tagline: 'Dasselbe für größere Gruppen — 1,5-Stunden-Session',
+        tagline: 'Dasselbe für größere Gruppen — 60 Fotos',
       },
       'transport-guide': {
         name: 'Transport + Guide, ohne Fotograf',
@@ -567,11 +567,11 @@ const RAW_LOCALES: LocaleContent[] = [
       },
       'guided-photo-tour-small': {
         name: 'Guida + fotografo · 1–5 persone',
-        tagline: 'Guida autorizzata e fotografo, sessione di 1,5 ore',
+        tagline: 'Guida autorizzata e fotografo, 40 foto',
       },
       'guided-photo-tour-large': {
         name: 'Guida + fotografo · 6–12 persone',
-        tagline: 'La stessa formula per gruppi più grandi — sessione di 1,5 ore',
+        tagline: 'La stessa formula per gruppi più grandi — 60 foto',
       },
       'transport-guide': {
         name: 'Trasporto + guida, senza fotografo',
@@ -698,11 +698,11 @@ const RAW_LOCALES: LocaleContent[] = [
       },
       'guided-photo-tour-small': {
         name: 'Guia + fotógrafo · 1 a 5 pessoas',
-        tagline: 'Guia licenciado e fotógrafo, sessão de 1,5 hora',
+        tagline: 'Guia licenciado e fotógrafo, 40 fotos',
       },
       'guided-photo-tour-large': {
         name: 'Guia + fotógrafo · 6 a 12 pessoas',
-        tagline: 'O mesmo pacote para grupos maiores — sessão de 1,5 hora',
+        tagline: 'O mesmo pacote para grupos maiores — 60 fotos',
       },
       'transport-guide': {
         name: 'Transporte + guia, sem fotógrafo',
@@ -829,11 +829,11 @@ const RAW_LOCALES: LocaleContent[] = [
       },
       'guided-photo-tour-small': {
         name: 'Гид + фотограф · 1–5 человек',
-        tagline: 'Лицензированный гид и фотограф, сессия 1,5 часа',
+        tagline: 'Лицензированный гид и фотограф, 40 фото',
       },
       'guided-photo-tour-large': {
         name: 'Гид + фотограф · 6–12 человек',
-        tagline: 'То же для больших групп — сессия 1,5 часа',
+        tagline: 'То же для больших групп — 60 фото',
       },
       'transport-guide': {
         name: 'Транспорт + гид, без фотографа',
@@ -960,11 +960,11 @@ const RAW_LOCALES: LocaleContent[] = [
       },
       'guided-photo-tour-small': {
         name: 'ガイド＋撮影・1〜5名',
-        tagline: '公認ガイドとカメラマン、1.5時間のセッション',
+        tagline: '公認ガイドとカメラマン、写真40枚',
       },
       'guided-photo-tour-large': {
         name: 'ガイド＋撮影・6〜12名',
-        tagline: '大人数向けの同じ内容。1.5時間のセッション',
+        tagline: '大人数向けの同じ内容。写真60枚',
       },
       'transport-guide': {
         name: '専用車＋ガイド（撮影なし）',
@@ -1090,11 +1090,11 @@ const RAW_LOCALES: LocaleContent[] = [
       },
       'guided-photo-tour-small': {
         name: '导游＋摄影·1至5人',
-        tagline: '持证导游与摄影师，1.5小时拍摄',
+        tagline: '持证导游与摄影师，40张照片',
       },
       'guided-photo-tour-large': {
         name: '导游＋摄影·6至12人',
-        tagline: '同样内容，适合大团——1.5小时拍摄',
+        tagline: '同样内容，适合大团——60张照片',
       },
       'transport-guide': {
         name: '用车＋导游（不含摄影）',
@@ -1219,11 +1219,11 @@ const RAW_LOCALES: LocaleContent[] = [
       },
       'guided-photo-tour-small': {
         name: 'مرشد + مصوّر · من 1 إلى 5 أشخاص',
-        tagline: 'مرشد مرخّص ومصوّر، جلسة ساعة ونصف قصيرة',
+        tagline: 'مرشد مرخّص ومصوّر، 40 صورة قصيرة',
       },
       'guided-photo-tour-large': {
         name: 'مرشد + مصوّر · من 6 إلى 12 شخصًا',
-        tagline: 'نفس الباقة للمجموعات الأكبر — جلسة ساعة ونصف',
+        tagline: 'نفس الباقة للمجموعات الأكبر — 60 صورة',
       },
       'transport-guide': {
         name: 'سيارة + مرشد بدون تصوير',
@@ -1350,11 +1350,11 @@ const RAW_LOCALES: LocaleContent[] = [
       },
       'guided-photo-tour-small': {
         name: 'गाइड + फोटो · 1 से 5 लोग',
-        tagline: 'लाइसेंसी गाइड और फोटोग्राफर, 1.5 घंटे का सेशन',
+        tagline: 'लाइसेंसी गाइड और फोटोग्राफर, 40 फोटो',
       },
       'guided-photo-tour-large': {
         name: 'गाइड + फोटो · 6 से 12 लोग',
-        tagline: 'बड़े ग्रुप के लिए वही पैकेज — 1.5 घंटे का सेशन',
+        tagline: 'बड़े ग्रुप के लिए वही पैकेज — 60 फोटो',
       },
       'transport-guide': {
         name: 'गाड़ी + गाइड (फोटोग्राफी नहीं)',

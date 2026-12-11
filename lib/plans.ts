@@ -58,7 +58,7 @@ export const PLANS: Plan[] = ([
     name: 'Guide + Photo · Small Group (1–5)',
     price: usdOf('guided-photo-tour-small'),
     fromPrice: true,
-    tagline: 'Licensed guide + photographer, 1.5 hour session',
+    tagline: 'Licensed guide + photographer, 40 photos',
     duration: 'Half Day',
     badge: 'Best Value',
   },
@@ -67,7 +67,7 @@ export const PLANS: Plan[] = ([
     name: 'Guide + Photo · Large Group (6–12)',
     price: usdOf('guided-photo-tour-large'),
     fromPrice: true,
-    tagline: 'Same combo for bigger groups — 1.5 hour session',
+    tagline: 'Same combo for bigger groups — 60 photos',
     duration: 'Half Day',
   },
   {
@@ -146,7 +146,7 @@ export const PLANS: Plan[] = ([
     badge: 'Last Minute',
     needsRoute: true,
   },
-] as Plan[]).map((p) => ({ ...p, fromPrice: true }));
+] as Plan[]).map((p) => ({ ...p, fromPrice: !p.id.startsWith('guided-photo-tour') }));
 
 /**
  * The optional licensed-guide add-on: one flat fee per booking, offered only

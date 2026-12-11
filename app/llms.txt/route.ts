@@ -37,13 +37,13 @@ Every price below is a starting price. Each plan is customisable (timings, monum
 - [Taj Mahal + Agra Fort Heritage Trail — from {usd:taj-agra-fort}](${SITE.url}/services/taj-agra-fort): 5 hours, both UNESCO sites, 250+ photos.
 - [Full Day Agra Experience — from {usd:full-day}](${SITE.url}/services/full-day): 8–10 hours, Taj Mahal + Agra Fort + Back Side of Taj, 350+ photos.
 
-## Guide + Photographer Combo (Taj Mahal, Agra Fort, Mehtab Bagh / Itmad-ud-Daulah)
+## Guide + Photographer Combo (Taj Mahal, Agra Fort)
 
 - [All plans and prices](${SITE.url}/plans): Every package in one place, grouped by what you want, with a side-by-side comparison.
 - [Romantic Couple Photoshoot — from {usd:romantic-couple-shoot}](${SITE.url}/services/romantic-couple-shoot): A 2-hour private romantic session for two at the Taj Mahal with a government-licensed photographer. 150+ edited photos and 5 reels. Photography only; monument tickets are not included.
 - [Solo Portrait Photoshoot — from {usd:solo-photoshoot}](${SITE.url}/services/solo-photoshoot): A 1-hour private portrait session for one person at the Taj Mahal with a government-licensed photographer. 60+ edited photos and 2 reels. Photography only; monument tickets are not included.
-- [Guided Tour + Photo · Small Group (1–5 Guests) — from {usd:guided-photo-tour-small}](${SITE.url}/services/guided-photo-tour-small): A licensed local guide and a professional photographer are both included, covering the Taj Mahal, Agra Fort and Mehtab Bagh / Itmad-ud-Daulah for up to 5 guests. Inside the Taj Mahal itself a guide is not permitted alongside a photographer, so there the photographer accompanies you; the guide is with you at every other monument. 1.5 hour session. 20% advance confirms the booking, balance after the tour. Monument tickets not included.
-- [Guided Tour + Photo · Large Group (6–12 Guests) — from {usd:guided-photo-tour-large}](${SITE.url}/services/guided-photo-tour-large): Same combo for larger groups of 6 to 12 guests. Group portraits plus individual portraits. 1.5 hour session. 20% advance confirms the booking, balance after the tour. Monument tickets not included.
+- [Guided Tour + Photo · Small Group (1–5 Guests) — {usd:guided-photo-tour-small}](${SITE.url}/services/guided-photo-tour-small): A licensed local guide and a professional photographer are both included, covering the Taj Mahal, Agra Fort for up to 5 guests. Inside the Taj Mahal itself a guide is not permitted alongside a photographer, so there the photographer accompanies you; the guide is with you at every other monument. 40 photos, extra photos ₹100 each. 20% advance confirms the booking, balance after the tour. Monument tickets not included.
+- [Guided Tour + Photo · Large Group (6–12 Guests) — {usd:guided-photo-tour-large}](${SITE.url}/services/guided-photo-tour-large): Same combo for larger groups of 6 to 12 guests. Group portraits plus individual portraits. 60 photos, extra photos ₹100 each. 20% advance confirms the booking, balance after the tour. Monument tickets not included.
 
 ## Transport + Guide (Private Car, Same Day Agra)
 

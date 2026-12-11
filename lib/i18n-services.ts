@@ -57,9 +57,9 @@ const RAW_LOCALE_SERVICES: Partial<Record<LocaleCode, LocaleService[]>> = {
     {
       planId: 'guided-photo-tour-small',
       slug: 'visite-guidee-photos-taj-mahal-petit-groupe',
-      title: 'Visite guidée + photos au Taj Mahal · 1 à 5 personnes | dès 99 $',
+      title: 'Visite guidée + photos au Taj Mahal · 1 à 5 personnes | {usdc:guided-photo-tour-small}',
       description:
-        'Guide agréé et photographe réunis : Taj Mahal, Agra Fort et Mehtab Bagh pour 1 à 5 personnes, séance d’1 h 30. À l’intérieur du Taj Mahal, le guide ne peut pas accompagner le photographe.',
+        'Guide agréé et photographe réunis : Taj Mahal, Agra Fort pour 1 à 5 personnes, 40 photos. À l’intérieur du Taj Mahal, le guide ne peut pas accompagner le photographe.',
       keywords: [
         'visite guidée taj mahal photos',
         'guide et photographe agra',
@@ -68,16 +68,16 @@ const RAW_LOCALE_SERVICES: Partial<Record<LocaleCode, LocaleService[]>> = {
       ],
       h1: 'Visite guidée avec photographe · 1 à 5 personnes',
       answer:
-        'Cette formule réunit un guide agréé et un photographe professionnel sur une demi-journée, à partir de 99 $ US pour un à cinq participants, et couvre le Taj Mahal, Agra Fort et Mehtab Bagh ou Itimad-ud-Daulah. À l’intérieur du Taj Mahal, le règlement interdit qu’un guide accompagne un photographe : c’est donc le photographe qui vous accompagne, et le guide vous rejoint sur tous les autres monuments.',
+        'Cette formule réunit un guide agréé et un photographe professionnel sur une demi-journée, {usdc:guided-photo-tour-small} pour un à cinq participants, et couvre le Taj Mahal, Agra Fort. À l’intérieur du Taj Mahal, le règlement interdit qu’un guide accompagne un photographe : c’est donc le photographe qui vous accompagne, et le guide vous rejoint sur tous les autres monuments.',
       intro: [
         'La plupart des visiteurs repartent d’Agra avec soit des explications, soit des photographies. Ici vous avez les deux, pour le prix d’un guide et d’un photographe pris séparément, et sans deux réservations à coordonner.',
-        'Comptez environ 1 h 30 de séance, sans poses figées. Le guide raconte la construction, les inscriptions et les détails que l’on ne remarque pas seul ; le photographe suit le groupe pendant ce temps.',
+        'Comptez 40 photos, sans poses figées. Le guide raconte la construction, les inscriptions et les détails que l’on ne remarque pas seul ; le photographe suit le groupe pendant ce temps.',
       ],
       includes: [
         'Un guide agréé par le ministère du Tourisme',
         'Un photographe professionnel avec permis officiel',
-        'Séance d’1 h 30',
-        'Taj Mahal, Agra Fort et Mehtab Bagh ou Itimad-ud-Daulah',
+        '40 photos',
+        'Taj Mahal, Agra Fort',
         'Acompte de 20 %, solde après la visite',
       ],
       faqs: [
@@ -96,9 +96,9 @@ const RAW_LOCALE_SERVICES: Partial<Record<LocaleCode, LocaleService[]>> = {
     {
       planId: 'guided-photo-tour-large',
       slug: 'visite-guidee-photos-taj-mahal-groupe',
-      title: 'Visite guidée + photos au Taj Mahal · 6 à 12 personnes | dès 119 $',
+      title: 'Visite guidée + photos au Taj Mahal · 6 à 12 personnes | {usdc:guided-photo-tour-large}',
       description:
-        'Guide agréé et photographe pour les groupes de 6 à 12 personnes : séance d’1 h 30, portraits de groupe et portraits individuels. Taj Mahal, Agra Fort et Mehtab Bagh.',
+        'Guide agréé et photographe pour les groupes de 6 à 12 personnes : 60 photos, portraits de groupe et portraits individuels. Taj Mahal, Agra Fort.',
       keywords: [
         'visite guidée groupe taj mahal',
         'photographe groupe agra',
@@ -107,16 +107,16 @@ const RAW_LOCALE_SERVICES: Partial<Record<LocaleCode, LocaleService[]>> = {
       ],
       h1: 'Visite guidée avec photographe · 6 à 12 personnes',
       answer:
-        'La même formule guide + photographe, dimensionnée pour six à douze participants, à partir de 119 $ US la demi-journée. La séance dure environ 1 h 30, avec des portraits de groupe et des portraits individuels de chaque participant, sur le Taj Mahal, Agra Fort et Mehtab Bagh ou Itimad-ud-Daulah.',
+        'La même formule guide + photographe, dimensionnée pour six à douze participants, {usdc:guided-photo-tour-large} la demi-journée. Vous recevez 60 photos, avec des portraits de groupe et des portraits individuels de chaque participant, sur le Taj Mahal, Agra Fort.',
       intro: [
         'Photographier douze personnes devant le Taj Mahal demande autre chose qu’un déclencheur : il faut connaître les deux ou trois emplacements où tout le groupe tient dans le cadre avec le monument entier derrière, et y arriver avant que la foule ne s’y installe.',
         'Nous commençons par les portraits de groupe, pendant que la lumière est encore basse et que les allées sont vides, puis nous passons aux portraits individuels et aux couples pendant que le guide raconte le site.',
       ],
       includes: [
         'Un guide agréé et un photographe professionnel',
-        'Séance d’1 h 30',
+        '60 photos',
         'Portraits de groupe et portraits individuels',
-        'Taj Mahal, Agra Fort et Mehtab Bagh ou Itimad-ud-Daulah',
+        'Taj Mahal, Agra Fort',
         'Acompte de 20 %, solde après la visite',
       ],
       faqs: [
@@ -135,7 +135,7 @@ const RAW_LOCALE_SERVICES: Partial<Record<LocaleCode, LocaleService[]>> = {
     {
       planId: 'transport-guide',
       slug: 'voiture-privee-guide-agra',
-      title: 'Voiture privée et guide agréé à Agra, sans photographe | dès 99 $',
+      title: 'Voiture privée et guide agréé à Agra, sans photographe | {usdc:guided-photo-tour-small}',
       description:
         'Journée à Agra avec voiture climatisée privée, chauffeur et guide agréé par le ministère du Tourisme, à partir de 99 $. Taj Mahal, Agra Fort, Itimad-ud-Daulah, Mehtab Bagh. Vous photographiez vous-même.',
       keywords: [
@@ -146,7 +146,7 @@ const RAW_LOCALE_SERVICES: Partial<Record<LocaleCode, LocaleService[]>> = {
       ],
       h1: 'Voiture privée et guide à Agra, sans photographe',
       answer:
-        'Une journée complète à Agra avec une voiture climatisée privée, son chauffeur et un guide agréé par le ministère du Tourisme, à partir de 99 $ US. La formule couvre le Taj Mahal, Agra Fort, Itimad-ud-Daulah et Mehtab Bagh, avec prise en charge à votre hôtel, à la gare ou à l’aéroport d’Agra. Aucun photographe : vous faites vos photos vous-même.',
+        'Une journée complète à Agra avec une voiture climatisée privée, son chauffeur et un guide agréé par le ministère du Tourisme, {usdc:guided-photo-tour-small}. La formule couvre le Taj Mahal, Agra Fort, Itimad-ud-Daulah et Mehtab Bagh, avec prise en charge à votre hôtel, à la gare ou à l’aéroport d’Agra. Aucun photographe : vous faites vos photos vous-même.',
       intro: [
         'Beaucoup de voyageurs photographient très bien eux-mêmes et n’ont besoin que de deux choses : quelqu’un qui conduit et quelqu’un qui explique. C’est exactement cette formule, sans le poste photographie.',
         'Le guide connaît les horaires d’ouverture, les files et les angles que vous voudrez photographier ; le chauffeur attend à chaque site, de sorte qu’une journée à Agra ne se passe pas à chercher un rickshaw sous le soleil.',
@@ -215,9 +215,9 @@ const RAW_LOCALE_SERVICES: Partial<Record<LocaleCode, LocaleService[]>> = {
     {
       planId: 'guided-photo-tour-small',
       slug: 'tour-guiado-fotos-taj-mahal-grupo-pequeno',
-      title: 'Tour guiado + fotos en el Taj Mahal · 1 a 5 personas | desde {usdc:guided-photo-tour-small}',
+      title: 'Tour guiado + fotos en el Taj Mahal · 1 a 5 personas | {usdc:guided-photo-tour-small}',
       description:
-        'Guía autorizado y fotógrafo juntos: Taj Mahal, Agra Fort y Mehtab Bagh para 1 a 5 personas, sesión de 1,5 horas. Dentro del Taj Mahal el guía no puede acompañar al fotógrafo.',
+        'Guía autorizado y fotógrafo juntos: Taj Mahal, Agra Fort para 1 a 5 personas, 40 fotos. Dentro del Taj Mahal el guía no puede acompañar al fotógrafo.',
       keywords: [
         'tour guiado taj mahal fotos',
         'guía y fotógrafo agra',
@@ -226,16 +226,16 @@ const RAW_LOCALE_SERVICES: Partial<Record<LocaleCode, LocaleService[]>> = {
       ],
       h1: 'Tour guiado con fotógrafo · 1 a 5 personas',
       answer:
-        'Este paquete reúne a un guía autorizado y a un fotógrafo profesional durante media jornada, desde {usdc:guided-photo-tour-small} para una a cinco personas, y cubre el Taj Mahal, Agra Fort y Mehtab Bagh o Itimad-ud-Daulah. Dentro del Taj Mahal el reglamento no permite que un guía acompañe a un fotógrafo, así que allí te acompaña el fotógrafo y el guía se reúne contigo en los demás monumentos.',
+        'Este paquete reúne a un guía autorizado y a un fotógrafo profesional durante media jornada, {usdc:guided-photo-tour-small} para una a cinco personas, y cubre el Taj Mahal, Agra Fort. Dentro del Taj Mahal el reglamento no permite que un guía acompañe a un fotógrafo, así que allí te acompaña el fotógrafo y el guía se reúne contigo en los demás monumentos.',
       intro: [
         'La mayoría de los visitantes sale de Agra con explicaciones o con fotos, pero no con las dos cosas. Aquí tienes ambas por lo que costaría contratarlas por separado, y sin coordinar dos reservas.',
-        'Es una sesión de unas 1,5 horas, sin posados rígidos. El guía cuenta la construcción, las inscripciones y los detalles que no se ven solo; el fotógrafo sigue al grupo mientras tanto.',
+        'Son 40 fotos, sin posados rígidos. El guía cuenta la construcción, las inscripciones y los detalles que no se ven solo; el fotógrafo sigue al grupo mientras tanto.',
       ],
       includes: [
         'Guía autorizado por el Ministerio de Turismo',
         'Fotógrafo profesional con permiso oficial',
-        'Sesión de 1,5 horas',
-        'Taj Mahal, Agra Fort y Mehtab Bagh o Itimad-ud-Daulah',
+        '40 fotos',
+        'Taj Mahal, Agra Fort',
         'Señal del 20 %, el resto al terminar el tour',
       ],
       faqs: [
@@ -254,9 +254,9 @@ const RAW_LOCALE_SERVICES: Partial<Record<LocaleCode, LocaleService[]>> = {
     {
       planId: 'guided-photo-tour-large',
       slug: 'tour-guiado-fotos-taj-mahal-grupo-grande',
-      title: 'Tour guiado + fotos en el Taj Mahal · 6 a 12 personas | desde {usdc:guided-photo-tour-large}',
+      title: 'Tour guiado + fotos en el Taj Mahal · 6 a 12 personas | {usdc:guided-photo-tour-large}',
       description:
-        'Guía autorizado y fotógrafo para grupos de 6 a 12 personas: sesión de 1,5 horas, retratos de grupo e individuales. Taj Mahal, Agra Fort y Mehtab Bagh.',
+        'Guía autorizado y fotógrafo para grupos de 6 a 12 personas: 60 fotos, retratos de grupo e individuales. Taj Mahal, Agra Fort.',
       keywords: [
         'tour guiado grupo taj mahal',
         'fotógrafo para grupos agra',
@@ -265,16 +265,16 @@ const RAW_LOCALE_SERVICES: Partial<Record<LocaleCode, LocaleService[]>> = {
       ],
       h1: 'Tour guiado con fotógrafo · 6 a 12 personas',
       answer:
-        'El mismo paquete de guía y fotógrafo, dimensionado para seis a doce personas, desde {usdc:guided-photo-tour-large} por media jornada. Incluye una sesión de 1,5 horas, con retratos de grupo y retratos individuales de cada persona, en el Taj Mahal, Agra Fort y Mehtab Bagh o Itimad-ud-Daulah.',
+        'El mismo paquete de guía y fotógrafo, dimensionado para seis a doce personas, {usdc:guided-photo-tour-large} por media jornada. Incluye 60 fotos, con retratos de grupo y retratos individuales de cada persona, en el Taj Mahal, Agra Fort.',
       intro: [
         'Fotografiar a doce personas delante del Taj Mahal no es cuestión de disparar: hay dos o tres sitios donde el grupo entero cabe en el encuadre con el monumento completo detrás, y hay que llegar antes de que se llenen.',
         'Empezamos por los retratos de grupo, mientras la luz sigue baja y los caminos están vacíos, y después hacemos los individuales y de pareja mientras el guía explica el sitio.',
       ],
       includes: [
         'Guía autorizado y fotógrafo profesional',
-        'Sesión de 1,5 horas',
+        '60 fotos',
         'Retratos de grupo y retratos individuales',
-        'Taj Mahal, Agra Fort y Mehtab Bagh o Itimad-ud-Daulah',
+        'Taj Mahal, Agra Fort',
         'Señal del 20 %, el resto al terminar el tour',
       ],
       faqs: [
@@ -373,9 +373,9 @@ const RAW_LOCALE_SERVICES: Partial<Record<LocaleCode, LocaleService[]>> = {
     {
       planId: 'guided-photo-tour-small',
       slug: 'gefuehrte-fototour-taj-mahal-kleine-gruppe',
-      title: 'Geführte Tour + Fotos am Taj Mahal · 1 bis 5 Personen | ab {usdc:guided-photo-tour-small}',
+      title: 'Geführte Tour + Fotos am Taj Mahal · 1 bis 5 Personen | {usdc:guided-photo-tour-small}',
       description:
-        'Lizenzierter Guide und Fotograf zusammen: Taj Mahal, Agra Fort und Mehtab Bagh für 1 bis 5 Personen, 1,5-Stunden-Session. Im Taj Mahal darf der Guide den Fotografen nicht begleiten.',
+        'Lizenzierter Guide und Fotograf zusammen: Taj Mahal, Agra Fort für 1 bis 5 Personen, 40 Fotos. Im Taj Mahal darf der Guide den Fotografen nicht begleiten.',
       keywords: [
         'geführte tour taj mahal fotos',
         'guide und fotograf agra',
@@ -384,16 +384,16 @@ const RAW_LOCALE_SERVICES: Partial<Record<LocaleCode, LocaleService[]>> = {
       ],
       h1: 'Geführte Tour mit Fotograf · 1 bis 5 Personen',
       answer:
-        'Dieses Paket bringt einen lizenzierten Guide und einen professionellen Fotografen für einen halben Tag zusammen, ab {usdc:guided-photo-tour-small} für eine bis fünf Personen, und umfasst Taj Mahal, Agra Fort sowie Mehtab Bagh oder Itimad-ud-Daulah. Im Taj Mahal selbst darf ein Guide einen Fotografen nicht begleiten — dort sind Sie mit dem Fotografen unterwegs, der Guide kommt an allen anderen Monumenten dazu.',
+        'Dieses Paket bringt einen lizenzierten Guide und einen professionellen Fotografen für einen halben Tag zusammen, {usdc:guided-photo-tour-small} für eine bis fünf Personen, und umfasst Taj Mahal, Agra Fort. Im Taj Mahal selbst darf ein Guide einen Fotografen nicht begleiten — dort sind Sie mit dem Fotografen unterwegs, der Guide kommt an allen anderen Monumenten dazu.',
       intro: [
         'Die meisten Besucher verlassen Agra entweder mit Erklärungen oder mit Fotos. Hier bekommen Sie beides, für etwa den Preis beider Leistungen einzeln, und ohne zwei Buchungen zu koordinieren.',
-        'Die Session dauert etwa 1,5 Stunden — ohne steife Posen. Der Guide erzählt von Bau, Inschriften und Details, die man allein übersieht; der Fotograf begleitet die Gruppe dabei.',
+        'Es sind 40 Fotos — ohne steife Posen. Der Guide erzählt von Bau, Inschriften und Details, die man allein übersieht; der Fotograf begleitet die Gruppe dabei.',
       ],
       includes: [
         'Guide mit Lizenz des Tourismusministeriums',
         'Professioneller Fotograf mit offizieller Genehmigung',
-        '1,5-Stunden-Session',
-        'Taj Mahal, Agra Fort und Mehtab Bagh oder Itimad-ud-Daulah',
+        '40 Fotos',
+        'Taj Mahal, Agra Fort',
         '20 % Anzahlung, Restbetrag nach der Tour',
       ],
       faqs: [
@@ -412,9 +412,9 @@ const RAW_LOCALE_SERVICES: Partial<Record<LocaleCode, LocaleService[]>> = {
     {
       planId: 'guided-photo-tour-large',
       slug: 'gefuehrte-fototour-taj-mahal-gruppe',
-      title: 'Geführte Tour + Fotos am Taj Mahal · 6 bis 12 Personen | ab {usdc:guided-photo-tour-large}',
+      title: 'Geführte Tour + Fotos am Taj Mahal · 6 bis 12 Personen | {usdc:guided-photo-tour-large}',
       description:
-        'Lizenzierter Guide und Fotograf für Gruppen von 6 bis 12 Personen: 1,5-Stunden-Session, Gruppen- und Einzelporträts. Taj Mahal, Agra Fort und Mehtab Bagh.',
+        'Lizenzierter Guide und Fotograf für Gruppen von 6 bis 12 Personen: 60 Fotos, Gruppen- und Einzelporträts. Taj Mahal, Agra Fort.',
       keywords: [
         'geführte gruppentour taj mahal',
         'fotograf für gruppen agra',
@@ -423,16 +423,16 @@ const RAW_LOCALE_SERVICES: Partial<Record<LocaleCode, LocaleService[]>> = {
       ],
       h1: 'Geführte Tour mit Fotograf · 6 bis 12 Personen',
       answer:
-        'Dasselbe Paket aus Guide und Fotograf, ausgelegt für sechs bis zwölf Personen, ab {usdc:guided-photo-tour-large} für einen halben Tag. Enthalten ist eine 1,5-stündige Session, mit Gruppenporträts und Einzelporträts jeder Person, am Taj Mahal, Agra Fort und Mehtab Bagh oder Itimad-ud-Daulah.',
+        'Dasselbe Paket aus Guide und Fotograf, ausgelegt für sechs bis zwölf Personen, {usdc:guided-photo-tour-large} für einen halben Tag. Enthalten sind 60 Fotos, mit Gruppenporträts und Einzelporträts jeder Person, am Taj Mahal, Agra Fort.',
       intro: [
         'Zwölf Menschen vor dem Taj Mahal zu fotografieren ist keine Frage des Auslösers: Es gibt zwei oder drei Stellen, an denen die ganze Gruppe mit dem vollständigen Monument dahinter ins Bild passt — und dort muss man vor der Menge sein.',
         'Wir beginnen mit den Gruppenporträts, solange das Licht tief steht und die Wege leer sind, und machen danach Einzel- und Paarporträts, während der Guide erzählt.',
       ],
       includes: [
         'Lizenzierter Guide und professioneller Fotograf',
-        '1,5-Stunden-Session',
+        '60 Fotos',
         'Gruppenporträts und Einzelporträts',
-        'Taj Mahal, Agra Fort und Mehtab Bagh oder Itimad-ud-Daulah',
+        'Taj Mahal, Agra Fort',
         '20 % Anzahlung, Restbetrag nach der Tour',
       ],
       faqs: [
@@ -531,9 +531,9 @@ const RAW_LOCALE_SERVICES: Partial<Record<LocaleCode, LocaleService[]>> = {
     {
       planId: 'guided-photo-tour-small',
       slug: 'tour-guidato-foto-taj-mahal-piccolo-gruppo',
-      title: 'Tour guidato + foto al Taj Mahal · 1 a 5 persone | da {usdc:guided-photo-tour-small}',
+      title: 'Tour guidato + foto al Taj Mahal · 1 a 5 persone | {usdc:guided-photo-tour-small}',
       description:
-        'Guida autorizzata e fotografo insieme: Taj Mahal, Agra Fort e Mehtab Bagh per 1 a 5 persone, sessione di 1,5 ore. Dentro il Taj Mahal la guida non può accompagnare il fotografo.',
+        'Guida autorizzata e fotografo insieme: Taj Mahal, Agra Fort per 1 a 5 persone, 40 foto. Dentro il Taj Mahal la guida non può accompagnare il fotografo.',
       keywords: [
         'tour guidato taj mahal foto',
         'guida e fotografo agra',
@@ -542,16 +542,16 @@ const RAW_LOCALE_SERVICES: Partial<Record<LocaleCode, LocaleService[]>> = {
       ],
       h1: 'Tour guidato con fotografo · 1 a 5 persone',
       answer:
-        'Questo pacchetto unisce una guida autorizzata e un fotografo professionista per mezza giornata, da {usdc:guided-photo-tour-small} per una a cinque persone, e copre Taj Mahal, Agra Fort e Mehtab Bagh o Itimad-ud-Daulah. Dentro il Taj Mahal il regolamento non consente a una guida di accompagnare un fotografo: là siete con il fotografo, mentre la guida vi raggiunge in tutti gli altri monumenti.',
+        'Questo pacchetto unisce una guida autorizzata e un fotografo professionista per mezza giornata, {usdc:guided-photo-tour-small} per una a cinque persone, e copre Taj Mahal, Agra Fort. Dentro il Taj Mahal il regolamento non consente a una guida di accompagnare un fotografo: là siete con il fotografo, mentre la guida vi raggiunge in tutti gli altri monumenti.',
       intro: [
         'La maggior parte dei visitatori lascia Agra con le spiegazioni oppure con le fotografie. Qui avete entrambe, a quanto costerebbero separatamente e senza coordinare due prenotazioni.',
-        'La sessione dura circa 1,5 ore, senza pose rigide. La guida racconta la costruzione, le iscrizioni e i dettagli che da soli non si notano; nel frattempo il fotografo segue il gruppo.',
+        'Sono 40 foto, senza pose rigide. La guida racconta la costruzione, le iscrizioni e i dettagli che da soli non si notano; nel frattempo il fotografo segue il gruppo.',
       ],
       includes: [
         'Guida autorizzata dal Ministero del Turismo',
         'Fotografo professionista con permesso ufficiale',
-        'Sessione di 1,5 ore',
-        'Taj Mahal, Agra Fort e Mehtab Bagh o Itimad-ud-Daulah',
+        '40 foto',
+        'Taj Mahal, Agra Fort',
         'Acconto del 20%, saldo dopo il tour',
       ],
       faqs: [
@@ -570,9 +570,9 @@ const RAW_LOCALE_SERVICES: Partial<Record<LocaleCode, LocaleService[]>> = {
     {
       planId: 'guided-photo-tour-large',
       slug: 'tour-guidato-foto-taj-mahal-gruppo',
-      title: 'Tour guidato + foto al Taj Mahal · 6 a 12 persone | da {usdc:guided-photo-tour-large}',
+      title: 'Tour guidato + foto al Taj Mahal · 6 a 12 persone | {usdc:guided-photo-tour-large}',
       description:
-        'Guida autorizzata e fotografo per gruppi da 6 a 12 persone: sessione di 1,5 ore, ritratti di gruppo e individuali. Taj Mahal, Agra Fort e Mehtab Bagh.',
+        'Guida autorizzata e fotografo per gruppi da 6 a 12 persone: 60 foto, ritratti di gruppo e individuali. Taj Mahal, Agra Fort.',
       keywords: [
         'tour guidato gruppo taj mahal',
         'fotografo per gruppi agra',
@@ -581,16 +581,16 @@ const RAW_LOCALE_SERVICES: Partial<Record<LocaleCode, LocaleService[]>> = {
       ],
       h1: 'Tour guidato con fotografo · 6 a 12 persone',
       answer:
-        'Lo stesso pacchetto guida più fotografo, dimensionato per sei a dodici persone, da {usdc:guided-photo-tour-large} per mezza giornata. Comprende una sessione di 1,5 ore, con ritratti di gruppo e ritratti individuali di ciascuno, al Taj Mahal, Agra Fort e Mehtab Bagh o Itimad-ud-Daulah.',
+        'Lo stesso pacchetto guida più fotografo, dimensionato per sei a dodici persone, {usdc:guided-photo-tour-large} per mezza giornata. Comprende 60 foto, con ritratti di gruppo e ritratti individuali di ciascuno, al Taj Mahal, Agra Fort.',
       intro: [
         'Fotografare dodici persone davanti al Taj Mahal non è questione di scatto: ci sono due o tre punti in cui tutto il gruppo entra nell’inquadratura con il monumento intero dietro, e bisogna arrivarci prima della folla.',
         'Iniziamo dai ritratti di gruppo, mentre la luce è ancora bassa e i vialetti sono vuoti, poi passiamo ai ritratti individuali e di coppia mentre la guida racconta.',
       ],
       includes: [
         'Guida autorizzata e fotografo professionista',
-        'Sessione di 1,5 ore',
+        '60 foto',
         'Ritratti di gruppo e ritratti individuali',
-        'Taj Mahal, Agra Fort e Mehtab Bagh o Itimad-ud-Daulah',
+        'Taj Mahal, Agra Fort',
         'Acconto del 20%, saldo dopo il tour',
       ],
       faqs: [
@@ -689,9 +689,9 @@ const RAW_LOCALE_SERVICES: Partial<Record<LocaleCode, LocaleService[]>> = {
     {
       planId: 'guided-photo-tour-small',
       slug: 'tour-guiado-fotos-taj-mahal-grupo-pequeno',
-      title: 'Tour guiado + fotos no Taj Mahal · 1 a 5 pessoas | a partir de {usdc:guided-photo-tour-small}',
+      title: 'Tour guiado + fotos no Taj Mahal · 1 a 5 pessoas | {usdc:guided-photo-tour-small}',
       description:
-        'Guia licenciado e fotógrafo juntos: Taj Mahal, Agra Fort e Mehtab Bagh para 1 a 5 pessoas, sessão de 1,5 hora. Dentro do Taj Mahal o guia não pode acompanhar o fotógrafo.',
+        'Guia licenciado e fotógrafo juntos: Taj Mahal, Agra Fort para 1 a 5 pessoas, 40 fotos. Dentro do Taj Mahal o guia não pode acompanhar o fotógrafo.',
       keywords: [
         'tour guiado taj mahal fotos',
         'guia e fotógrafo agra',
@@ -700,16 +700,16 @@ const RAW_LOCALE_SERVICES: Partial<Record<LocaleCode, LocaleService[]>> = {
       ],
       h1: 'Tour guiado com fotógrafo · 1 a 5 pessoas',
       answer:
-        'Este pacote reúne um guia licenciado e um fotógrafo profissional por meio período, a partir de {usdc:guided-photo-tour-small} para uma a cinco pessoas, e cobre Taj Mahal, Agra Fort e Mehtab Bagh ou Itimad-ud-Daulah. Dentro do Taj Mahal o regulamento não permite que um guia acompanhe um fotógrafo: lá você fica com o fotógrafo, e o guia encontra vocês em todos os outros monumentos.',
+        'Este pacote reúne um guia licenciado e um fotógrafo profissional por meio período, {usdc:guided-photo-tour-small} para uma a cinco pessoas, e cobre Taj Mahal, Agra Fort. Dentro do Taj Mahal o regulamento não permite que um guia acompanhe um fotógrafo: lá você fica com o fotógrafo, e o guia encontra vocês em todos os outros monumentos.',
       intro: [
         'A maioria dos visitantes sai de Agra com as explicações ou com as fotos. Aqui você tem as duas coisas, pelo que custaria contratar separado e sem coordenar duas reservas.',
-        'A sessão dura cerca de 1,5 hora, sem pose engessada. O guia conta a construção, as inscrições e os detalhes que passam batido; o fotógrafo acompanha o grupo nesse tempo.',
+        'São 40 fotos, sem pose engessada. O guia conta a construção, as inscrições e os detalhes que passam batido; o fotógrafo acompanha o grupo nesse tempo.',
       ],
       includes: [
         'Guia licenciado pelo Ministério do Turismo',
         'Fotógrafo profissional com licença oficial',
-        'Sessão de 1,5 hora',
-        'Taj Mahal, Agra Fort e Mehtab Bagh ou Itimad-ud-Daulah',
+        '40 fotos',
+        'Taj Mahal, Agra Fort',
         'Sinal de 20%, saldo após o tour',
       ],
       faqs: [
@@ -728,9 +728,9 @@ const RAW_LOCALE_SERVICES: Partial<Record<LocaleCode, LocaleService[]>> = {
     {
       planId: 'guided-photo-tour-large',
       slug: 'tour-guiado-fotos-taj-mahal-grupo-grande',
-      title: 'Tour guiado + fotos no Taj Mahal · 6 a 12 pessoas | a partir de {usdc:guided-photo-tour-large}',
+      title: 'Tour guiado + fotos no Taj Mahal · 6 a 12 pessoas | {usdc:guided-photo-tour-large}',
       description:
-        'Guia licenciado e fotógrafo para grupos de 6 a 12 pessoas: sessão de 1,5 hora, retratos de grupo e individuais. Taj Mahal, Agra Fort e Mehtab Bagh.',
+        'Guia licenciado e fotógrafo para grupos de 6 a 12 pessoas: 60 fotos, retratos de grupo e individuais. Taj Mahal, Agra Fort.',
       keywords: [
         'tour guiado grupo taj mahal',
         'fotógrafo para grupos agra',
@@ -739,16 +739,16 @@ const RAW_LOCALE_SERVICES: Partial<Record<LocaleCode, LocaleService[]>> = {
       ],
       h1: 'Tour guiado com fotógrafo · 6 a 12 pessoas',
       answer:
-        'O mesmo pacote de guia e fotógrafo, dimensionado para seis a doze pessoas, a partir de {usdc:guided-photo-tour-large} por meio período. Inclui uma sessão de 1,5 hora, com retratos de grupo e retratos individuais de cada pessoa, no Taj Mahal, Agra Fort e Mehtab Bagh ou Itimad-ud-Daulah.',
+        'O mesmo pacote de guia e fotógrafo, dimensionado para seis a doze pessoas, {usdc:guided-photo-tour-large} por meio período. Inclui 60 fotos, com retratos de grupo e retratos individuais de cada pessoa, no Taj Mahal, Agra Fort.',
       intro: [
         'Fotografar doze pessoas na frente do Taj Mahal não é questão de apertar o botão: há dois ou três pontos em que o grupo inteiro cabe no enquadramento com o monumento completo atrás, e é preciso chegar antes da multidão.',
         'Começamos pelos retratos de grupo, enquanto a luz está baixa e os caminhos vazios, e depois fazemos os individuais e de casal enquanto o guia conta a história.',
       ],
       includes: [
         'Guia licenciado e fotógrafo profissional',
-        'Sessão de 1,5 hora',
+        '60 fotos',
         'Retratos de grupo e retratos individuais',
-        'Taj Mahal, Agra Fort e Mehtab Bagh ou Itimad-ud-Daulah',
+        'Taj Mahal, Agra Fort',
         'Sinal de 20%, saldo após o tour',
       ],
       faqs: [
@@ -847,9 +847,9 @@ const RAW_LOCALE_SERVICES: Partial<Record<LocaleCode, LocaleService[]>> = {
     {
       planId: 'guided-photo-tour-small',
       slug: 'ekskursiya-s-fotografom-tadzh-mahal-malaya-gruppa',
-      title: 'Экскурсия с гидом и фотографом · 1–5 человек | от {usdc:guided-photo-tour-small}',
+      title: 'Экскурсия с гидом и фотографом · 1–5 человек | {usdc:guided-photo-tour-small}',
       description:
-        'Лицензированный гид и фотограф вместе: Тадж-Махал, Агра-Форт и Мехтаб Багх для 1–5 человек, сессия 1,5 часа. Внутри Тадж-Махала гид не сопровождает фотографа.',
+        'Лицензированный гид и фотограф вместе: Тадж-Махал, Агра-Форт для 1–5 человек, 40 фото. Внутри Тадж-Махала гид не сопровождает фотографа.',
       keywords: [
         'экскурсия с фотографом тадж махал',
         'гид и фотограф агра',
@@ -858,16 +858,16 @@ const RAW_LOCALE_SERVICES: Partial<Record<LocaleCode, LocaleService[]>> = {
       ],
       h1: 'Экскурсия с гидом и фотографом · 1–5 человек',
       answer:
-        'Пакет объединяет лицензированного гида и профессионального фотографа на полдня, от {usdc:guided-photo-tour-small} на одного-пятерых человек, и включает Тадж-Махал, Агра-Форт и Мехтаб Багх или Итимад-уд-Даулу. Внутри Тадж-Махала правила не позволяют гиду сопровождать фотографа: там с вами фотограф, а гид присоединяется на всех остальных памятниках.',
+        'Пакет объединяет лицензированного гида и профессионального фотографа на полдня, {usdc:guided-photo-tour-small} на одного-пятерых человек, и включает Тадж-Махал, Агра-Форт. Внутри Тадж-Махала правила не позволяют гиду сопровождать фотографа: там с вами фотограф, а гид присоединяется на всех остальных памятниках.',
       intro: [
         'Большинство уезжает из Агры либо с рассказом, либо с фотографиями. Здесь есть и то и другое — примерно за те же деньги, что обе услуги по отдельности, и без двух отдельных броней.',
-        'Сессия длится около 1,5 часа, без скованных поз. Гид рассказывает о строительстве, надписях и деталях, которые самому не заметить; фотограф в это время работает с группой.',
+        'Это 40 фото, без скованных поз. Гид рассказывает о строительстве, надписях и деталях, которые самому не заметить; фотограф в это время работает с группой.',
       ],
       includes: [
         'Гид с лицензией Министерства туризма',
         'Профессиональный фотограф с официальным разрешением',
-        'сессия 1,5 часа',
-        'Тадж-Махал, Агра-Форт и Мехтаб Багх или Итимад-уд-Даула',
+        '40 фото',
+        'Тадж-Махал, Агра-Форт или Итимад-уд-Даула',
         'Предоплата 20%, остальное после экскурсии',
       ],
       faqs: [
@@ -886,9 +886,9 @@ const RAW_LOCALE_SERVICES: Partial<Record<LocaleCode, LocaleService[]>> = {
     {
       planId: 'guided-photo-tour-large',
       slug: 'ekskursiya-s-fotografom-tadzh-mahal-gruppa',
-      title: 'Экскурсия с гидом и фотографом · 6–12 человек | от {usdc:guided-photo-tour-large}',
+      title: 'Экскурсия с гидом и фотографом · 6–12 человек | {usdc:guided-photo-tour-large}',
       description:
-        'Лицензированный гид и фотограф для групп 6–12 человек: сессия 1,5 часа, групповые и индивидуальные портреты. Тадж-Махал, Агра-Форт и Мехтаб Багх.',
+        'Лицензированный гид и фотограф для групп 6–12 человек: 60 фото, групповые и индивидуальные портреты. Тадж-Махал, Агра-Форт.',
       keywords: [
         'экскурсия группой тадж махал',
         'фотограф для группы агра',
@@ -897,16 +897,16 @@ const RAW_LOCALE_SERVICES: Partial<Record<LocaleCode, LocaleService[]>> = {
       ],
       h1: 'Экскурсия с гидом и фотографом · 6–12 человек',
       answer:
-        'Тот же пакет из гида и фотографа, рассчитанный на шесть-двенадцать человек, от {usdc:guided-photo-tour-large} за полдня. Включает сессия 1,5 часа, групповые портреты и индивидуальные портреты каждого, на Тадж-Махале, в Агра-Форте и Мехтаб Багхе или Итимад-уд-Дауле.',
+        'Тот же пакет из гида и фотографа, рассчитанный на шесть-двенадцать человек, {usdc:guided-photo-tour-large} за полдня. Включает 60 фото, групповые портреты и индивидуальные портреты каждого, на Тадж-Махале, в Агра-Форте.',
       intro: [
         'Снять двенадцать человек перед Тадж-Махалом — вопрос не кнопки: есть две-три точки, где вся группа попадает в кадр вместе с целым монументом, и к ним нужно успеть раньше толпы.',
         'Начинаем с групповых портретов, пока свет низкий и дорожки пустые, затем переходим к индивидуальным и парным, пока гид рассказывает.',
       ],
       includes: [
         'Лицензированный гид и профессиональный фотограф',
-        'сессия 1,5 часа',
+        '60 фото',
         'Групповые портреты и индивидуальные портреты',
-        'Тадж-Махал, Агра-Форт и Мехтаб Багх или Итимад-уд-Даула',
+        'Тадж-Махал, Агра-Форт или Итимад-уд-Даула',
         'Предоплата 20%, остальное после экскурсии',
       ],
       faqs: [
@@ -1005,9 +1005,9 @@ const RAW_LOCALE_SERVICES: Partial<Record<LocaleCode, LocaleService[]>> = {
     {
       planId: 'guided-photo-tour-small',
       slug: 'gaido-tsuki-foto-tour-shoninzu',
-      title: 'ガイド付きフォトツアー・1〜5名｜89米ドルから',
+      title: 'ガイド付きフォトツアー・1〜5名｜{usdc:guided-photo-tour-small}',
       description:
-        '公認ガイドとカメラマンが同行。タージ・マハル、アーグラ城、メヘターブ・バーグを1〜5名で。1.5時間のセッション。タージ・マハル内はガイドの同行が認められていません。',
+        '公認ガイドとカメラマンが同行。タージ・マハル、アーグラ城を1〜5名で。写真40枚。タージ・マハル内はガイドの同行が認められていません。',
       keywords: [
         'タージマハル ガイド 撮影',
         'アーグラ 日本語 ガイド',
@@ -1016,16 +1016,16 @@ const RAW_LOCALE_SERVICES: Partial<Record<LocaleCode, LocaleService[]>> = {
       ],
       h1: 'ガイド付きフォトツアー・1〜5名',
       answer:
-        'このプランは公認ガイドとプロのカメラマンが半日同行するもので、1〜5名で89米ドルから、タージ・マハル、アーグラ城、メヘターブ・バーグまたはイティマド・ウッダウラを巡ります。タージ・マハルの内部では規則によりガイドがカメラマンに同行できないため、そこはカメラマンがご案内し、他の史跡ではガイドが合流します。',
+        'このプランは公認ガイドとプロのカメラマンが半日同行するもので、1〜5名で{usdc:guided-photo-tour-small}、タージ・マハル、アーグラ城を巡ります。タージ・マハルの内部では規則によりガイドがカメラマンに同行できないため、そこはカメラマンがご案内し、他の史跡ではガイドが合流します。',
       intro: [
         '多くの旅行者は、解説か写真のどちらかを持ってアーグラを離れます。このプランでは両方が手に入り、別々に手配した場合とほぼ同じ費用で、予約もひとつにまとまります。',
-        'セッションは約1.5時間、硬いポーズはありません。ガイドが建設の経緯や碑文、ひとりでは気づかない細部を語り、その間カメラマンが皆さまを追います。',
+        '写真は40枚、硬いポーズはありません。ガイドが建設の経緯や碑文、ひとりでは気づかない細部を語り、その間カメラマンが皆さまを追います。',
       ],
       includes: [
         '観光省公認のガイド',
         '正式な許可証を持つプロのカメラマン',
-        '1.5時間のセッション',
-        'タージ・マハル、アーグラ城、メヘターブ・バーグまたはイティマド・ウッダウラ',
+        '写真40枚',
+        'タージ・マハル、アーグラ城',
         '20%のお預かり金、残額はツアー後',
       ],
       faqs: [
@@ -1044,9 +1044,9 @@ const RAW_LOCALE_SERVICES: Partial<Record<LocaleCode, LocaleService[]>> = {
     {
       planId: 'guided-photo-tour-large',
       slug: 'gaido-tsuki-foto-tour-group',
-      title: 'ガイド付きフォトツアー・6〜12名｜119米ドルから',
+      title: 'ガイド付きフォトツアー・6〜12名｜{usdc:guided-photo-tour-large}',
       description:
-        '6〜12名のグループ向け。公認ガイドとカメラマン、1.5時間のセッション、集合写真と個人写真。タージ・マハル、アーグラ城、メヘターブ・バーグ。',
+        '6〜12名のグループ向け。公認ガイドとカメラマン、写真60枚、集合写真と個人写真。タージ・マハル、アーグラ城。',
       keywords: [
         'タージマハル グループ ツアー',
         'アーグラ 団体 撮影',
@@ -1055,16 +1055,16 @@ const RAW_LOCALE_SERVICES: Partial<Record<LocaleCode, LocaleService[]>> = {
       ],
       h1: 'ガイド付きフォトツアー・6〜12名',
       answer:
-        '同じガイドとカメラマンのプランを、6〜12名向けにしたものです。半日で119米ドルから、1.5時間のセッション、集合写真とお一人ずつの写真が含まれ、タージ・マハル、アーグラ城、メヘターブ・バーグまたはイティマド・ウッダウラを巡ります。',
+        '同じガイドとカメラマンのプランを、6〜12名向けにしたものです。半日で{usdc:guided-photo-tour-large}、写真60枚、集合写真とお一人ずつの写真が含まれ、タージ・マハル、アーグラ城を巡ります。',
       intro: [
         '十二人をタージ・マハルの前で撮るのは、シャッターの問題ではありません。全員が入り、しかも背後に記念堂が丸ごと収まる場所は二、三か所しかなく、混雑より先に着く必要があります。',
         'まず光が低く通路が空いているうちに集合写真を撮り、そのあとガイドの解説の間に、お一人ずつとご夫婦の写真へ移ります。',
       ],
       includes: [
         '公認ガイドとプロのカメラマン',
-        '1.5時間のセッション',
+        '写真60枚',
         '集合写真とお一人ずつの写真',
-        'タージ・マハル、アーグラ城、メヘターブ・バーグまたはイティマド・ウッダウラ',
+        'タージ・マハル、アーグラ城',
         '20%のお預かり金、残額はツアー後',
       ],
       faqs: [
@@ -1157,22 +1157,22 @@ const RAW_LOCALE_SERVICES: Partial<Record<LocaleCode, LocaleService[]>> = {
     {
       planId: 'guided-photo-tour-small',
       slug: 'daoyou-sheying-tuan-xiao',
-      title: '导游＋摄影一日游·1至5人｜89美元起',
+      title: '导游＋摄影一日游·1至5人｜{usdc:guided-photo-tour-small}',
       description:
-        '持证导游与摄影师同行：泰姬陵、阿格拉堡与月光花园，1至5人，1.5小时拍摄。泰姬陵内不允许导游陪同摄影师。',
+        '持证导游与摄影师同行：泰姬陵、阿格拉堡，1至5人，40张照片。泰姬陵内不允许导游陪同摄影师。',
       keywords: ['泰姬陵 导游 拍照', '阿格拉 中文导游', '泰姬陵 小团', '阿格拉 持证导游'],
       h1: '导游＋摄影·1至5人',
       answer:
-        '这个套餐让持证导游与专业摄影师同行半天，1至5人89美元起，涵盖泰姬陵、阿格拉堡以及月光花园或小泰姬陵。泰姬陵内部按规定导游不能陪同摄影师，因此园内由摄影师陪您，导游在其他景点与您会合。',
+        '这个套餐让持证导游与专业摄影师同行半天，1至5人{usdc:guided-photo-tour-small}，涵盖泰姬陵、阿格拉堡。泰姬陵内部按规定导游不能陪同摄影师，因此园内由摄影师陪您，导游在其他景点与您会合。',
       intro: [
         '大多数游客离开阿格拉时，要么有讲解，要么有照片，很少两者都有。这个套餐两样都给，价格接近分别请两位，而且只需一次预订。',
-        '拍摄约1.5小时，不是僵硬的摆拍。导游讲建造过程、铭文，以及一个人看不出的细节；摄影师在这段时间跟着您拍。',
+        '共40张照片，不是僵硬的摆拍。导游讲建造过程、铭文，以及一个人看不出的细节；摄影师在这段时间跟着您拍。',
       ],
       includes: [
         '印度旅游部持证导游',
         '持官方许可证的专业摄影师',
-        '1.5小时拍摄',
-        '泰姬陵、阿格拉堡与月光花园或小泰姬陵',
+        '40张照片',
+        '泰姬陵、阿格拉堡或小泰姬陵',
         '20%定金，余款行程结束后支付',
       ],
       faqs: [
@@ -1190,22 +1190,22 @@ const RAW_LOCALE_SERVICES: Partial<Record<LocaleCode, LocaleService[]>> = {
     {
       planId: 'guided-photo-tour-large',
       slug: 'daoyou-sheying-tuan-da',
-      title: '导游＋摄影一日游·6至12人｜119美元起',
+      title: '导游＋摄影一日游·6至12人｜{usdc:guided-photo-tour-large}',
       description:
-        '6至12人团队：持证导游与摄影师、1.5小时拍摄，含合影与每人单独肖像。泰姬陵、阿格拉堡与月光花园。',
+        '6至12人团队：持证导游与摄影师、60张照片，含合影与每人单独肖像。泰姬陵、阿格拉堡。',
       keywords: ['泰姬陵 团队 拍照', '阿格拉 团队 摄影', '泰姬陵 家庭 合影', '泰姬陵 大团'],
       h1: '导游＋摄影·6至12人',
       answer:
-        '同样的导游加摄影套餐，按六至十二人配置，半天119美元起。包含1.5小时拍摄，既有团队合影，也有每位成员的单独肖像，涵盖泰姬陵、阿格拉堡与月光花园或小泰姬陵。',
+        '同样的导游加摄影套餐，按六至十二人配置，半天{usdc:guided-photo-tour-large}。包含60张照片，既有团队合影，也有每位成员的单独肖像，涵盖泰姬陵、阿格拉堡或小泰姬陵。',
       intro: [
         '在泰姬陵前拍十二个人，难点不在按快门：能把整团和完整主体一起装进画面的位置只有两三处，必须比人群先到。',
         '我们先在光线还低、步道还空的时候拍合影，之后在导游讲解期间拍单人与情侣照。',
       ],
       includes: [
         '持证导游与专业摄影师',
-        '1.5小时拍摄',
+        '60张照片',
         '团队合影与每人单独肖像',
-        '泰姬陵、阿格拉堡与月光花园或小泰姬陵',
+        '泰姬陵、阿格拉堡或小泰姬陵',
         '20%定金，余款行程结束后支付',
       ],
       faqs: [
@@ -1296,9 +1296,9 @@ const RAW_LOCALE_SERVICES: Partial<Record<LocaleCode, LocaleService[]>> = {
     {
       planId: 'guided-photo-tour-small',
       slug: 'jawla-murshid-wa-musawwir-taj-mahal-saghira',
-      title: 'جولة بمرشد ومصوّر · من 1 إلى 5 أشخاص | من 89 دولارًا',
+      title: 'جولة بمرشد ومصوّر · من 1 إلى 5 أشخاص | {usdc:guided-photo-tour-small}',
       description:
-        'مرشد مرخّص ومصوّر معًا: تاج محل وقلعة أجرا ومهتاب باغ من 1 إلى 5 أشخاص، جلسة ساعة ونصف. داخل تاج محل لا يُسمح للمرشد بمصاحبة المصوّر.',
+        'مرشد مرخّص ومصوّر معًا: تاج محل وقلعة أجرا من 1 إلى 5 أشخاص، 40 صورة. داخل تاج محل لا يُسمح للمرشد بمصاحبة المصوّر.',
       keywords: [
         'جولة مرشد تاج محل تصوير',
         'مرشد عربي أجرا',
@@ -1307,16 +1307,16 @@ const RAW_LOCALE_SERVICES: Partial<Record<LocaleCode, LocaleService[]>> = {
       ],
       h1: 'جولة بمرشد ومصوّر · من 1 إلى 5 أشخاص',
       answer:
-        'تجمع هذه الباقة مرشدًا مرخّصًا ومصوّرًا محترفًا لنصف يوم، من 89 دولارًا لشخص واحد حتى خمسة، وتغطي تاج محل وقلعة أجرا ومهتاب باغ أو إعتماد الدولة. داخل تاج محل لا تسمح اللوائح بمصاحبة المرشد لمصوّر يعمل، فيكون المصوّر معك هناك، ويلتقيك المرشد في بقية المعالم.',
+        'تجمع هذه الباقة مرشدًا مرخّصًا ومصوّرًا محترفًا لنصف يوم، {usdc:guided-photo-tour-small} لشخص واحد حتى خمسة، وتغطي تاج محل وقلعة أجرا. داخل تاج محل لا تسمح اللوائح بمصاحبة المرشد لمصوّر يعمل، فيكون المصوّر معك هناك، ويلتقيك المرشد في بقية المعالم.',
       intro: [
         'يخرج معظم الزوار من أجرا بالشرح أو بالصور، لا بالأمرين. هنا تحصل على كليهما، بما يقارب تكلفة حجزهما منفصلين، وبحجز واحد فقط.',
-        'الجلسة نحو ساعة ونصف، دون وقفات متكلّفة. يحدّثك المرشد عن البناء والنقوش والتفاصيل التي لا تُلاحَظ وحدك، ويتابعكم المصوّر في أثناء ذلك.',
+        '40 صورة، دون وقفات متكلّفة. يحدّثك المرشد عن البناء والنقوش والتفاصيل التي لا تُلاحَظ وحدك، ويتابعكم المصوّر في أثناء ذلك.',
       ],
       includes: [
         'مرشد مرخّص من وزارة السياحة',
         'مصوّر محترف يحمل التصريح الرسمي',
-        'جلسة ساعة ونصف',
-        'تاج محل وقلعة أجرا ومهتاب باغ أو إعتماد الدولة',
+        '40 صورة',
+        'تاج محل وقلعة أجرا',
         'عربون 20% والباقي بعد الجولة',
       ],
       faqs: [
@@ -1335,9 +1335,9 @@ const RAW_LOCALE_SERVICES: Partial<Record<LocaleCode, LocaleService[]>> = {
     {
       planId: 'guided-photo-tour-large',
       slug: 'jawla-murshid-wa-musawwir-taj-mahal-kabira',
-      title: 'جولة بمرشد ومصوّر · من 6 إلى 12 شخصًا | من 119 دولارًا',
+      title: 'جولة بمرشد ومصوّر · من 6 إلى 12 شخصًا | {usdc:guided-photo-tour-large}',
       description:
-        'مرشد مرخّص ومصوّر للمجموعات من 6 إلى 12 شخصًا: جلسة ساعة ونصف، صور جماعية وصور فردية. تاج محل وقلعة أجرا ومهتاب باغ.',
+        'مرشد مرخّص ومصوّر للمجموعات من 6 إلى 12 شخصًا: 60 صورة، صور جماعية وصور فردية. تاج محل وقلعة أجرا.',
       keywords: [
         'جولة جماعية تاج محل',
         'مصور للمجموعات أجرا',
@@ -1346,16 +1346,16 @@ const RAW_LOCALE_SERVICES: Partial<Record<LocaleCode, LocaleService[]>> = {
       ],
       h1: 'جولة بمرشد ومصوّر · من 6 إلى 12 شخصًا',
       answer:
-        'الباقة نفسها من مرشد ومصوّر، مهيّأة لستة إلى اثني عشر شخصًا، من 119 دولارًا لنصف يوم. تشمل جلسة ساعة ونصف، مع صور جماعية وصور فردية لكل شخص، في تاج محل وقلعة أجرا ومهتاب باغ أو إعتماد الدولة.',
+        'الباقة نفسها من مرشد ومصوّر، مهيّأة لستة إلى اثني عشر شخصًا، {usdc:guided-photo-tour-large} لنصف يوم. تشمل 60 صورة، مع صور جماعية وصور فردية لكل شخص، في تاج محل وقلعة أجرا.',
       intro: [
         'تصوير اثني عشر شخصًا أمام تاج محل ليس مسألة ضغط زر: هناك موضعان أو ثلاثة تدخل فيها المجموعة كاملة مع الضريح كله في الخلف، ويجب الوصول إليها قبل الزحام.',
         'نبدأ بالصور الجماعية والضوء لا يزال منخفضًا والمسارات خالية، ثم ننتقل إلى الصور الفردية وصور الأزواج في أثناء شرح المرشد.',
       ],
       includes: [
         'مرشد مرخّص ومصوّر محترف',
-        'جلسة ساعة ونصف',
+        '60 صورة',
         'صور جماعية وصور فردية',
-        'تاج محل وقلعة أجرا ومهتاب باغ أو إعتماد الدولة',
+        'تاج محل وقلعة أجرا',
         'عربون 20% والباقي بعد الجولة',
       ],
       faqs: [
@@ -1449,9 +1449,9 @@ const RAW_LOCALE_SERVICES: Partial<Record<LocaleCode, LocaleService[]>> = {
     {
       planId: 'guided-photo-tour-small',
       slug: 'guide-photo-tour-tajmahal-chhota-group',
-      title: 'गाइड + फोटो टूर · 1 से 5 लोग | {usd:guided-photo-tour-small} से',
+      title: 'गाइड + फोटो टूर · 1 से 5 लोग | {usd:guided-photo-tour-small}',
       description:
-        'लाइसेंसी गाइड और फोटोग्राफर साथ: ताजमहल, आगरा फोर्ट और मेहताब बाग़, 1 से 5 लोगों के लिए, 1.5 घंटे का सेशन। ताजमहल के अंदर गाइड फोटोग्राफर के साथ नहीं जा सकता।',
+        'लाइसेंसी गाइड और फोटोग्राफर साथ: ताजमहल, आगरा फोर्ट, 1 से 5 लोगों के लिए, 40 फोटो। ताजमहल के अंदर गाइड फोटोग्राफर के साथ नहीं जा सकता।',
       keywords: [
         'ताजमहल गाइड और फोटोग्राफर',
         'आगरा गाइड बुकिंग',
@@ -1460,16 +1460,16 @@ const RAW_LOCALE_SERVICES: Partial<Record<LocaleCode, LocaleService[]>> = {
       ],
       h1: 'गाइड + फोटोग्राफर टूर · 1 से 5 लोग',
       answer:
-        'इस पैकेज में लाइसेंसी गाइड और प्रोफेशनल फोटोग्राफर दोनों आधे दिन के लिए साथ रहते हैं — 1 से 5 लोगों के लिए {usd:guided-photo-tour-small} से — और इसमें ताजमहल, आगरा फोर्ट और मेहताब बाग़ या इत्मादुद्दौला शामिल हैं। ताजमहल के अंदर नियम के मुताबिक गाइड फोटोग्राफर के साथ नहीं जा सकता, इसलिए वहाँ फोटोग्राफर आपके साथ रहता है और गाइड बाकी हर स्मारक पर मिलता है।',
+        'इस पैकेज में लाइसेंसी गाइड और प्रोफेशनल फोटोग्राफर दोनों आधे दिन के लिए साथ रहते हैं — 1 से 5 लोगों के लिए {usd:guided-photo-tour-small} — और इसमें ताजमहल, आगरा फोर्ट शामिल हैं। ताजमहल के अंदर नियम के मुताबिक गाइड फोटोग्राफर के साथ नहीं जा सकता, इसलिए वहाँ फोटोग्राफर आपके साथ रहता है और गाइड बाकी हर स्मारक पर मिलता है।',
       intro: [
         'ज़्यादातर लोग आगरा से या तो जानकारी लेकर लौटते हैं या फोटो लेकर। यहाँ दोनों मिलते हैं, लगभग उतने में जितना दोनों अलग-अलग लेने पर लगता, और दो बुकिंग संभालने की झंझट के बिना।',
-        'करीब 1.5 घंटे का सेशन, जमी हुई पोज़ नहीं। गाइड निर्माण, कलमकारी और वो बारीकियाँ बताता है जो अकेले नज़र नहीं आतीं; उसी दौरान फोटोग्राफर आपके साथ चलता रहता है।',
+        '40 फोटो, जमी हुई पोज़ नहीं। गाइड निर्माण, कलमकारी और वो बारीकियाँ बताता है जो अकेले नज़र नहीं आतीं; उसी दौरान फोटोग्राफर आपके साथ चलता रहता है।',
       ],
       includes: [
         'पर्यटन मंत्रालय से लाइसेंस प्राप्त गाइड',
         'आधिकारिक परमिट वाला प्रोफेशनल फोटोग्राफर',
-        '1.5 घंटे का सेशन',
-        'ताजमहल, आगरा फोर्ट और मेहताब बाग़ या इत्मादुद्दौला',
+        '40 फोटो',
+        'ताजमहल, आगरा फोर्ट',
         '20% एडवांस, बाकी टूर के बाद',
       ],
       faqs: [
@@ -1488,9 +1488,9 @@ const RAW_LOCALE_SERVICES: Partial<Record<LocaleCode, LocaleService[]>> = {
     {
       planId: 'guided-photo-tour-large',
       slug: 'guide-photo-tour-tajmahal-bada-group',
-      title: 'गाइड + फोटो टूर · 6 से 12 लोग | {usd:guided-photo-tour-large} से',
+      title: 'गाइड + फोटो टूर · 6 से 12 लोग | {usd:guided-photo-tour-large}',
       description:
-        '6 से 12 लोगों के ग्रुप के लिए लाइसेंसी गाइड और फोटोग्राफर: 1.5 घंटे का सेशन, ग्रुप फोटो और हर व्यक्ति की अलग फोटो। ताजमहल, आगरा फोर्ट, मेहताब बाग़।',
+        '6 से 12 लोगों के ग्रुप के लिए लाइसेंसी गाइड और फोटोग्राफर: 60 फोटो, ग्रुप फोटो और हर व्यक्ति की अलग फोटो। ताजमहल, आगरा फोर्ट, मेहताब बाग़।',
       keywords: [
         'ताजमहल ग्रुप फोटो टूर',
         'आगरा ग्रुप फोटोग्राफर',
@@ -1499,16 +1499,16 @@ const RAW_LOCALE_SERVICES: Partial<Record<LocaleCode, LocaleService[]>> = {
       ],
       h1: 'गाइड + फोटोग्राफर टूर · 6 से 12 लोग',
       answer:
-        'वही गाइड और फोटोग्राफर वाला पैकेज, 6 से 12 लोगों के लिए — आधे दिन का {usd:guided-photo-tour-large} से। इसमें 1.5 घंटे का सेशन शामिल है, ग्रुप फोटो के साथ हर व्यक्ति की अलग फोटो भी, और ताजमहल, आगरा फोर्ट तथा मेहताब बाग़ या इत्मादुद्दौला शामिल हैं।',
+        'वही गाइड और फोटोग्राफर वाला पैकेज, 6 से 12 लोगों के लिए — आधे दिन का {usd:guided-photo-tour-large}। इसमें 60 फोटो शामिल हैं, ग्रुप फोटो के साथ हर व्यक्ति की अलग फोटो भी, और ताजमहल, आगरा फोर्ट शामिल हैं।',
       intro: [
         'ताजमहल के सामने बारह लोगों को शूट करना शटर दबाने का मामला नहीं है: दो-तीन जगहें ही हैं जहाँ पूरा ग्रुप और पीछे पूरा स्मारक एक ही फ्रेम में आता है, और वहाँ भीड़ से पहले पहुँचना पड़ता है।',
         'पहले ग्रुप फोटो करते हैं, जब रोशनी नीची और रास्ते खाली होते हैं; उसके बाद गाइड की बातचीत के दौरान अलग-अलग और कपल फोटो।',
       ],
       includes: [
         'लाइसेंसी गाइड और प्रोफेशनल फोटोग्राफर',
-        '1.5 घंटे का सेशन',
+        '60 फोटो',
         'ग्रुप फोटो और हर व्यक्ति की अलग फोटो',
-        'ताजमहल, आगरा फोर्ट और मेहताब बाग़ या इत्मादुद्दौला',
+        'ताजमहल, आगरा फोर्ट',
         '20% एडवांस, बाकी टूर के बाद',
       ],
       faqs: [

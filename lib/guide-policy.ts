@@ -15,7 +15,7 @@ export const GUIDE_POLICY = {
     {
       heading: 'The monument’s own rule',
       body:
-        'Inside the Taj Mahal a guide is not permitted alongside a working photographer. Your photographer is with you throughout inside; on the Guide + Photo packages our guide covers Agra Fort, Mehtab Bagh and Itmad-ud-Daulah, where both are allowed. An outside guide cannot change that rule, and two people competing for the same hour does not help your pictures.',
+        'Inside the Taj Mahal a guide is not permitted alongside a working photographer. Your photographer is with you throughout inside; on the Guide + Photo packages our guide covers Agra Fort, where both are allowed. An outside guide cannot change that rule, and two people competing for the same hour does not help your pictures.',
     },
     {
       heading: 'One team, one timetable',
@@ -35,7 +35,7 @@ export const GUIDE_POLICY = {
   ],
   forYou: [
     'Your hotel driver or taxi is fine for the photography-only packages. The rule is about the guide, not your car.',
-    fillRates('If you want a guide for Agra Fort or the wider day, we provide one: the Guide + Photo packages start from {usd:guided-photo-tour-small} for 1–5 guests.'),
+    fillRates('If you want a guide for Agra Fort or the wider day, we provide one: the Guide + Photo packages {usd:guided-photo-tour-small} for 1–5 guests.'),
     'If you only want a guide and a car, with no photographer, the Transport + Guide day covers it.',
   ],
   alreadyArranged:

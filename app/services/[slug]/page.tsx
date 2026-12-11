@@ -99,15 +99,15 @@ const RAW_SERVICES_DATA: Record<string, ServiceData> = {
   },
   'guided-photo-tour-small': {
     title: 'Guided Tour + Photo Combo · Small Group (1–5 Guests)',
-    description: 'A licensed local guide across Agra plus a professional photographer at the Taj Mahal, with a 1.5-hour session. From {usd:guided-photo-tour-small} for up to 5 guests.',
+    description: 'A licensed local guide across Agra plus a professional photographer at the Taj Mahal, with 40 photos. {usd:guided-photo-tour-small} for up to 5 guests.',
     quickAnswer:
-      'A budget-friendly guide + photographer combo at the Taj Mahal, Agra Fort and Mehtab Bagh / Itmad-ud-Daulah for 1 to 5 guests, from {usd:guided-photo-tour-small} USD. Includes a licensed local guide, a professional photographer and a 1.5-hour session. Inside the Taj Mahal itself a guide is not permitted alongside a photographer, so there your photographer takes you through; the guide is with you at Agra Fort, Mehtab Bagh and Itmad-ud-Daulah. A 20% advance confirms the booking and the balance is paid after the tour. Monument entry tickets are not included.',
+      'A budget-friendly guide + photographer combo at the Taj Mahal, Agra Fort for 1 to 5 guests{usd:guided-photo-tour-small} USD. Includes a licensed local guide, a professional photographer and 40 photos. Inside the Taj Mahal itself a guide is not permitted alongside a photographer, so there your photographer takes you through; the guide is with you at Agra Fort. A 20% advance confirms the booking and the balance is paid after the tour. Monument entry tickets are not included.',
     longDescription:
-      'This combo package pairs a licensed local guide with a professional photographer for a single fixed price across the Taj Mahal, Agra Fort and Mehtab Bagh / Itmad-ud-Daulah. A licensed local guide is included throughout and narrates the Mughal history at Agra Fort, Mehtab Bagh and Itmad-ud-Daulah, while the photographer captures you at every iconic vantage point — the reflecting pool, the elevated platform, the gardens at the Taj, the Diwan-i-Khas, Sheesh Mahal and the famous balcony view of the Taj from Agra Fort. The session runs about 1.5 hours. Best for couples, solo travellers and small families up to 5 guests, and the itinerary is customisable. A 20% advance confirms the booking; the balance is paid after the tour. Monument entry tickets are separate.',
+      'This combo package pairs a licensed local guide with a professional photographer for a single fixed price across the Taj Mahal, Agra Fort. A licensed local guide is included throughout and narrates the Mughal history at Agra Fort, while the photographer captures you at every iconic vantage point — the reflecting pool, the elevated platform, the gardens at the Taj, the Diwan-i-Khas, Sheesh Mahal and the famous balcony view of the Taj from Agra Fort. You receive 40 photos. Extra photos are ₹100 each. Best for couples, solo travellers and small families up to 5 guests, and the itinerary is customisable. A 20% advance confirms the booking; the balance is paid after the tour. Monument entry tickets are separate.',
     features: [
-      'Licensed local guide included — Agra Fort, Mehtab Bagh & Itmad-ud-Daulah',
+      'Licensed local guide included — Agra Fort',
       'Professional photographer alongside',
-      '1.5 hour session',
+      '40 photos (extra photos ₹100 each)',
       'Best photo locations & pose assistance',
       'Up to 5 guests — customisable to your plans',
       '20% advance confirms the booking, balance after the tour',
@@ -116,23 +116,23 @@ const RAW_SERVICES_DATA: Record<string, ServiceData> = {
     duration: 'Half day',
     bestFor: 'Couples, solo travellers, small families (1–5 guests)',
     faqs: [
-      { question: 'How many people does the small-group package cover?', answer: 'The from-{usd:guided-photo-tour-small} USD price is for up to 5 guests in total. For groups of 6 or more, the from-{usd:guided-photo-tour-large} large-group package is the right choice.' },
+      { question: 'How many people does the small-group package cover?', answer: 'The {usd:guided-photo-tour-small} USD price is for up to 5 guests in total. For groups of 6 or more, the {usd:guided-photo-tour-large} large-group package is the right choice.' },
       { question: 'Are monument entry tickets included?', answer: 'No. Taj Mahal and Agra Fort entry tickets are not included and must be purchased separately. Photography permits ARE included.' },
-      { question: 'What do I receive?', answer: 'The session runs about 1.5 hours across the monuments. Your photos are delivered to a private gallery after the tour, and the plan can be customised to your day.' },
-      { question: 'Which monuments does it cover?', answer: 'The Taj Mahal, Agra Fort and Mehtab Bagh / Itmad-ud-Daulah. The photographer is with you at every monument; the guide joins you everywhere except inside the Taj Mahal, where guides are not allowed alongside a photographer. The itinerary can be customised to your plans.' },
+      { question: 'What do I receive?', answer: '40 photos, delivered to a private gallery after the tour. If you want more, extra photos are ₹100 each.' },
+      { question: 'Which monuments does it cover?', answer: 'The Taj Mahal, Agra Fort. The photographer is with you at every monument; the guide joins you everywhere except inside the Taj Mahal, where guides are not allowed alongside a photographer. The itinerary can be customised to your plans.' },
     ],
   },
   'guided-photo-tour-large': {
     title: 'Guided Tour + Photo Combo · Large Group (6–12 Guests)',
-    description: 'The same guide + photographer combo at the Taj Mahal, Agra Fort and Mehtab Bagh / Itmad-ud-Daulah, scaled up for groups of 6 to 12 guests. Group portraits plus individual portraits. From {usd:guided-photo-tour-large}.',
+    description: 'The same guide + photographer combo at the Taj Mahal, Agra Fort, scaled up for groups of 6 to 12 guests. Group portraits plus individual portraits. {usd:guided-photo-tour-large}.',
     quickAnswer:
-      'A guide + photographer combo at the Taj Mahal, Agra Fort and Mehtab Bagh / Itmad-ud-Daulah for groups of 6 to 12 guests, from {usd:guided-photo-tour-large} USD. Includes a licensed local guide, a professional photographer, group portraits and individual portraits, in a 1.5-hour session. Inside the Taj Mahal itself a guide is not permitted alongside a photographer, so there your photographer takes you through; the guide is with you at Agra Fort, Mehtab Bagh and Itmad-ud-Daulah. A 20% advance confirms the booking and the balance is paid after the tour. Monument entry tickets are not included.',
+      'A guide + photographer combo at the Taj Mahal, Agra Fort for groups of 6 to 12 guests{usd:guided-photo-tour-large} USD. Includes a licensed local guide, a professional photographer, group portraits and individual portraits and 60 photos. Inside the Taj Mahal itself a guide is not permitted alongside a photographer, so there your photographer takes you through; the guide is with you at Agra Fort. A 20% advance confirms the booking and the balance is paid after the tour. Monument entry tickets are not included.',
     longDescription:
-      'Built for larger families and friend groups visiting Agra together, this package covers up to 12 guests for a single fixed price. A licensed local guide is included throughout and narrates the Mughal history at Agra Fort, Mehtab Bagh and Itmad-ud-Daulah, while the photographer captures group portraits alongside individual portraits at every iconic spot. The session runs about 1.5 hours for the whole group. A 20% advance confirms the booking; the balance is paid after the tour. Monument entry tickets are separate. For groups of 5 or fewer, the from-{usd:guided-photo-tour-small} small-group package is the right pick.',
+      'Built for larger families and friend groups visiting Agra together, this package covers up to 12 guests for a single fixed price. A licensed local guide is included throughout and narrates the Mughal history at Agra Fort, while the photographer captures group portraits alongside individual portraits at every iconic spot. You receive 60 photos for the group. Extra photos are ₹100 each. A 20% advance confirms the booking; the balance is paid after the tour. Monument entry tickets are separate. For groups of 5 or fewer, the {usd:guided-photo-tour-small} small-group package is the right pick.',
     features: [
-      'Licensed local guide included — Agra Fort, Mehtab Bagh & Itmad-ud-Daulah',
+      'Licensed local guide included — Agra Fort',
       'Professional photographer alongside',
-      '1.5 hour session',
+      '60 photos (extra photos ₹100 each)',
       'Group portraits AND individual portraits',
       'Up to 12 guests — customisable to your plans',
       '20% advance confirms the booking, balance after the tour',
@@ -142,9 +142,9 @@ const RAW_SERVICES_DATA: Record<string, ServiceData> = {
     bestFor: 'Families and groups travelling together (6–12 guests)',
     faqs: [
       { question: 'How many people does the large-group package cover?', answer: 'Up to 12 guests in total. Larger groups can be split into multiple packages — message us on WhatsApp for a tailored quote.' },
-      { question: 'Do we get group portraits and individual portraits?', answer: 'Yes. The photographer captures group portraits of everyone together AND individual portraits during the walk through the Taj Mahal, Agra Fort and Mehtab Bagh / Itmad-ud-Daulah. The guide is with you at every monument except inside the Taj Mahal, where guides cannot accompany a photographer.' },
+      { question: 'Do we get group portraits and individual portraits?', answer: 'Yes. The photographer captures group portraits of everyone together AND individual portraits during the walk through the Taj Mahal, Agra Fort. The guide is with you at every monument except inside the Taj Mahal, where guides cannot accompany a photographer.' },
       { question: 'Are monument tickets included?', answer: 'No. Taj Mahal and Agra Fort entry tickets are purchased separately. The photography permits and the guide are included.' },
-      { question: 'How is this different from the Heritage Trail (from {usd:taj-agra-fort})?', answer: 'This from-{usd:guided-photo-tour-large} combo focuses on a guided walk plus a 1.5-hour photo session. The Heritage Trail is a 5-hour dedicated photography session with 250+ high-resolution photos and a fully managed schedule — more output, no group cap.' },
+      { question: 'How is this different from the Heritage Trail (from {usd:taj-agra-fort})?', answer: 'This {usd:guided-photo-tour-large} combo focuses on a guided walk plus 60 photos. The Heritage Trail is a 5-hour dedicated photography session with 250+ high-resolution photos and a fully managed schedule — more output, no group cap.' },
     ],
   },
   'romantic-couple-shoot': {
@@ -187,7 +187,7 @@ const RAW_SERVICES_DATA: Record<string, ServiceData> = {
     quickAnswer:
       'A 1-hour private portrait session for one person at the Taj Mahal, starting from {usd:solo-photoshoot} USD. A Ministry of Tourism licensed photographer meets you at your hotel, handles the official photography permit, guides your pose and the light, and delivers 60+ edited photos and 2 reels within 48 to 72 hours. It is photography only: no guide is included and monument entry tickets are separate.',
     longDescription:
-      'Travelling on your own does not have to mean a camera roll of selfies and favours asked of strangers. The Solo Portrait Photoshoot is a shorter, lighter session built for one person: a licensed photographer who knows where the light falls on the marble, who tells you where to stand and what to do with your hands, and who keeps the shoot moving so it feels like a walk rather than a pose. You keep the permit, the timing and the logistics off your mind. The photographer meets you at your hotel, takes you through the security queue with the professional equipment already cleared, and shoots for about an hour at the spots that work best for a single person: the central walkway, the reflecting pool, the gardens and the quiet corners. You receive 60+ edited photos and 2 reels. Prefer more time, more outfits or more of Agra? The Sunrise Photoshoot adds length and more frames, and the Guide + Photo tours add a licensed guide at Agra Fort and Mehtab Bagh.',
+      'Travelling on your own does not have to mean a camera roll of selfies and favours asked of strangers. The Solo Portrait Photoshoot is a shorter, lighter session built for one person: a licensed photographer who knows where the light falls on the marble, who tells you where to stand and what to do with your hands, and who keeps the shoot moving so it feels like a walk rather than a pose. You keep the permit, the timing and the logistics off your mind. The photographer meets you at your hotel, takes you through the security queue with the professional equipment already cleared, and shoots for about an hour at the spots that work best for a single person: the central walkway, the reflecting pool, the gardens and the quiet corners. You receive 60+ edited photos and 2 reels. Prefer more time, more outfits or more of Agra? The Sunrise Photoshoot adds length and more frames, and the Guide + Photo tours add a licensed guide at Agra Fort.',
     features: [
       'Starting from {usd:solo-photoshoot} USD — exact quote confirmed on WhatsApp',
       '1-hour private session for one person',
@@ -245,7 +245,7 @@ const RAW_SERVICES_DATA: Record<string, ServiceData> = {
     faqs: [
       { question: 'How much does the Transport + Guide package cost?', answer: 'It starts from {usd:transport-guide} USD for a same-day Agra itinerary with a private A/C car and a Ministry of Tourism licensed guide. Tell us your date and pickup point and we confirm one all-in quote on WhatsApp before you book. Monument entry tickets are not included.' },
       { question: 'What does the day cover?', answer: 'The Taj Mahal, Agra Fort, Itmad-ud-Daulah and Mehtab Bagh, with pickup from your Agra hotel, the railway station or the airport. Longer multi-city routes can be quoted on request.' },
-      { question: 'Is a photographer included?', answer: 'No — this package deliberately excludes the photographer, which keeps the price lean. If you want professional photos, choose a Guided Tour + Photo combo (from {usd:guided-photo-tour-small} / from {usd:guided-photo-tour-large}) or a photography package.' },
+      { question: 'Is a photographer included?', answer: 'No — this package deliberately excludes the photographer, which keeps the price lean. If you want professional photos, choose a Guided Tour + Photo combo ({usd:guided-photo-tour-small} / {usd:guided-photo-tour-large}) or a photography package.' },
       { question: 'Can the guide take photos of us?', answer: 'The guide will happily take casual photos of you on your own phone or camera at the best spots, but professional photography with pro equipment requires a licensed photographer package.' },
       { question: 'Are monument entry tickets included?', answer: 'No. Entry tickets for the monuments on your route are purchased separately, and every quote lists them so the total cost is transparent.' },
       { question: 'How do I confirm the booking?', answer: 'A 20% advance confirms the date; the balance is paid after the tour.' },
@@ -607,7 +607,7 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
               <div className="bg-marble-50 p-8 border border-marble-200 rounded-sm sticky top-32">
                 <h3 className="font-serif text-2xl font-semibold text-ink-900 mb-2">{isLuxuryTour ? 'Tour Details' : 'Package Details'}</h3>
                 <div className="text-3xl font-light text-ink-900 mb-1">
-                  <Price planId={slug} usd={service.price} fromPrice />
+                  <Price planId={slug} usd={service.price} fromPrice={!slug.startsWith('guided-photo-tour')} />
                 </div>
                 <InrRateNote className="mb-2" />
                 <p className="text-sm text-ink-500 mb-6">Duration: {service.duration}</p>

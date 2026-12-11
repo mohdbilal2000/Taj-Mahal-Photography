@@ -18,16 +18,16 @@ const packages = [
     capacity: 'Up to 5 guests',
     icon: Users,
     description:
-      'A guided walk through the Taj Mahal, Agra Fort and Mehtab Bagh / Itmad-ud-Daulah with a licensed local guide and a professional photographer. Includes a 1.5-hour session. Inside the Taj Mahal a guide is not allowed with a photographer, so your photographer takes you through the Taj.',
+      'A guided walk through the Taj Mahal, Agra Fort with a licensed local guide and a professional photographer. Includes 40 photos. Inside the Taj Mahal a guide is not allowed with a photographer, so your photographer takes you through the Taj.',
     features: [
-      'Licensed guide at Agra Fort, Mehtab Bagh & Itmad-ud-Daulah',
+      'Licensed guide at Agra Fort',
       'Professional photographer alongside',
-      '1.5 hour session',
+      '40 photos · extra photos ₹100 each',
       'Best photo locations & pose assistance',
       'Up to 5 guests · customisable to your plans',
     ],
     bestFor: 'Couples, solo travellers, small families (1–5 guests)',
-    photos: '1.5 hour session',
+    photos: '40 photos',
   },
   {
     id: 'guided-photo-tour-large',
@@ -37,16 +37,16 @@ const packages = [
     capacity: 'Up to 12 guests',
     icon: Users,
     description:
-      'The same guided tour and photography combo scaled up for larger groups of 6 to 12 guests. Group portraits plus individual portraits at the Taj Mahal, Agra Fort and Mehtab Bagh / Itmad-ud-Daulah, with a 1.5-hour session. Guides are not allowed inside the Taj Mahal alongside a photographer.',
+      'The same guided tour and photography combo scaled up for larger groups of 6 to 12 guests. Group portraits plus individual portraits at the Taj Mahal, Agra Fort, with 60 photos. Guides are not allowed inside the Taj Mahal alongside a photographer.',
     features: [
-      'Licensed guide at Agra Fort, Mehtab Bagh & Itmad-ud-Daulah',
+      'Licensed guide at Agra Fort',
       'Professional photographer alongside',
-      '1.5 hour session',
+      '60 photos · extra photos ₹100 each',
       'Group portraits AND individual portraits',
       'Best photo locations & pose assistance',
     ],
     bestFor: 'Families and groups travelling together (6–12 guests)',
-    photos: '1.5 hour session',
+    photos: '60 photos',
     popular: true,
   },
 ];
@@ -82,7 +82,7 @@ export default function GuidedPhotoTours() {
             className="text-ink-700 text-lg"
           >
             Pair a licensed local guide with a professional photographer for a single, simple
-            price. Both packages cover the Taj Mahal and Agra Fort, are a 1.5-hour session, and include pose assistance at every iconic
+            price. Both packages cover the Taj Mahal and Agra Fort, include 40 photos (1–5 guests) or 60 photos (6–12 guests), extra photos at ₹100 each, and pose assistance at every iconic
             spot.
           </motion.p>
         </div>
@@ -123,9 +123,9 @@ export default function GuidedPhotoTours() {
                   </h3>
                   <div className="flex items-end gap-2 mb-1">
                     <span className="text-4xl font-light text-ink-900">
-                      <Price planId={pkg.id} usd={pkg.price} fromPrice hideCode />
+                      <Price planId={pkg.id} usd={pkg.price} hideCode />
                     </span>
-                    <span className="text-sm text-ink-500 mb-1.5">/ from · {pkg.capacity}</span>
+                    <span className="text-sm text-ink-500 mb-1.5">/ {pkg.capacity}</span>
                   </div>
 
                   <p className="text-ink-700 text-sm mt-4 mb-6">{pkg.description}</p>

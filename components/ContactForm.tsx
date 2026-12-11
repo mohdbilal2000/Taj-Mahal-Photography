@@ -374,7 +374,7 @@ export default function ContactForm() {
                       <span className="text-sm text-ink-800">
                         <strong>Add a licensed guide, +${GUIDE_ADDON_USD} per booking</strong>
                         <span className="mt-1 block text-xs text-ink-600">
-                          With you at Agra Fort, Mehtab Bagh and Itmad-ud-Daulah. Inside the Taj Mahal a
+                          With you at Agra Fort and the other monuments. Inside the Taj Mahal a
                           guide is not permitted alongside a photographer. Your details and photos stay
                           private and are never sold to third parties.
                         </span>

@@ -12,7 +12,7 @@ export const SEO: Record<string, { seoTitle: string; seoDescription: string }> =
       'The best colours to wear for Taj Mahal photos, what to avoid against white marble, and the dress code. From a licensed Taj Mahal photographer.',
   },
   'taj-mahal-photographer-cost': {
-    seoTitle: 'Taj Mahal Photographer Cost 2026: Real Prices from {usd:guided-photo-tour-small}',
+    seoTitle: 'Taj Mahal Photographer Cost 2026: Real Prices {usd:guided-photo-tour-small}',
     seoDescription:
       'What a Taj Mahal photographer costs in 2026: sessions from {usd:min} to {usd:max}, what is included, and the extras that raise a cheap quote.',
   },
