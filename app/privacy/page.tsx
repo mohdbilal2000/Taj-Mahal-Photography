@@ -6,16 +6,10 @@ import { Metadata } from 'next';
 import { breadcrumbSchema, jsonLd, SITE } from '@/lib/seo';
 
 export const metadata: Metadata = {
-  title: 'Politique de Confidentialité | Privacy Policy – Taj Mahal Photography',
+  title: 'Privacy Policy | Taj Mahal Photography',
   description:
-    'Politique de confidentialité de Taj Mahal Photography. Découvrez comment nous collectons, utilisons et protégeons vos informations personnelles lors de la réservation de nos services photo.',
-  alternates: {
-    canonical: `${SITE.url}/privacy`,
-    languages: {
-      'fr': `${SITE.url}/privacy`,
-      'en': `${SITE.url}/privacy`,
-    },
-  },
+    'How Taj Mahal Photography collects, uses and protects your personal information when you book a photoshoot or tour in Agra.',
+  alternates: { canonical: `${SITE.url}/privacy` },
   robots: { index: true, follow: true },
 };
 
@@ -29,13 +23,13 @@ export default function PrivacyPage() {
         <div className="bg-ink-900 text-white py-16">
           <div className="shell-narrow max-w-4xl text-center">
             <p className="text-gold-400 text-sm font-medium tracking-widest uppercase mb-3">
-              Politique de Confidentialité
+              Your privacy
             </p>
             <h1 className="h1-fluid font-serif font-semibold">
               Privacy Policy
             </h1>
             <p className="mt-4 text-marble-300 text-lg">
-              Taj Mahal Photography — Agra, Inde
+              Taj Mahal Photography — Agra, India
             </p>
           </div>
         </div>
@@ -44,250 +38,223 @@ export default function PrivacyPage() {
         <div className="shell-narrow max-w-4xl py-16">
           <article className="prose prose-lg prose-slate max-w-none">
 
-            <p className="text-ink-500 text-sm">
-              Dernière mise à jour : 1er janvier 2025 &nbsp;|&nbsp; Last updated: January 1, 2025
-            </p>
+            <p className="text-ink-500 text-sm">Last updated: January 1, 2025</p>
 
             <p className="mt-6 text-ink-700 leading-relaxed">
-              Taj Mahal Photography s&apos;engage à respecter et à protéger votre vie privée.
-              La présente Politique de Confidentialité décrit comment nous collectons, utilisons
-              et protégeons vos informations personnelles lorsque vous utilisez notre site web
-              <strong> tajmahalphotography.com</strong> ou réservez l&apos;un de nos services
-              photo au Taj Mahal, Agra, Inde.
+              Taj Mahal Photography is committed to respecting and protecting your privacy.
+              This Privacy Policy explains how we collect, use and protect your personal
+              information when you use our website <strong>tajmahalphotography.com</strong> or
+              book one of our photography services at the Taj Mahal, Agra, India.
             </p>
 
             {/* Section 1 */}
             <h2 className="font-serif text-2xl text-ink-900 mt-10 mb-4">
-              1. Informations que nous collectons
+              1. Information we collect
             </h2>
             <p>
-              Lorsque vous effectuez une demande de renseignements ou réservez nos services
-              photographiques, nous pouvons collecter les informations personnelles suivantes :
+              When you make an enquiry or book our photography services, we may collect the
+              following personal information:
             </p>
             <ul>
               <li>
-                <strong>Coordonnées :</strong> Votre nom complet, adresse e-mail, numéro
-                WhatsApp et nationalité.
+                <strong>Contact details:</strong> Your full name, email address, WhatsApp
+                number and nationality.
               </li>
               <li>
-                <strong>Détails de réservation :</strong> Date souhaitée, type de service,
-                taille du groupe et toute demande spéciale ou détail d&apos;occasion.
+                <strong>Booking details:</strong> Preferred date, type of service, group size
+                and any special requests or occasion details.
               </li>
               <li>
-                <strong>Historique des communications :</strong> Messages échangés via notre
-                formulaire de contact, WhatsApp ou e-mail en rapport avec votre réservation.
+                <strong>Communication history:</strong> Messages exchanged through our contact
+                form, WhatsApp or email about your booking.
               </li>
               <li>
-                <strong>Photographies :</strong> Images capturées lors de votre séance photo.
+                <strong>Photographs:</strong> Images captured during your photoshoot.
               </li>
               <li>
-                <strong>Données de navigation :</strong> Type de navigateur, système
-                d&apos;exploitation, pages consultées et date/heure d&apos;accès, afin
-                d&apos;optimiser votre expérience utilisateur.
+                <strong>Browsing data:</strong> Browser type, operating system, pages viewed
+                and the date and time of access, so we can improve your experience.
               </li>
             </ul>
 
             {/* Section 2 */}
             <h2 className="font-serif text-2xl text-ink-900 mt-10 mb-4">
-              2. Utilisation de vos informations
+              2. How we use your information
             </h2>
-            <p>
-              Nous utilisons vos informations personnelles exclusivement pour :
-            </p>
+            <p>We use your personal information only to:</p>
             <ul>
-              <li>Traiter et confirmer votre réservation photographique.</li>
+              <li>Process and confirm your photography booking.</li>
               <li>
-                Communiquer avec vous concernant les détails, les horaires et la
-                logistique de votre séance.
+                Communicate with you about the details, timing and logistics of your session.
               </li>
               <li>
-                Vous livrer vos photographies retouchées via une galerie en ligne privée
-                et sécurisée.
+                Deliver your photographs through a private, secure online gallery.
               </li>
               <li>
-                Envoyer des communications de suivi liées à votre réservation (par
-                exemple, notifications de livraison des photos).
+                Send follow-up messages related to your booking (for example, photo delivery
+                notifications).
               </li>
+              <li>Improve our services based on customer feedback.</li>
               <li>
-                Améliorer nos services sur la base des retours de nos clients.
-              </li>
-              <li>
-                Vous envoyer des informations sur nos nouvelles offres, si vous y avez
-                expressément consenti.
+                Send you information about our new offers, if you have expressly agreed to
+                receive it.
               </li>
             </ul>
 
             {/* Section 3 */}
             <h2 className="font-serif text-2xl text-ink-900 mt-10 mb-4">
-              3. Droits sur les photos et propriété intellectuelle
+              3. Photo rights and intellectual property
             </h2>
-            <p>Nous respectons pleinement vos droits à l&apos;image :</p>
+            <p>We fully respect your image rights:</p>
             <ul>
               <li>
-                Vous recevez tous les droits d&apos;utilisation personnelle sur
-                l&apos;ensemble des photographies livrées.
+                You receive full personal-use rights to all the photographs delivered to you.
               </li>
               <li>
-                Nous pouvons demander votre autorisation écrite pour utiliser certaines
-                images à des fins de portfolio, de site web ou de réseaux sociaux.
+                We may ask for your written permission to use selected images in our
+                portfolio, on our website or on social media.
               </li>
               <li>
-                Si vous ne souhaitez pas que vos photos soient utilisées à des fins
-                promotionnelles, il vous suffit de nous en informer — nous respecterons
-                intégralement votre décision.
+                If you do not want your photos used for promotion, just tell us. We will fully
+                respect your decision.
               </li>
-              <li>
-                Nous ne vendrons jamais vos photographies à des tiers.
-              </li>
+              <li>We will never sell your photographs to third parties.</li>
             </ul>
 
             {/* Section 4 */}
             <h2 className="font-serif text-2xl text-ink-900 mt-10 mb-4">
-              4. Partage des données
+              4. Sharing of data
             </h2>
             <p>
-              Nous ne vendons, n&apos;échangeons ni ne louons vos informations
-              personnelles à des tiers. Vos données peuvent uniquement être partagées avec :
+              We do not sell, trade or rent your personal information to third parties. Your
+              data may be shared only with:
             </p>
             <ul>
               <li>
-                Les prestataires de stockage cloud utilisés pour livrer votre galerie
-                photo (chiffrés et protégés par mot de passe).
+                Cloud storage providers used to deliver your photo gallery (encrypted and
+                password protected).
               </li>
               <li>
-                Les prestataires de paiement le cas échéant, uniquement à des fins de
-                traitement de transaction.
+                Payment providers, where applicable, solely to process a transaction.
               </li>
               <li>
-                Les partenaires de distribution ou opérateurs de voyages directement
-                impliqués dans la réalisation de votre réservation — uniquement votre
-                nom et vos coordonnées locales si nécessaire (hôtel pour les
-                transferts, numéro de téléphone local).
+                Distribution partners or travel operators directly involved in fulfilling your
+                booking, and only your name and local contact details where needed (hotel for
+                transfers, local phone number).
               </li>
             </ul>
             <p>
-              Nos partenaires sont liés par une obligation de confidentialité et ne sont
-              pas autorisés à utiliser vos données à d&apos;autres fins.
+              Our partners are bound by a duty of confidentiality and are not permitted to use
+              your data for any other purpose.
             </p>
 
             {/* Section 5 */}
             <h2 className="font-serif text-2xl text-ink-900 mt-10 mb-4">
-              5. Sécurité des données
+              5. Data security
             </h2>
             <p>
-              Nous mettons en œuvre des mesures de sécurité raisonnables pour protéger
-              vos informations personnelles contre tout accès non autorisé, toute
-              modification ou destruction. Toutefois, aucune méthode de transmission
-              sur Internet n&apos;est sécurisée à 100&nbsp;%. Si vous avez des
-              préoccupations concernant la sécurité de vos données, veuillez nous
-              contacter directement.
+              We use reasonable security measures to protect your personal information against
+              unauthorised access, alteration or destruction. However, no method of
+              transmission over the internet is 100% secure. If you have concerns about the
+              security of your data, please contact us directly.
             </p>
 
             {/* Section 6 */}
             <h2 className="font-serif text-2xl text-ink-900 mt-10 mb-4">
-              6. Conservation des données
+              6. Data retention
             </h2>
             <p>
-              Nous conservons vos informations personnelles jusqu&apos;à 12 mois après
-              votre séance à des fins de livraison et de suivi. Les fichiers photos sont
-              conservés sur nos serveurs sécurisés pendant 6 mois maximum, après quoi
-              ils sont définitivement supprimés, sauf si vous demandez un stockage
-              prolongé.
+              We keep your personal information for up to 12 months after your session for
+              delivery and follow-up purposes. Photo files are stored on our secure servers
+              for up to 6 months, after which they are permanently deleted unless you ask for
+              extended storage.
             </p>
             <p>
-              Nous nous réservons le droit de modifier ou de mettre à jour la présente
-              Politique de Confidentialité à tout moment. Toute modification sera publiée
-              sur cette page avec une date de mise à jour révisée.
+              We reserve the right to change or update this Privacy Policy at any time. Any
+              change will be posted on this page with a revised date.
             </p>
 
             {/* Section 7 */}
             <h2 className="font-serif text-2xl text-ink-900 mt-10 mb-4">
-              7. Vos droits (RGPD &amp; droits internationaux)
+              7. Your rights (GDPR &amp; international rights)
             </h2>
             <p>
-              Conformément au Règlement Général sur la Protection des Données (RGPD) et
-              aux lois internationales applicables en matière de protection de la vie
-              privée, vous disposez des droits suivants :
+              Under the General Data Protection Regulation (GDPR) and other applicable
+              international privacy laws, you have the following rights:
             </p>
             <ul>
               <li>
-                <strong>Droit d&apos;accès :</strong> Demander l&apos;accès aux
-                informations personnelles que nous détenons à votre sujet.
+                <strong>Right of access:</strong> Ask for access to the personal information
+                we hold about you.
               </li>
               <li>
-                <strong>Droit de rectification :</strong> Demander la correction
-                d&apos;informations inexactes.
+                <strong>Right to rectification:</strong> Ask us to correct inaccurate
+                information.
               </li>
               <li>
-                <strong>Droit à l&apos;effacement :</strong> Demander la suppression de
-                vos données personnelles et de vos photographies.
+                <strong>Right to erasure:</strong> Ask us to delete your personal data and
+                your photographs.
               </li>
               <li>
-                <strong>Retrait du consentement :</strong> Retirer à tout moment votre
-                consentement à l&apos;utilisation promotionnelle de vos images.
+                <strong>Withdrawal of consent:</strong> Withdraw, at any time, your consent to
+                the promotional use of your images.
               </li>
               <li>
-                <strong>Droit à la portabilité :</strong> Recevoir vos données dans un
-                format structuré et lisible par machine.
+                <strong>Right to portability:</strong> Receive your data in a structured,
+                machine-readable format.
               </li>
               <li>
-                <strong>Droit d&apos;opposition :</strong> Vous opposer au traitement de
-                vos données à des fins de marketing direct.
+                <strong>Right to object:</strong> Object to the use of your data for direct
+                marketing.
               </li>
             </ul>
             <p>
-              Pour exercer l&apos;un de ces droits, veuillez nous contacter par e-mail
-              ou WhatsApp. Nous répondrons à votre demande dans un délai de 30 jours.
+              To exercise any of these rights, contact us by email or WhatsApp. We will answer
+              your request within 30 days.
             </p>
 
             {/* Section 8 */}
             <h2 className="font-serif text-2xl text-ink-900 mt-10 mb-4">
-              8. Cookies et technologies de suivi
+              8. Cookies and tracking technologies
             </h2>
             <p>
-              Notre site web peut utiliser des cookies essentiels pour les
-              fonctionnalités de base. Nous n&apos;utilisons pas de cookies de suivi ni
-              d&apos;analyses tierces collectant des informations personnellement
-              identifiables.
+              Our website may use essential cookies for basic functions. We do not use tracking
+              cookies or third-party analytics that collect personally identifiable
+              information.
             </p>
             <p>
-              Ce site contient des liens vers d&apos;autres sites. Veuillez noter que
-              nous ne sommes pas responsables du contenu ni des pratiques de
-              confidentialité de ces sites tiers. Nous vous encourageons à lire les
-              politiques de confidentialité de chaque site qui collecte des informations
-              vous concernant.
+              This site contains links to other sites. We are not responsible for the content
+              or privacy practices of those third-party sites, and we encourage you to read the
+              privacy policy of every site that collects information about you.
             </p>
 
             {/* Section 9 */}
             <h2 className="font-serif text-2xl text-ink-900 mt-10 mb-4">
-              9. Connexion via les réseaux sociaux
+              9. Social media
             </h2>
             <p>
-              Si vous interagissez avec notre page Facebook, Instagram ou LinkedIn, les
-              informations que vous partagez sont régies par les politiques de
-              confidentialité de ces plateformes. Nous vous encourageons à consulter ces
-              politiques pour comprendre comment vos données sont traitées sur ces
-              plateformes tierces.
+              If you interact with our Facebook, Instagram or LinkedIn page, the information
+              you share is governed by the privacy policies of those platforms. We encourage
+              you to read them to understand how your data is handled there.
             </p>
 
             {/* Section 10 */}
             <h2 className="font-serif text-2xl text-ink-900 mt-10 mb-4">
-              10. Contactez notre Responsable de la Protection des Données
+              10. Contact us about your data
             </h2>
             <p>
-              Pour toute question relative à cette Politique de Confidentialité ou pour
-              exercer vos droits en matière de données personnelles, veuillez nous
-              contacter :
+              For any question about this Privacy Policy, or to exercise your data rights,
+              please contact us:
             </p>
             <ul>
               <li>
-                <strong>E-mail :</strong>{' '}
+                <strong>Email:</strong>{' '}
                 <a href={`mailto:${SITE.email}`} className="text-gold-600 hover:underline">
                   {SITE.email}
                 </a>
               </li>
               <li>
-                <strong>WhatsApp :</strong>{' '}
+                <strong>WhatsApp:</strong>{' '}
                 <a
                   href={`https://wa.me/${SITE.whatsapp}`}
                   className="text-gold-600 hover:underline"
@@ -296,15 +263,12 @@ export default function PrivacyPage() {
                 </a>
               </li>
               <li>
-                <strong>Adresse :</strong> {SITE.address.street}, {SITE.address.city},{' '}
-                {SITE.address.state}, Inde {SITE.address.zip}
+                <strong>Address:</strong> {SITE.address.street}, {SITE.address.city},{' '}
+                {SITE.address.state}, India {SITE.address.zip}
               </li>
               <li>
-                <strong>Site web :</strong>{' '}
-                <a
-                  href={SITE.url}
-                  className="text-gold-600 hover:underline"
-                >
+                <strong>Website:</strong>{' '}
+                <a href={SITE.url} className="text-gold-600 hover:underline">
                   {SITE.domain}
                 </a>
               </li>
@@ -312,9 +276,8 @@ export default function PrivacyPage() {
 
             <div className="mt-10 p-5 bg-gold-500/10 border border-gold-500/30 rounded-sm">
               <p className="text-sm text-gold-700 mb-0">
-                <strong>Support client 24h/24, 7j/7</strong> — Vous avez des questions sur
-                votre séance ou votre réservation ? Notre équipe est disponible à tout moment
-                via WhatsApp au{' '}
+                <strong>Customer support, 24/7</strong> — Questions about your session or
+                booking? Our team is available any time on WhatsApp at{' '}
                 <a
                   href={`https://wa.me/${SITE.whatsapp}`}
                   className="font-semibold underline"
@@ -336,8 +299,8 @@ export default function PrivacyPage() {
         type="application/ld+json"
         dangerouslySetInnerHTML={{
           __html: jsonLd(breadcrumbSchema([
-            { name: 'Accueil', url: SITE.url },
-            { name: 'Politique de Confidentialité', url: `${SITE.url}/privacy` },
+            { name: 'Home', url: SITE.url },
+            { name: 'Privacy Policy', url: `${SITE.url}/privacy` },
           ])),
         }}
       />

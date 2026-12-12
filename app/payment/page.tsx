@@ -229,7 +229,7 @@ export default function PaymentPage() {
             Cancellation &amp; Refund Policy
           </h2>
           <p className="text-ink-500 text-center text-sm mb-10">
-            Politique d&apos;annulation — Applies to all bookings under Taj Guides &amp; Travel Services
+            Cancellation policy — Applies to all bookings under Taj Guides &amp; Travel Services
           </p>
           <div className="overflow-hidden rounded-sm border border-marble-200">
             <table className="w-full text-sm">
