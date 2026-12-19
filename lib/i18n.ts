@@ -169,7 +169,7 @@ const RAW_LOCALES: LocaleContent[] = [
       },
       'romantic-couple-shoot': {
         name: 'Séance couple romantique',
-        tagline: 'Deux heures à deux : plus de 150 photos retouchées et 5 reels',
+        tagline: 'Deux heures à deux : plus de 150 photos naturelles et 5 reels',
       },
       'guided-photo-tour-small': {
         name: 'Guide + photographe · 1 à 5 personnes',
@@ -301,7 +301,7 @@ const RAW_LOCALES: LocaleContent[] = [
       },
       'romantic-couple-shoot': {
         name: 'Sesión romántica de pareja',
-        tagline: 'Dos horas para los dos: más de 150 fotos editadas y 5 reels',
+        tagline: 'Dos horas para los dos: más de 150 fotos naturales y 5 reels',
       },
       'guided-photo-tour-small': {
         name: 'Guía + fotógrafo · 1 a 5 personas',
@@ -432,7 +432,7 @@ const RAW_LOCALES: LocaleContent[] = [
       },
       'romantic-couple-shoot': {
         name: 'Romantisches Paarshooting',
-        tagline: 'Zwei Stunden für euch zwei: über 150 bearbeitete Fotos und 5 Reels',
+        tagline: 'Zwei Stunden für euch zwei: über 150 natürliche Fotos und 5 Reels',
       },
       'guided-photo-tour-small': {
         name: 'Guide + Fotograf · 1 bis 5 Personen',
@@ -563,7 +563,7 @@ const RAW_LOCALES: LocaleContent[] = [
       },
       'romantic-couple-shoot': {
         name: 'Servizio romantico di coppia',
-        tagline: 'Due ore per voi due: oltre 150 foto ritoccate e 5 reel',
+        tagline: 'Due ore per voi due: oltre 150 foto naturali e 5 reel',
       },
       'guided-photo-tour-small': {
         name: 'Guida + fotografo · 1–5 persone',
@@ -694,7 +694,7 @@ const RAW_LOCALES: LocaleContent[] = [
       },
       'romantic-couple-shoot': {
         name: 'Ensaio romântico de casal',
-        tagline: 'Duas horas para vocês dois: mais de 150 fotos editadas e 5 reels',
+        tagline: 'Duas horas para vocês dois: mais de 150 fotos naturais e 5 reels',
       },
       'guided-photo-tour-small': {
         name: 'Guia + fotógrafo · 1 a 5 pessoas',
@@ -825,7 +825,7 @@ const RAW_LOCALES: LocaleContent[] = [
       },
       'romantic-couple-shoot': {
         name: 'Романтическая фотосессия для пар',
-        tagline: 'Два часа для двоих: более 150 обработанных фото и 5 рилсов',
+        tagline: 'Два часа для двоих: более 150 естественных фото и 5 рилсов',
       },
       'guided-photo-tour-small': {
         name: 'Гид + фотограф · 1–5 человек',
@@ -956,7 +956,7 @@ const RAW_LOCALES: LocaleContent[] = [
       },
       'romantic-couple-shoot': {
         name: 'ロマンチック・カップルフォト',
-        tagline: '二人のための2時間：編集済み写真150枚以上とリール5本',
+        tagline: '二人のための2時間：自然な写真150枚以上とリール5本',
       },
       'guided-photo-tour-small': {
         name: 'ガイド＋撮影・1〜5名',
@@ -1086,7 +1086,7 @@ const RAW_LOCALES: LocaleContent[] = [
       },
       'romantic-couple-shoot': {
         name: '浪漫情侣拍摄',
-        tagline: '两人专属两小时：150多张精修照片和5条短视频',
+        tagline: '两人专属两小时：150多张自然照片和5条短视频',
       },
       'guided-photo-tour-small': {
         name: '导游＋摄影·1至5人',
@@ -1215,7 +1215,7 @@ const RAW_LOCALES: LocaleContent[] = [
       },
       'romantic-couple-shoot': {
         name: 'جلسة تصوير رومانسية للأزواج',
-        tagline: 'ساعتان لكما: أكثر من 150 صورة معدّلة و5 مقاطع ريلز',
+        tagline: 'ساعتان لكما: أكثر من 150 صورة طبيعية و5 مقاطع ريلز',
       },
       'guided-photo-tour-small': {
         name: 'مرشد + مصوّر · من 1 إلى 5 أشخاص',
@@ -1346,7 +1346,7 @@ const RAW_LOCALES: LocaleContent[] = [
       },
       'romantic-couple-shoot': {
         name: 'रोमांटिक कपल फोटोशूट',
-        tagline: 'आप दोनों के लिए दो घंटे: 150+ एडिटेड फोटो और 5 रील',
+        tagline: 'आप दोनों के लिए दो घंटे: 150+ नैचुरल फोटो और 5 रील',
       },
       'guided-photo-tour-small': {
         name: 'गाइड + फोटो · 1 से 5 लोग',

@@ -237,8 +237,8 @@ export const ES_GUIDES: LocaleGuide[] = [
           rows: [
             ['Sesión individual · 1 hora', 'Desde {usdc:solo-photoshoot}: 60+ fotos editadas y 2 reels, el fotógrafo te recibe en tu hotel'],
             ['Sesión al amanecer · 1.5–2 horas', '{usdc:sunrise}: más de 120 fotos en alta resolución, 3–5 reels, el fotógrafo te recibe en tu hotel'],
-            ['Sesión romántica de pareja · 2 horas', '{usdc:romantic-couple-shoot}: 150+ fotos editadas y 5 reels'],
-            ['Pareja / preboda · 2 horas', '{usdc:romantic-couple-shoot}: 150+ fotos editadas y 5 reels'],
+            ['Sesión romántica de pareja · 2 horas', '{usdc:romantic-couple-shoot}: 150+ fotos naturales y 5 reels'],
+            ['Pareja / preboda · 2 horas', '{usdc:romantic-couple-shoot}: 150+ fotos naturales y 5 reels'],
             ['Guía + fotógrafo · 1–5 personas', 'Desde {usdc:guided-photo-tour-small}: guía con licencia y fotógrafo, 40 fotos, medio día'],
             ['Guía + fotógrafo · 6–12 personas', 'Desde {usdc:guided-photo-tour-large}: 60 fotos, retratos de grupo e individuales'],
             ['Transporte + guía, sin fotografía', 'Desde {usdc:transport-guide}: coche privado con A/C, chofer y guía con licencia todo el día'],

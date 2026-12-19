@@ -149,15 +149,15 @@ const RAW_SERVICES_DATA: Record<string, ServiceData> = {
   },
   'romantic-couple-shoot': {
     title: 'Romantic Couple Photoshoot at the Taj Mahal | from {usd:romantic-couple-shoot}',
-    description: 'A 2-hour private romantic photoshoot for two at the Taj Mahal with a government-licensed photographer, from {usd:romantic-couple-shoot} USD. 150+ edited photos and 5 reels. Photography only; monument tickets are not included.',
+    description: 'A 2-hour private romantic photoshoot for two at the Taj Mahal with a government-licensed photographer, from {usd:romantic-couple-shoot} USD. 150+ natural photos and 5 reels. Photography only; monument tickets are not included.',
     quickAnswer:
-      'A 2-hour private romantic photoshoot for two at the Taj Mahal, from {usd:romantic-couple-shoot} USD. A Ministry of Tourism licensed photographer meets you at your hotel, handles the official photography permit, directs the pose and the light so it feels natural, and delivers 150+ edited photos and 5 reels within 48 to 72 hours. It is photography only: no guide is included and monument entry tickets are separate.',
+      'A 2-hour private romantic photoshoot for two at the Taj Mahal, from {usd:romantic-couple-shoot} USD. A Ministry of Tourism licensed photographer meets you at your hotel, handles the official photography permit, directs the pose and the light so it feels natural, and delivers 150+ natural photos and 5 reels within 48 to 72 hours. It is photography only: no guide is included and monument entry tickets are separate.',
     longDescription:
-      'The Taj Mahal was built by an emperor for the woman he loved, and couples tend to feel it the moment they walk in. The Romantic Couple Photoshoot is built around that feeling rather than around a shot list. Your licensed photographer meets you at your hotel, takes you through security with the professional equipment already cleared, and spends two hours with the two of you: the reflecting pool, the red sandstone gateways, the quiet steps and corners that most visitors walk past. There is no stiff posing. You are given small, human directions, such as walk, whisper something, look at each other, and the camera keeps moving so you forget it. The result is 150+ edited photos and 5 reels that look like the best day of the trip. Planning a wedding shoot with a cinematic video and 200+ photos? The Couple and Pre-Wedding package is the bigger production. Want the history of the monument as well? Add a licensed guide through the Guide + Photo tours.',
+      'The Taj Mahal was built by an emperor for the woman he loved, and couples tend to feel it the moment they walk in. The Romantic Couple Photoshoot is built around that feeling rather than around a shot list. Your licensed photographer meets you at your hotel, takes you through security with the professional equipment already cleared, and spends two hours with the two of you: the reflecting pool, the red sandstone gateways, the quiet steps and corners that most visitors walk past. There is no stiff posing. You are given small, human directions, such as walk, whisper something, look at each other, and the camera keeps moving so you forget it. The result is 150+ natural photos and 5 reels that look like the best day of the trip. Planning a wedding shoot with a cinematic video and 200+ photos? The Couple and Pre-Wedding package is the bigger production. Want the history of the monument as well? Add a licensed guide through the Guide + Photo tours.',
     features: [
       'from {usd:romantic-couple-shoot} USD — exact quote confirmed on WhatsApp',
       '2-hour private session for two',
-      '150+ edited photos',
+      '150+ natural photos',
       '5 reels',
       'Pose and expression direction, never stiff',
       'Photographer meets you at your hotel (no transport)',
@@ -173,7 +173,7 @@ const RAW_SERVICES_DATA: Record<string, ServiceData> = {
       { time: 'Step 4', title: 'Your photos', detail: 'Edited photos and reels arrive by private gallery within 48 to 72 hours.' },
     ],
     faqs: [
-      { question: 'How much is the Romantic Couple Photoshoot?', answer: 'It is from {usd:romantic-couple-shoot} USD for a 2-hour private session for two, with 150+ edited photos and 5 reels. We confirm the exact quote on WhatsApp before you book. Monument entry tickets are not included.' },
+      { question: 'How much is the Romantic Couple Photoshoot?', answer: 'It is from {usd:romantic-couple-shoot} USD for a 2-hour private session for two, with 150+ natural photos and 5 reels. We confirm the exact quote on WhatsApp before you book. Monument entry tickets are not included.' },
       { question: 'Can we use this for a pre-wedding or engagement shoot?', answer: 'Yes. It is a 2 hour private session for the two of you, so it works for a pre-wedding or engagement shoot as well as a honeymoon or anniversary. Bring a second outfit if you like and tell us on WhatsApp what you have in mind.' },
       { question: 'Can we bring more than one outfit?', answer: 'Yes, tell us before the day and we will plan the time and the locations around your outfits.' },
       { question: 'Is a guide included?', answer: 'No. This is a photography-only session, and inside the Taj Mahal a guide is not permitted alongside a photographer. If you want a guide for Agra Fort and the rest of the day, choose a Guide + Photo tour.' },

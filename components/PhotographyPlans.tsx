@@ -38,11 +38,11 @@ const plans = [
     price: usdOf('romantic-couple-shoot'),
     duration: '2 Hours',
     description: 'A private romantic session for the two of you, with a licensed photographer directing the pose, the light and the moment.',
-    aiSnippet: fillRates('The Romantic Couple Photoshoot at the Taj Mahal is {usd:romantic-couple-shoot} USD for a 2 hour private session with 150+ edited photos and 5 reels, with posing direction and the official photography permit included. It suits honeymoons, anniversaries and pre-wedding shoots.'),
+    aiSnippet: fillRates('The Romantic Couple Photoshoot at the Taj Mahal is {usd:romantic-couple-shoot} USD for a 2 hour private session with 150+ natural photos and 5 reels, with posing direction and the official photography permit included. It suits honeymoons, anniversaries and pre-wedding shoots.'),
     features: [
       'Official Photography Permit Included',
       '2 Hour Private Session',
-      '150+ Edited Photos',
+      '150+ Natural Photos',
       '5 Reels',
       'Pose and Expression Direction',
       'Customisable · 20% Advance Confirms Booking'

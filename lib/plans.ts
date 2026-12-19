@@ -40,7 +40,7 @@ export const PLANS: Plan[] = ([
     id: 'romantic-couple-shoot',
     name: 'Romantic Couple Photoshoot',
     price: usdOf('romantic-couple-shoot'),
-    tagline: 'Two hours for the two of you — 150+ edited photos and 5 reels',
+    tagline: 'Two hours for the two of you — 150+ natural photos and 5 reels',
     duration: '2 Hours',
     badge: 'Honeymoon Favourite',
   },

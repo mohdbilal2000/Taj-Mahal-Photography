@@ -76,7 +76,7 @@ const RAW_FAQS: Faq[] = [
   {
     question: 'How much does a Taj Mahal photoshoot cost?',
     answer:
-      'The Taj Mahal Sunrise Photoshoot is from {usd:sunrise} USD for a 1.5–2 hour session with 120+ photos and 3–5 reels; the photographer meets you at your hotel and no transport is included. The Romantic Couple Photoshoot is from {usd:romantic-couple-shoot} for a 2 hour private session with 150+ edited photos and 5 reels. The Guide + Photo combo is {usd:guided-photo-tour-small} for 1–5 guests and {usd:guided-photo-tour-large} for 6–12 guests. Heritage Trail (Taj + Agra Fort) is from {usd:taj-agra-fort} and Full Day Agra is from {usd:full-day}. The Transport + Guide combo (private car + licensed guide, no photography) is a same-day Agra tour from {usd:transport-guide}. Every package is customisable and a 20% advance confirms the booking, with the balance paid after the tour. Same-day Sunrise Luxury Tours from Delhi start from {usd:sunrise-luxury-innova} per person (private Innova) and from {usd:sunrise-luxury-urbania} per person (Force Urbania luxury coach); exact quotes are confirmed on WhatsApp. All photography packages include the official permit; the luxury tours additionally include monument tickets and a private golf cart.',
+      'The Taj Mahal Sunrise Photoshoot is from {usd:sunrise} USD for a 1.5–2 hour session with 120+ photos and 3–5 reels; the photographer meets you at your hotel and no transport is included. The Romantic Couple Photoshoot is from {usd:romantic-couple-shoot} for a 2 hour private session with 150+ natural photos and 5 reels. The Guide + Photo combo is {usd:guided-photo-tour-small} for 1–5 guests and {usd:guided-photo-tour-large} for 6–12 guests. Heritage Trail (Taj + Agra Fort) is from {usd:taj-agra-fort} and Full Day Agra is from {usd:full-day}. The Transport + Guide combo (private car + licensed guide, no photography) is a same-day Agra tour from {usd:transport-guide}. Every package is customisable and a 20% advance confirms the booking, with the balance paid after the tour. Same-day Sunrise Luxury Tours from Delhi start from {usd:sunrise-luxury-innova} per person (private Innova) and from {usd:sunrise-luxury-urbania} per person (Force Urbania luxury coach); exact quotes are confirmed on WhatsApp. All photography packages include the official permit; the luxury tours additionally include monument tickets and a private golf cart.',
   },
   {
     question: 'How do I book a Taj Mahal photographer?',
@@ -86,7 +86,7 @@ const RAW_FAQS: Faq[] = [
   {
     question: 'When will we receive our photos?',
     answer:
-      'A private online gallery with your high-resolution photos is delivered within 48 to 72 hours after the session. The Romantic Couple Photoshoot also includes 150+ edited photos and 5 reels.',
+      'A private online gallery with your high-resolution photos is delivered within 48 to 72 hours after the session. The Romantic Couple Photoshoot also includes 150+ natural photos and 5 reels.',
   },
   {
     question: 'What should I wear for a Taj Mahal photoshoot?',
@@ -136,7 +136,7 @@ const RAW_FAQS: Faq[] = [
   {
     question: 'Do you offer pre-wedding photography at the Taj Mahal?',
     answer:
-      'Yes. Our Romantic Couple Photoshoot (from {usd:romantic-couple-shoot}) is a 2 hour private session that includes 150+ edited photos, 5 reels and posing direction, and it works well as a pre-wedding or engagement shoot. It is one of our most popular packages alongside the sunrise session.',
+      'Yes. Our Romantic Couple Photoshoot (from {usd:romantic-couple-shoot}) is a 2 hour private session that includes 150+ natural photos, 5 reels and posing direction, and it works well as a pre-wedding or engagement shoot. It is one of our most popular packages alongside the sunrise session.',
   },
   {
     question: 'Do you have a budget package that combines a guide and a photographer?',

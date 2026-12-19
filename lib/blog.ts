@@ -387,7 +387,7 @@ const CORE_POSTS: BlogPost[] = [
         heading: 'What you leave with',
         list: [
           'A 2 hour private session with a licensed photographer',
-          '150+ edited photographs',
+          '150+ natural photographs',
           '5 reels for the way you post',
           'Delivery inside 48 to 72 hours, to a private gallery',
         ],
@@ -397,7 +397,7 @@ const CORE_POSTS: BlogPost[] = [
       {
         question: 'How much does a pre-wedding shoot at the Taj Mahal cost?',
         answer:
-          'Our Romantic Couple Photoshoot is {usd:romantic-couple-shoot} USD for a 2 hour private session with 150+ edited photos and 5 reels. The photography permit is included; monument tickets are separate.',
+          'Our Romantic Couple Photoshoot is {usd:romantic-couple-shoot} USD for a 2 hour private session with 150+ natural photos and 5 reels. The photography permit is included; monument tickets are separate.',
       },
       {
         question: 'How far in advance should I book a pre-wedding shoot?',
@@ -674,8 +674,8 @@ const CORE_POSTS: BlogPost[] = [
           rows: [
             ['Solo portrait · 1 hour', 'From {both:solo-photoshoot} — 60+ edited photos, 2 reels, photographer meets you at your hotel'],
             ['Sunrise session · 1.5–2 hours', '{both:sunrise} — 120+ high-resolution photos, 3–5 reels, photographer meets you at your hotel'],
-            ['Romantic couple · 2 hours', '{both:romantic-couple-shoot} — 150+ edited photos, 5 reels, photographer meets you at your hotel'],
-            ['Couple / pre-wedding · 2 hours', '{both:romantic-couple-shoot} — 150+ edited photos and 5 reels'],
+            ['Romantic couple · 2 hours', '{both:romantic-couple-shoot} — 150+ natural photos, 5 reels, photographer meets you at your hotel'],
+            ['Couple / pre-wedding · 2 hours', '{both:romantic-couple-shoot} — 150+ natural photos and 5 reels'],
             ['Guide + photographer · 1–5 guests', '{both:guided-photo-tour-small} — licensed guide and photographer, 40 photos, half day'],
             ['Guide + photographer · 6–12 guests', '{both:guided-photo-tour-large} — 60 photos, group and individual portraits'],
             ['Transport + guide, no photography', 'From {both:transport-guide} — private A/C car, driver and licensed guide for the day'],
@@ -743,7 +743,7 @@ const CORE_POSTS: BlogPost[] = [
       {
         question: 'Do you charge more for a pre-wedding shoot than a regular one?',
         answer:
-          'Yes, and the reason is the deliverable, not the occasion: a couple session runs two hours, includes 150+ edited photos and 5 reels, and usually covers a second outfit change.',
+          'Yes, and the reason is the deliverable, not the occasion: a couple session runs two hours, includes 150+ natural photos and 5 reels, and usually covers a second outfit change.',
       },
       {
         question: 'Can I pay in Indian rupees?',

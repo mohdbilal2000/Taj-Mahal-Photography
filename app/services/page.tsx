@@ -35,7 +35,7 @@ const services = [
     id: 'romantic-couple-shoot',
     title: 'Romantic Couple Photoshoot',
     description: 'A softer, shorter alternative to a full pre-wedding shoot: two hours for the two of you, with a licensed photographer directing the pose, the light and the moment. Made for honeymoons, anniversaries and date-day trips.',
-    features: ['2 Hour Private Session', '150+ Edited Photos', '5 Reels', 'Pose and expression direction', 'Photographer meets you at your hotel (no transport)', 'Customisable — 20% advance confirms booking'],
+    features: ['2 Hour Private Session', '150+ Natural Photos', '5 Reels', 'Pose and expression direction', 'Photographer meets you at your hotel (no transport)', 'Customisable — 20% advance confirms booking'],
     price: usdOf('romantic-couple-shoot'),
   },
   {
