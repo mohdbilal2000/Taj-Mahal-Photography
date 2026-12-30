@@ -11,7 +11,7 @@ import CurrencyToggle from './CurrencyToggle';
  * facts rotate through a single line instead of wrapping to three.
  */
 const FACTS = [
-  { Icon: ShieldCheck, short: 'Govt. licensed photographer', text: 'Ministry of Tourism licensed photographer' },
+  { Icon: ShieldCheck, short: 'Govt. licensed photographer', text: 'Archaeological Survey of India (ASI) licensed photographer' },
   { Icon: CalendarClock, short: 'Only 2 permits per day', text: 'Only 2 photography permits issued per day' },
   { Icon: Star, short: 'Photos in 48–72h', text: 'Photos delivered in 48–72 hours' },
 ];

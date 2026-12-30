@@ -11,7 +11,7 @@ import { breadcrumbSchema, personSchema, webPageSchema, speakableSpec, graphSche
 
 export const metadata: Metadata = {
   title: { absolute: 'About Taj Mahal Photography — Danish Iqbal & Mohd Bilal' },
-  description: 'Meet the official government-licensed Taj Mahal photographer in Agra. Learn about the Ministry of Tourism certification, years of experience, and why international visitors trust our authorized photography services.',
+  description: 'Meet the official government-licensed Taj Mahal photographer in Agra. Learn about the Archaeological Survey of India (ASI) certification, years of experience, and why international visitors trust our authorized photography services.',
   alternates: { canonical: `${SITE.url}/about` },
   openGraph: {
     title: 'About Our Licensed Photographer | Taj Mahal Photography',
@@ -31,7 +31,7 @@ const stats = [
 ];
 
 const timeline = [
-  { year: 'Certification', title: 'Government License Obtained', description: 'Passed the rigorous Ministry of Tourism examinations covering monument history, architecture, cultural heritage, and photography regulations.' },
+  { year: 'Certification', title: 'Government License Obtained', description: 'Passed the rigorous Archaeological Survey of India (ASI) examinations covering monument history, architecture, cultural heritage, and photography regulations.' },
   { year: 'Specialization', title: 'Taj Mahal Photography Focus', description: 'Dedicated practice to master every angle, lighting condition, and seasonal variation at the Taj Mahal and surrounding Mughal monuments.' },
   { year: 'Recognition', title: 'Trusted by Global Visitors', description: 'Built a reputation serving visitors from over 80 countries, with consistent five-star reviews praising professionalism and artistic vision.' },
   { year: 'Today', title: 'Premium Photography Service', description: 'Operating as one of the most sought-after licensed photographers in Agra, offering curated packages from sunrise shoots to full-day heritage tours.' },
@@ -49,7 +49,7 @@ export default function AboutPage() {
             <span className="eyebrow text-gold-400 mb-4 block">About the Photographer</span>
             <h1 className="h1-fluid font-serif font-semibold mb-6">Official Government Licensed Taj Mahal Photographer</h1>
             <p className="text-lg text-marble-300 max-w-2xl mx-auto">
-              Certified by the Ministry of Tourism, Government of India. Authorized to conduct professional photography inside the Taj Mahal premises with full legal clearance.
+              Certified by the Archaeological Survey of India (ASI), Government of India. Authorized to conduct professional photography inside the Taj Mahal premises with full legal clearance.
             </p>
           </div>
         </section>
@@ -147,10 +147,15 @@ export default function AboutPage() {
             <h2 className="h2-fluid font-serif font-semibold text-ink-900 mb-8">What Does a Licensed Taj Mahal Photographer Do?</h2>
             <div className="prose prose-lg prose-slate max-w-none text-ink-700 space-y-6">
               <p>
-                A government-licensed Taj Mahal photographer is a professional who has been officially certified by the Ministry of Tourism, Government of India, after passing comprehensive examinations. This certification grants legal authorization to conduct professional photography sessions inside the Taj Mahal complex with professional equipment.
+                A government-licensed Taj Mahal photographer is a professional who has been officially certified by the Archaeological Survey of India (ASI), Government of India, after passing comprehensive examinations. This certification grants legal authorization to conduct professional photography sessions inside the Taj Mahal complex with professional equipment.
               </p>
               <p>
                 The license requires demonstrating in-depth knowledge of the monument&apos;s history, Mughal architecture, conservation guidelines, visitor management, and photography regulations enforced by the Archaeological Survey of India (ASI).
+              </p>
+
+              <h3 className="font-serif text-2xl text-ink-900 mt-12 mb-4">What Is the Archaeological Survey of India (ASI)?</h3>
+              <p>
+                The Archaeological Survey of India (ASI) is the Government of India body, founded in 1861, that protects the country&apos;s nationally important monuments. It looks after the Taj Mahal and Agra Fort, and it decides who may work inside them and with what equipment. Its licence is the one that counts: it is what lets a photographer bring professional gear through security and shoot inside the monument legally.
               </p>
 
               <h3 className="font-serif text-2xl text-ink-900 mt-12 mb-4">Why Does the License Matter for Visitors?</h3>

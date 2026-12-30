@@ -21,13 +21,13 @@ const tours = [
     description:
       'A premium same-day sunrise tour from Delhi/NCR to Agra in a private Toyota Innova. Includes a government-licensed guide, a licensed photographer, monument tickets, a private golf cart inside the Taj Mahal complex, and a security escort to skip the line.',
     aiSnippet:
-      fillRates('A same-day private sunrise tour from Delhi/NCR to Agra covering the Taj Mahal and Agra Fort with a Toyota Innova, a Ministry of Tourism licensed guide and photographer, monument tickets, a private golf cart, and skip-the-line security assistance — priced from {usd:sunrise-luxury-innova} USD per person for couples and families.'),
+      fillRates('A same-day private sunrise tour from Delhi/NCR to Agra covering the Taj Mahal and Agra Fort with a Toyota Innova, a Ministry of Tourism licensed guide and Archaeological Survey of India (ASI) licensed photographer, monument tickets, a private golf cart, and skip-the-line security assistance — priced from {usd:sunrise-luxury-innova} USD per person for couples and families.'),
     bestFor: 'Couples, Families (up to 6 guests)',
     monuments: ['Taj Mahal', 'Agra Fort'],
     features: [
       'Round-trip private Toyota Innova from Delhi/NCR',
       'Ministry of Tourism licensed guide',
-      'Ministry of Tourism licensed photographer',
+      'Archaeological Survey of India (ASI) licensed photographer',
       'Private golf cart inside Taj Mahal complex',
       'Skip-the-line entry with security escort',
       'Taj Mahal & Agra Fort monument tickets included',
@@ -47,13 +47,13 @@ const tours = [
     description:
       'The same luxury sunrise experience scaled up for larger families and groups. Travel from Delhi/NCR to Agra in a private Force Urbania coach with reclining seats, government-licensed guide and photographer, monument tickets, a private golf cart, and skip-the-line security assistance.',
     aiSnippet:
-      fillRates('A same-day private sunrise tour from Delhi/NCR to Agra in a Force Urbania luxury coach for larger families and groups. Covers the Taj Mahal and Agra Fort with a Ministry of Tourism licensed guide and photographer, monument tickets, a private golf cart, and a security escort to skip the line — priced from {usd:sunrise-luxury-urbania} USD per person.'),
+      fillRates('A same-day private sunrise tour from Delhi/NCR to Agra in a Force Urbania luxury coach for larger families and groups. Covers the Taj Mahal and Agra Fort with a Ministry of Tourism licensed guide and Archaeological Survey of India (ASI) licensed photographer, monument tickets, a private golf cart, and a security escort to skip the line — priced from {usd:sunrise-luxury-urbania} USD per person.'),
     bestFor: 'Families & Groups (up to 13 guests)',
     monuments: ['Taj Mahal', 'Agra Fort'],
     features: [
       'Round-trip private Force Urbania luxury coach',
       'Ministry of Tourism licensed guide',
-      'Ministry of Tourism licensed photographer',
+      'Archaeological Survey of India (ASI) licensed photographer',
       'Private golf cart inside Taj Mahal complex',
       'Skip-the-line entry with security escort',
       'Taj Mahal & Agra Fort monument tickets included',
@@ -229,7 +229,7 @@ export default function LuxuryTours() {
           className="text-center text-xs text-ink-400 mt-10 max-w-2xl mx-auto"
         >
           Both tours are operated by our team with a guide and photographer licensed by the
-          Ministry of Tourism, Government of India. Pickup and drop available across Delhi, Noida,
+          Archaeological Survey of India (ASI), Government of India. Pickup and drop available across Delhi, Noida,
           Gurugram, Ghaziabad and Faridabad.
         </motion.p>
       </div>

@@ -34,9 +34,9 @@ export const TEAM: TeamMember[] = [
     name: 'Danish Iqbal',
     role: 'Lead photographer',
     summary:
-      'Shoots every session at the Taj Mahal, holding the Ministry of Tourism permit that allows professional equipment inside the complex.',
+      'Shoots every session at the Taj Mahal, holding the Archaeological Survey of India (ASI) permit that allows professional equipment inside the complex.',
     answer:
-      'Danish Iqbal is the lead photographer at Taj Mahal Photography in Agra. He holds the Ministry of Tourism photography permit that allows professional camera equipment through security at the Taj Mahal, and he photographs the sunrise, couple, pre-wedding and group sessions himself rather than subcontracting them.',
+      'Danish Iqbal is the lead photographer at Taj Mahal Photography in Agra. He holds the Archaeological Survey of India (ASI) photography permit that allows professional camera equipment through security at the Taj Mahal, and he photographs the sunrise, couple, pre-wedding and group sessions himself rather than subcontracting them.',
     bio: [
       'Danish is at the East Gate before it opens most mornings of the year, which is the only way to know what the light does in a given week — when the fog lifts in January, when the marble turns amber rather than pink, which positions are already taken by seven.',
       'He works handheld and close, directing as he goes, because most guests have never been photographed professionally and need to be told where to look and when to walk. The frames people end up framing are usually the ones taken between poses.',
@@ -56,8 +56,8 @@ export const TEAM: TeamMember[] = [
       { code: 'ur', label: 'Urdu' },
     ],
     credential: {
-      name: 'Photography permit, Ministry of Tourism, Government of India',
-      issuer: 'Ministry of Tourism, Government of India',
+      name: 'Photography permit, Archaeological Survey of India (ASI), Government of India',
+      issuer: 'Archaeological Survey of India (ASI), Government of India',
       issuerUrl: 'https://tourism.gov.in/',
     },
     image: '/photos/gallery/41.jpg',

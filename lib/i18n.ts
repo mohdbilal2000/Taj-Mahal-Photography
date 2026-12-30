@@ -110,7 +110,7 @@ const RAW_LOCALES: LocaleContent[] = [
     dir: 'ltr',
     title: 'Photographe au Taj Mahal | Séance photo à Agra avec guide agréé',
     description:
-      'Photographe officiel agréé par le ministère du Tourisme au Taj Mahal, à Agra. Séance au lever du soleil dès 120 $, photos de couple, guide et transport privé. Réponse sur WhatsApp en quelques minutes.',
+      'Photographe officiel agréé par l’Archaeological Survey of India (ASI) au Taj Mahal, à Agra. Séance au lever du soleil dès 120 $, photos de couple, guide et transport privé. Réponse sur WhatsApp en quelques minutes.',
     keywords: [
       'photographe taj mahal',
       'séance photo taj mahal',
@@ -122,14 +122,14 @@ const RAW_LOCALES: LocaleContent[] = [
     eyebrow: 'Agra · Inde',
     headline: 'Votre séance photo au Taj Mahal, par un photographe agréé',
     subline:
-      'Dix ans au pied du monument, un permis officiel du ministère du Tourisme, et la connaissance exacte de l’endroit où se tenir à 6 h du matin.',
+      'Dix ans au pied du monument, un permis officiel de l’Archaeological Survey of India (ASI), et la connaissance exacte de l’endroit où se tenir à 6 h du matin.',
     answer:
       'Une séance photo professionnelle au Taj Mahal coûte à partir de 120 $ US et dure environ deux heures, au lever du soleil. Seul un photographe titulaire d’un permis officiel peut faire entrer du matériel professionnel dans le complexe ; le trépied et le flash sont refusés aux visiteurs. La photographie est interdite dans la chambre funéraire, et un guide ne peut pas accompagner le photographe à l’intérieur du Taj Mahal — c’est une règle du site, pas la nôtre.',
     trustTitle: 'Pourquoi passer par nous',
     trust: [
       {
         title: 'Permis officiel vérifiable',
-        body: 'Licence du ministère du Tourisme de l’Inde. Nous entrons par le contrôle de sécurité avec le matériel, sans discussion ni supplément à la porte.',
+        body: 'Licence de l’Archaeological Survey of India (ASI). Nous entrons par le contrôle de sécurité avec le matériel, sans discussion ni supplément à la porte.',
       },
       {
         title: 'Vous récupérez tout',
@@ -242,7 +242,7 @@ const RAW_LOCALES: LocaleContent[] = [
     dir: 'ltr',
     title: 'Fotógrafo en el Taj Mahal | Sesión de fotos en Agra con permiso oficial',
     description:
-      'Fotógrafo con licencia del Ministerio de Turismo en el Taj Mahal, Agra. Sesión al amanecer desde {usdc:sunrise}, fotos de pareja, guía y coche privado. Respondemos por WhatsApp en minutos.',
+      'Fotógrafo con licencia del Archaeological Survey of India (ASI) en el Taj Mahal, Agra. Sesión al amanecer desde {usdc:sunrise}, fotos de pareja, guía y coche privado. Respondemos por WhatsApp en minutos.',
     keywords: [
       'fotógrafo taj mahal',
       'sesión de fotos taj mahal',
@@ -254,14 +254,14 @@ const RAW_LOCALES: LocaleContent[] = [
     eyebrow: 'Agra · India',
     headline: 'Tu sesión de fotos en el Taj Mahal, con fotógrafo autorizado',
     subline:
-      'Diez años trabajando frente al monumento, licencia oficial del Ministerio de Turismo y la certeza de dónde colocarse a las seis de la mañana.',
+      'Diez años trabajando frente al monumento, licencia oficial del Archaeological Survey of India (ASI) y la certeza de dónde colocarse a las seis de la mañana.',
     answer:
       'Una sesión de fotos profesional en el Taj Mahal cuesta desde {usdc:sunrise} y dura unas dos horas, al amanecer. Solo un fotógrafo con permiso oficial puede entrar equipo profesional al recinto: el trípode y el flash se rechazan en el control de seguridad. No se permite fotografiar dentro de la cámara funeraria, y un guía no puede acompañar al fotógrafo dentro del Taj Mahal — es norma del monumento, no nuestra.',
     trustTitle: 'Por qué con nosotros',
     trust: [
       {
         title: 'Licencia oficial comprobable',
-        body: 'Autorización del Ministerio de Turismo de la India. Pasamos el control con el equipo sin discusiones ni pagos extra en la puerta.',
+        body: 'Autorización del Archaeological Survey of India (ASI). Pasamos el control con el equipo sin discusiones ni pagos extra en la puerta.',
       },
       {
         title: 'Te llevas todo',
@@ -373,7 +373,7 @@ const RAW_LOCALES: LocaleContent[] = [
     dir: 'ltr',
     title: 'Fotograf am Taj Mahal | Fotoshooting in Agra mit offizieller Lizenz',
     description:
-      'Vom indischen Tourismusministerium lizenzierter Fotograf am Taj Mahal in Agra. Sonnenaufgang-Shooting ab {usdc:sunrise}, Paarfotos, Guide und Privatwagen. Antwort per WhatsApp in Minuten.',
+      'Vom Archaeological Survey of India (ASI) lizenzierter Fotograf am Taj Mahal in Agra. Sonnenaufgang-Shooting ab {usdc:sunrise}, Paarfotos, Guide und Privatwagen. Antwort per WhatsApp in Minuten.',
     keywords: [
       'fotograf taj mahal',
       'fotoshooting taj mahal',
@@ -385,14 +385,14 @@ const RAW_LOCALES: LocaleContent[] = [
     eyebrow: 'Agra · Indien',
     headline: 'Ihr Fotoshooting am Taj Mahal — mit lizenziertem Fotografen',
     subline:
-      'Zehn Jahre direkt vor dem Monument, eine offizielle Lizenz des Tourismusministeriums und das Wissen, wo man um sechs Uhr morgens stehen muss.',
+      'Zehn Jahre direkt vor dem Monument, eine offizielle Lizenz des Archaeological Survey of India (ASI) und das Wissen, wo man um sechs Uhr morgens stehen muss.',
     answer:
       'Ein professionelles Fotoshooting am Taj Mahal kostet ab {usdc:sunrise} und dauert rund zwei Stunden, zum Sonnenaufgang. Nur ein Fotograf mit offizieller Lizenz darf Profiausrüstung in die Anlage bringen — Stativ und Blitz werden an der Sicherheitskontrolle abgewiesen. Im Grabraum ist Fotografieren verboten, und ein Guide darf den Fotografen im Inneren des Taj Mahal nicht begleiten. Das ist eine Vorschrift des Monuments, nicht unsere.',
     trustTitle: 'Warum wir',
     trust: [
       {
         title: 'Nachprüfbare Lizenz',
-        body: 'Genehmigung des indischen Tourismusministeriums. Wir kommen mit der Ausrüstung durch die Kontrolle — ohne Diskussion, ohne Aufpreis am Tor.',
+        body: 'Genehmigung des Archaeological Survey of India (ASI). Wir kommen mit der Ausrüstung durch die Kontrolle — ohne Diskussion, ohne Aufpreis am Tor.',
       },
       {
         title: 'Sie bekommen alles',
@@ -504,7 +504,7 @@ const RAW_LOCALES: LocaleContent[] = [
     dir: 'ltr',
     title: 'Fotografo al Taj Mahal | Servizio fotografico ad Agra con permesso',
     description:
-      'Fotografo autorizzato dal Ministero del Turismo indiano al Taj Mahal, ad Agra. Servizio all’alba da {usdc:sunrise}, foto di coppia, guida e auto privata. Rispondiamo su WhatsApp in pochi minuti.',
+      'Fotografo autorizzato dall’Archaeological Survey of India (ASI) al Taj Mahal, ad Agra. Servizio all’alba da {usdc:sunrise}, foto di coppia, guida e auto privata. Rispondiamo su WhatsApp in pochi minuti.',
     keywords: [
       'fotografo taj mahal',
       'servizio fotografico taj mahal',
@@ -516,14 +516,14 @@ const RAW_LOCALES: LocaleContent[] = [
     eyebrow: 'Agra · India',
     headline: 'Il vostro servizio fotografico al Taj Mahal, con fotografo autorizzato',
     subline:
-      'Dieci anni davanti al monumento, una licenza ufficiale del Ministero del Turismo e la certezza di dove mettersi alle sei del mattino.',
+      'Dieci anni davanti al monumento, una licenza ufficiale dell’Archaeological Survey of India (ASI) e la certezza di dove mettersi alle sei del mattino.',
     answer:
       'Un servizio fotografico professionale al Taj Mahal costa a partire da {usdc:sunrise} e dura circa due ore, all’alba. Solo un fotografo con permesso ufficiale può portare attrezzatura professionale dentro il complesso: cavalletto e flash vengono respinti ai controlli. È vietato fotografare all’interno della camera funeraria e una guida non può accompagnare il fotografo dentro il Taj Mahal: è una regola del monumento, non nostra.',
     trustTitle: 'Perché noi',
     trust: [
       {
         title: 'Licenza ufficiale verificabile',
-        body: 'Autorizzazione del Ministero del Turismo indiano. Passiamo i controlli con l’attrezzatura senza discussioni né sovrapprezzi al cancello.',
+        body: 'Autorizzazione dell’Archaeological Survey of India (ASI). Passiamo i controlli con l’attrezzatura senza discussioni né sovrapprezzi al cancello.',
       },
       {
         title: 'Vi portate via tutto',
@@ -635,7 +635,7 @@ const RAW_LOCALES: LocaleContent[] = [
     dir: 'ltr',
     title: 'Fotógrafo no Taj Mahal | Ensaio fotográfico em Agra com licença oficial',
     description:
-      'Fotógrafo licenciado pelo Ministério do Turismo da Índia no Taj Mahal, em Agra. Ensaio ao amanhecer a partir de {usdc:sunrise}, fotos de casal, guia e carro privativo. Resposta no WhatsApp em minutos.',
+      'Fotógrafo licenciado pelo Archaeological Survey of India (ASI) no Taj Mahal, em Agra. Ensaio ao amanhecer a partir de {usdc:sunrise}, fotos de casal, guia e carro privativo. Resposta no WhatsApp em minutos.',
     keywords: [
       'fotógrafo taj mahal',
       'ensaio fotográfico taj mahal',
@@ -647,14 +647,14 @@ const RAW_LOCALES: LocaleContent[] = [
     eyebrow: 'Agra · Índia',
     headline: 'Seu ensaio no Taj Mahal, com fotógrafo licenciado',
     subline:
-      'Dez anos em frente ao monumento, licença oficial do Ministério do Turismo e a certeza de onde ficar às seis da manhã.',
+      'Dez anos em frente ao monumento, licença oficial do Archaeological Survey of India (ASI) e a certeza de onde ficar às seis da manhã.',
     answer:
       'Um ensaio fotográfico profissional no Taj Mahal custa a partir de {usdc:sunrise} e dura cerca de duas horas, ao amanhecer. Só um fotógrafo com licença oficial pode levar equipamento profissional para dentro do complexo — tripé e flash são barrados na segurança. É proibido fotografar dentro da câmara funerária, e um guia não pode acompanhar o fotógrafo dentro do Taj Mahal: é regra do monumento, não nossa.',
     trustTitle: 'Por que com a gente',
     trust: [
       {
         title: 'Licença oficial verificável',
-        body: 'Autorização do Ministério do Turismo da Índia. Passamos pela segurança com o equipamento sem discussão e sem taxa extra no portão.',
+        body: 'Autorização do Archaeological Survey of India (ASI). Passamos pela segurança com o equipamento sem discussão e sem taxa extra no portão.',
       },
       {
         title: 'Você leva tudo',
@@ -1156,7 +1156,7 @@ const RAW_LOCALES: LocaleContent[] = [
     dir: 'rtl',
     title: 'مصوّر مرخّص في تاج محل | جلسة تصوير في أجرا',
     description:
-      'مصوّر مرخّص من وزارة السياحة الهندية في تاج محل بأجرا. جلسة شروق الشمس من 120 دولارًا، تصوير للأزواج، مرشد سياحي وسيارة خاصة. نرد على واتساب في دقائق.',
+      'مصوّر مرخّص من Archaeological Survey of India (ASI) في تاج محل بأجرا. جلسة شروق الشمس من 120 دولارًا، تصوير للأزواج، مرشد سياحي وسيارة خاصة. نرد على واتساب في دقائق.',
     keywords: [
       'مصور تاج محل',
       'جلسة تصوير تاج محل',
@@ -1168,14 +1168,14 @@ const RAW_LOCALES: LocaleContent[] = [
     eyebrow: 'أجرا · الهند',
     headline: 'جلسة تصويرك في تاج محل مع مصوّر مرخّص',
     subline:
-      'عشر سنوات أمام الضريح، ترخيص رسمي من وزارة السياحة، ومعرفة دقيقة بالمكان الذي تقف فيه في السادسة صباحًا.',
+      'عشر سنوات أمام الضريح، ترخيص رسمي من Archaeological Survey of India (ASI)، ومعرفة دقيقة بالمكان الذي تقف فيه في السادسة صباحًا.',
     answer:
       'تبدأ جلسة التصوير الاحترافية في تاج محل من 120 دولارًا أمريكيًا وتستمر نحو ساعتين وقت شروق الشمس. لا يُسمح بإدخال معدات التصوير الاحترافية إلى الموقع إلا لمصوّر يحمل ترخيصًا رسميًا؛ أما الحامل الثلاثي والفلاش فيُمنعان عند التفتيش. التصوير ممنوع داخل حجرة الضريح، ولا يُسمح للمرشد السياحي بمصاحبة المصوّر داخل تاج محل — وهذه قاعدة الموقع لا قاعدتنا.',
     trustTitle: 'لماذا نحن',
     trust: [
       {
         title: 'ترخيص رسمي قابل للتحقق',
-        body: 'تصريح من وزارة السياحة الهندية. ندخل من نقطة التفتيش بالمعدات دون جدال ودون رسوم إضافية على البوابة.',
+        body: 'تصريح من Archaeological Survey of India (ASI). ندخل من نقطة التفتيش بالمعدات دون جدال ودون رسوم إضافية على البوابة.',
       },
       {
         title: 'تحصل على كل الصور',
@@ -1287,7 +1287,7 @@ const RAW_LOCALES: LocaleContent[] = [
     dir: 'ltr',
     title: 'ताजमहल फोटोग्राफर | आगरा में लाइसेंसी फोटो शूट',
     description:
-      'आगरा के ताजमहल पर पर्यटन मंत्रालय से लाइसेंस प्राप्त फोटोग्राफर। सनराइज़ शूट {usd:sunrise} से, कपल और प्री-वेडिंग शूट, गाइड और प्राइवेट कार। WhatsApp पर कुछ मिनटों में जवाब।',
+      'आगरा के ताजमहल पर Archaeological Survey of India (ASI) से लाइसेंस प्राप्त फोटोग्राफर। सनराइज़ शूट {usd:sunrise} से, कपल और प्री-वेडिंग शूट, गाइड और प्राइवेट कार। WhatsApp पर कुछ मिनटों में जवाब।',
     keywords: [
       'ताजमहल फोटोग्राफर',
       'ताजमहल फोटो शूट',
@@ -1299,14 +1299,14 @@ const RAW_LOCALES: LocaleContent[] = [
     eyebrow: 'आगरा · भारत',
     headline: 'ताजमहल पर आपका फोटो शूट, लाइसेंसी फोटोग्राफर के साथ',
     subline:
-      'स्मारक के सामने दस साल का काम, पर्यटन मंत्रालय का आधिकारिक लाइसेंस, और सुबह छह बजे कहाँ खड़ा होना है इसकी पक्की जानकारी।',
+      'स्मारक के सामने दस साल का काम, Archaeological Survey of India (ASI) का आधिकारिक लाइसेंस, और सुबह छह बजे कहाँ खड़ा होना है इसकी पक्की जानकारी।',
     answer:
       'ताजमहल पर प्रोफेशनल फोटो शूट {usd:sunrise} (लगभग) से शुरू होता है और सूर्योदय के समय करीब दो घंटे चलता है। परिसर में प्रोफेशनल कैमरा उपकरण केवल आधिकारिक परमिट वाला फोटोग्राफर ले जा सकता है — ट्राइपॉड और फ्लैश सुरक्षा जाँच पर रोक दिए जाते हैं। मुख्य मक़बरे के अंदर फोटोग्राफी मना है, और ताजमहल के भीतर गाइड फोटोग्राफर के साथ नहीं जा सकता — यह नियम स्मारक का है, हमारा नहीं।',
     trustTitle: 'हमारे साथ क्यों',
     trust: [
       {
         title: 'जाँचा जा सकने वाला लाइसेंस',
-        body: 'भारत सरकार के पर्यटन मंत्रालय से मान्यता। उपकरण के साथ जाँच से निकलते हैं — गेट पर न बहस, न अतिरिक्त पैसा।',
+        body: 'Archaeological Survey of India (ASI) से मान्यता। उपकरण के साथ जाँच से निकलते हैं — गेट पर न बहस, न अतिरिक्त पैसा।',
       },
       {
         title: 'सारी फोटो आपकी',

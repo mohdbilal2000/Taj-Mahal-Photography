@@ -117,7 +117,7 @@ export const ENTITIES = {
     wikipedia: 'https://en.wikipedia.org/wiki/Delhi',
   },
   ministryOfTourism: {
-    name: 'Ministry of Tourism, Government of India',
+    name: 'Archaeological Survey of India (ASI), Government of India',
     wikidata: 'https://www.wikidata.org/wiki/Q6868810',
     url: 'https://tourism.gov.in/',
   },
@@ -214,7 +214,7 @@ export function localBusinessSchema() {
         offerSchema('Guided Tour + Photo Combo (Small Group, 1–5 Guests)', usdOf('guided-photo-tour-small'), 'Licensed local guide and professional photographer both included, covering Taj Mahal, Agra Fort for up to 5 guests. 40 photos. Inside the Taj Mahal the photographer accompanies you, as guides are not permitted alongside one. Monument tickets not included.', `${SITE.url}/services/guided-photo-tour-small`),
         offerSchema('Guided Tour + Photo Combo (Large Group, 6–12 Guests)', usdOf('guided-photo-tour-large'), 'Licensed local guide and professional photographer both included, covering Taj Mahal, Agra Fort for groups of 6 to 12. Group + individual portraits, 60 digital photos + 7 reels. Inside the Taj Mahal the photographer accompanies you, as guides are not permitted alongside one. Monument tickets not included.', `${SITE.url}/services/guided-photo-tour-large`),
         offerSchema('Transport + Guide (Private Car, No Photography)', usdOf('transport-guide'), fillRates('Same-day Agra tour: private A/C car with chauffeur plus a Ministry of Tourism licensed guide, starting from {usd:transport-guide} USD. Covers Taj Mahal, Agra Fort, Itmad-ud-Daulah and Mehtab Bagh with hotel, railway station or airport pickup; exact quote confirmed on WhatsApp. No photographer. Monument tickets not included.'), `${SITE.url}/services/transport-guide`),
-        offerSchema('Taj Mahal Sunrise Luxury Tour (Private Innova)', usdOf('sunrise-luxury-innova'), 'Same-day sunrise tour from Delhi/NCR to Agra in a private Toyota Innova. Starting price per person; every trip is custom. Includes Ministry of Tourism licensed guide and photographer, Taj Mahal & Agra Fort tickets, private golf cart inside the complex, and skip-the-line security escort.', `${SITE.url}/services/sunrise-luxury-innova`),
+        offerSchema('Taj Mahal Sunrise Luxury Tour (Private Innova)', usdOf('sunrise-luxury-innova'), 'Same-day sunrise tour from Delhi/NCR to Agra in a private Toyota Innova. Starting price per person; every trip is custom. Includes Ministry of Tourism licensed guide and Archaeological Survey of India (ASI) licensed photographer, Taj Mahal & Agra Fort tickets, private golf cart inside the complex, and skip-the-line security escort.', `${SITE.url}/services/sunrise-luxury-innova`),
         offerSchema('Taj Mahal Sunrise Luxury Urbania Tour', usdOf('sunrise-luxury-urbania'), 'Same-day sunrise tour from Delhi/NCR to Agra in a private Force Urbania luxury coach for families and groups (up to 13 guests). Starting price per person; every trip is custom. Includes guide, photographer, Taj Mahal & Agra Fort tickets, golf cart, and skip-the-line security escort.', `${SITE.url}/services/sunrise-luxury-urbania`),
         offerSchema('Taj Mahal, Agra Fort and ADA Point Couple Photography Tour', usdOf('taj-fort-ada-point-couple'), 'A photography-only tour for couples covering the Taj Mahal, Agra Fort and ADA Point, with entry tickets for two included. No videography.', `${SITE.url}/services/taj-fort-ada-point-couple`),
         offerSchema('Winter Taj Mahal Photoshoot with Guide (10 AM start, December and January)', usdOf('winter-fog-photoshoot'), 'A 1.5 to 2 hour Taj Mahal photoshoot starting at 10 a.m. in December and January, with 120+ photos, 3 to 5 reels, the photography permit and a licensed guide included.', `${SITE.url}/services/winter-fog-photoshoot`),
@@ -348,9 +348,9 @@ export function personSchema() {
     '@type': 'Person',
     '@id': `${SITE.url}/#photographer`,
     name: 'Danish Iqbal',
-    jobTitle: 'Lead photographer, Ministry of Tourism licensed',
+    jobTitle: 'Lead photographer, Archaeological Survey of India (ASI) licensed',
     description:
-      'Lead photographer at Taj Mahal Photography in Agra. Holds the Ministry of Tourism permit that allows professional camera equipment inside the Taj Mahal, and photographs the sunrise, couple, pre-wedding and group sessions personally.',
+      'Lead photographer at Taj Mahal Photography in Agra. Holds the Archaeological Survey of India (ASI) permit that allows professional camera equipment inside the Taj Mahal, and photographs the sunrise, couple, pre-wedding and group sessions personally.',
     url: `${SITE.url}/team/danish-iqbal`,
     image: `${SITE.url}/photos/gallery/41.jpg`,
     telephone: SITE.phone,
@@ -383,7 +383,7 @@ export function personSchema() {
     hasCredential: {
       '@type': 'EducationalOccupationalCredential',
       credentialCategory: 'License',
-      name: 'Ministry of Tourism Photography License',
+      name: 'Archaeological Survey of India (ASI) Photography License',
       recognizedBy: {
         '@type': 'GovernmentOrganization',
         name: ENTITIES.ministryOfTourism.name,

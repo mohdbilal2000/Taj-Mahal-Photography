@@ -112,7 +112,7 @@ export default function LicenseValidation() {
                 transition={{ duration: 0.7, delay: 0.3, ease: 'easeOut' }}
               >
                 As an <strong>Official Government Licensed Photographer</strong>, I have
-                passed the required examinations by the Ministry of Tourism, granting me
+                passed the required examinations by the Archaeological Survey of India (ASI), granting me
                 legal authorization to conduct professional photoshoots within the monument
                 premises.
               </motion.p>
@@ -182,7 +182,7 @@ export default function LicenseValidation() {
                   <div>
                     <p className="text-white font-medium">Authorized Personnel</p>
                     <p className="text-gold-400 text-sm">
-                      Ministry of Tourism, Govt. of India
+                      Archaeological Survey of India (ASI), Govt. of India
                     </p>
                   </div>
                 </div>

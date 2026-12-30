@@ -61,7 +61,7 @@ export default function PortfolioPage() {
               <p className="mb-8 leading-relaxed text-ink-700 text-pretty">
                 The equipment in these frames — a tripod at the reflecting pool, a second lens for
                 the inlay detail — only passes the security check because the photographer holds
-                the Ministry of Tourism permit. A visitor carrying the same kit is turned back at
+                the Archaeological Survey of India (ASI) permit. A visitor carrying the same kit is turned back at
                 the belt, which is the practical difference between these photographs and the ones
                 you can take yourself.
               </p>

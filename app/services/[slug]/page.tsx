@@ -151,7 +151,7 @@ const RAW_SERVICES_DATA: Record<string, ServiceData> = {
     title: 'Romantic Couple Photoshoot at the Taj Mahal | from {usd:romantic-couple-shoot}',
     description: 'A 2-hour private romantic photoshoot for two at the Taj Mahal with a government-licensed photographer, from {usd:romantic-couple-shoot} USD. 150+ natural photos and 5 reels. Photography only; monument tickets are not included.',
     quickAnswer:
-      'A 2-hour private romantic photoshoot for two at the Taj Mahal, from {usd:romantic-couple-shoot} USD. A Ministry of Tourism licensed photographer meets you at your hotel, handles the official photography permit, directs the pose and the light so it feels natural, and delivers 150+ natural photos and 5 reels within 48 to 72 hours. It is photography only: no guide is included and monument entry tickets are separate.',
+      'A 2-hour private romantic photoshoot for two at the Taj Mahal, from {usd:romantic-couple-shoot} USD. A Archaeological Survey of India (ASI) licensed photographer meets you at your hotel, handles the official photography permit, directs the pose and the light so it feels natural, and delivers 150+ natural photos and 5 reels within 48 to 72 hours. It is photography only: no guide is included and monument entry tickets are separate.',
     longDescription:
       'The Taj Mahal was built by an emperor for the woman he loved, and couples tend to feel it the moment they walk in. The Romantic Couple Photoshoot is built around that feeling rather than around a shot list. Your licensed photographer meets you at your hotel, takes you through security with the professional equipment already cleared, and spends two hours with the two of you: the reflecting pool, the red sandstone gateways, the quiet steps and corners that most visitors walk past. There is no stiff posing. You are given small, human directions, such as walk, whisper something, look at each other, and the camera keeps moving so you forget it. The result is 150+ natural photos and 5 reels that look like the best day of the trip. Planning a wedding shoot with a cinematic video and 200+ photos? The Couple and Pre-Wedding package is the bigger production. Want the history of the monument as well? Add a licensed guide through the Guide + Photo tours.',
     features: [
@@ -185,7 +185,7 @@ const RAW_SERVICES_DATA: Record<string, ServiceData> = {
     title: 'Solo Portrait Photoshoot at the Taj Mahal | From {usd:solo-photoshoot}',
     description: 'A private 1-hour portrait session for one person at the Taj Mahal with a government-licensed photographer, from {usd:solo-photoshoot} USD. 60+ edited photos and 2 reels. Photography only; monument tickets are not included.',
     quickAnswer:
-      'A 1-hour private portrait session for one person at the Taj Mahal, starting from {usd:solo-photoshoot} USD. A Ministry of Tourism licensed photographer meets you at your hotel, handles the official photography permit, guides your pose and the light, and delivers 60+ edited photos and 2 reels within 48 to 72 hours. It is photography only: no guide is included and monument entry tickets are separate.',
+      'A 1-hour private portrait session for one person at the Taj Mahal, starting from {usd:solo-photoshoot} USD. A Archaeological Survey of India (ASI) licensed photographer meets you at your hotel, handles the official photography permit, guides your pose and the light, and delivers 60+ edited photos and 2 reels within 48 to 72 hours. It is photography only: no guide is included and monument entry tickets are separate.',
     longDescription:
       'Travelling on your own does not have to mean a camera roll of selfies and favours asked of strangers. The Solo Portrait Photoshoot is a shorter, lighter session built for one person: a licensed photographer who knows where the light falls on the marble, who tells you where to stand and what to do with your hands, and who keeps the shoot moving so it feels like a walk rather than a pose. You keep the permit, the timing and the logistics off your mind. The photographer meets you at your hotel, takes you through the security queue with the professional equipment already cleared, and shoots for about an hour at the spots that work best for a single person: the central walkway, the reflecting pool, the gardens and the quiet corners. You receive 60+ edited photos and 2 reels. Prefer more time, more outfits or more of Agra? The Sunrise Photoshoot adds length and more frames, and the Guide + Photo tours add a licensed guide at Agra Fort.',
     features: [
@@ -227,7 +227,7 @@ const RAW_SERVICES_DATA: Record<string, ServiceData> = {
       'Starting from {usd:transport-guide} USD — exact quote confirmed on WhatsApp before you book',
       'Same day tour · Agra only',
       'Private A/C car with professional chauffeur',
-      'Ministry of Tourism licensed local guide',
+      'Archaeological Survey of India (ASI) licensed local guide',
       'Hotel / railway station / Agra airport pickup',
       'Taj Mahal, Agra Fort, Itmad-ud-Daulah & Mehtab Bagh',
       'No photographer included — bring your own camera',
@@ -255,13 +255,13 @@ const RAW_SERVICES_DATA: Record<string, ServiceData> = {
     title: 'Taj Mahal Sunrise Luxury Tour (Private Innova) | Delhi to Agra Same Day',
     description: 'A same-day private sunrise tour from Delhi/NCR to Agra in a Toyota Innova — guide, photographer, monument tickets and golf cart all included.',
     quickAnswer:
-      'A same-day private sunrise tour from Delhi/NCR to Agra in a Toyota Innova for couples and small families (up to 6 guests). Starting from {usd:sunrise-luxury-innova} USD per person — exact quote confirmed on WhatsApp. Includes a Ministry of Tourism licensed guide and photographer, Taj Mahal and Agra Fort monument tickets, a private golf cart inside the Taj Mahal complex, and a security escort that skips the entry line. Pickup at ~2:30 AM, drop in Delhi by ~7-8 PM.',
+      'A same-day private sunrise tour from Delhi/NCR to Agra in a Toyota Innova for couples and small families (up to 6 guests). Starting from {usd:sunrise-luxury-innova} USD per person — exact quote confirmed on WhatsApp. Includes a Ministry of Tourism licensed guide and Archaeological Survey of India (ASI) licensed photographer, Taj Mahal and Agra Fort monument tickets, a private golf cart inside the Taj Mahal complex, and a security escort that skips the entry line. Pickup at ~2:30 AM, drop in Delhi by ~7-8 PM.',
     longDescription:
       'Leave your Delhi/NCR hotel before dawn and watch the first light hit the Taj Mahal a few hours later — all from the comfort of a private Toyota Innova driven by a professional chauffeur. Our team handles every detail of the day: a Ministry of Tourism licensed guide narrates the history of Shah Jahan and Mumtaz Mahal, a licensed photographer captures your family at the iconic sunrise vantage points, and a private golf cart whisks you from the gate to the mausoleum inside the Taj Mahal complex. A security escort moves you past the queue at both the Taj Mahal and Agra Fort. Monument tickets are included, so the price you see is the price you pay. Pickup and drop are available across Delhi, Noida, Gurugram, Ghaziabad and Faridabad.',
     features: [
       'Round-trip private Toyota Innova from Delhi/NCR',
       'Ministry of Tourism licensed guide (Government of India)',
-      'Ministry of Tourism licensed photographer (Government of India)',
+      'Archaeological Survey of India (ASI) licensed photographer (Government of India)',
       'Private golf cart inside the Taj Mahal complex',
       'Skip-the-line entry with security escort',
       'Taj Mahal & Agra Fort monument tickets included',
@@ -295,14 +295,14 @@ const RAW_SERVICES_DATA: Record<string, ServiceData> = {
     title: 'Taj Mahal Sunrise Luxury Urbania Tour | Delhi to Agra for Groups',
     description: 'Our flagship same-day sunrise tour from Delhi/NCR to Agra in a private Force Urbania luxury coach for larger families and groups.',
     quickAnswer:
-      'A same-day private sunrise tour from Delhi/NCR to Agra in a Force Urbania luxury coach for larger families and groups (up to 13 guests). Starting from {usd:sunrise-luxury-urbania} USD per person — exact quote confirmed on WhatsApp. Includes a Ministry of Tourism licensed guide and photographer, Taj Mahal and Agra Fort tickets, a private golf cart inside the Taj Mahal complex, and a security escort to skip the entry line. Reclining seats, A/C and Wi-Fi onboard.',
+      'A same-day private sunrise tour from Delhi/NCR to Agra in a Force Urbania luxury coach for larger families and groups (up to 13 guests). Starting from {usd:sunrise-luxury-urbania} USD per person — exact quote confirmed on WhatsApp. Includes a Ministry of Tourism licensed guide and Archaeological Survey of India (ASI) licensed photographer, Taj Mahal and Agra Fort tickets, a private golf cart inside the Taj Mahal complex, and a security escort to skip the entry line. Reclining seats, A/C and Wi-Fi onboard.',
     longDescription:
       'Built for larger families and travel groups, the Sunrise Luxury Urbania tour takes up to 13 guests from Delhi/NCR to Agra and back in a single day in a private Force Urbania — a premium luxury coach with reclining seats, climate control and Wi-Fi. The structure of the day mirrors our private Innova tour: a sunrise arrival at the Taj Mahal east gate, a private golf cart inside the complex, a Ministry of Tourism licensed guide for the historical narration, a licensed photographer to document the visit, monument tickets to both the Taj Mahal and Agra Fort, and a security escort that lets everyone skip the queue. Because the coach has the capacity, families travelling together no longer need to split across multiple vehicles. Pickup and drop are available across Delhi, Noida, Gurugram, Ghaziabad and Faridabad.',
     features: [
       'Round-trip private Force Urbania luxury coach',
       'Capacity for up to 13 guests',
       'Ministry of Tourism licensed guide (Government of India)',
-      'Ministry of Tourism licensed photographer (Government of India)',
+      'Archaeological Survey of India (ASI) licensed photographer (Government of India)',
       'Private golf cart inside the Taj Mahal complex',
       'Skip-the-line entry with security escort',
       'Taj Mahal & Agra Fort monument tickets included',
@@ -338,7 +338,7 @@ const RAW_SERVICES_DATA: Record<string, ServiceData> = {
     quickAnswer:
       'A photography-only tour for couples that covers the Taj Mahal, Agra Fort and ADA Point, a favourite photo point for the Taj Mahal. From {usd:taj-fort-ada-point-couple} USD for the two of you, with entry tickets for two included. It is photographs, not videography: no reels or video. Photos are delivered within 48 to 72 hours.',
     longDescription:
-      'This tour is for couples who want the whole of Agra in their photographs, not only one monument. Together we photograph the Taj Mahal, Agra Fort and ADA Point, which is a favourite photo point for the Taj Mahal, and your entry tickets are included. It is a photography tour: your photographer works through the places at your pace and you receive photographs, not video. Our lead photographer holds the Ministry of Tourism permit for professional equipment. Photography is prohibited inside the main mausoleum, and the Taj Mahal is closed every Friday, so we plan the day around that.',
+      'This tour is for couples who want the whole of Agra in their photographs, not only one monument. Together we photograph the Taj Mahal, Agra Fort and ADA Point, which is a favourite photo point for the Taj Mahal, and your entry tickets are included. It is a photography tour: your photographer works through the places at your pace and you receive photographs, not video. Our lead photographer holds the Archaeological Survey of India (ASI) permit for professional equipment. Photography is prohibited inside the main mausoleum, and the Taj Mahal is closed every Friday, so we plan the day around that.',
     features: ['The Taj Mahal, Agra Fort and ADA Point in one tour', 'Made for couples', 'Entry tickets for two included', 'Photography only: no videography', 'Official photography permit included', 'Delivery within 48 to 72 hours'],
     price: usdOf('taj-fort-ada-point-couple'),
     duration: 'Planned with you',

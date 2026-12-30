@@ -180,7 +180,7 @@ export function AuthorCard({ byline }: { byline?: string }) {
       ) : (
         <p className="text-pretty">
           <Link href="/team/danish-iqbal" className="link-sweep font-semibold text-ink-900">Danish Iqbal</Link>
-          {' '}is the Ministry of Tourism licensed photographer behind these guides, and photographs at the Taj Mahal most mornings.
+          {' '}is the Archaeological Survey of India (ASI) licensed photographer behind these guides, and photographs at the Taj Mahal most mornings.
         </p>
       )}
     </section>

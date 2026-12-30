@@ -135,7 +135,7 @@ export default function PaymentPage() {
                 <strong>Taj Mahal Photography</strong> is a specialized photography service operated
                 under <strong>Taj Guides &amp; Travel Services</strong> — a government-approved tourism
                 company based in Agra since 1998, led by <strong>Shafiq Khan</strong> (Government
-                Approved Tourist Guide, Ministry of Tourism &amp; Culture, Govt. of India), also
+                Approved Tourist Guide, Archaeological Survey of India (ASI) &amp; Culture, Govt. of India), also
                 operating{' '}
                 <a href="https://tajmahaltouristguide.com" target="_blank" rel="noopener noreferrer" className="text-gold-600 underline hover:text-amber-700">
                   TajMahalTouristGuide.com

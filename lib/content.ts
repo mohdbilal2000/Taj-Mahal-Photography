@@ -61,7 +61,7 @@ const RAW_FAQS: Faq[] = [
   {
     question: 'Do photographers need a permit inside the Taj Mahal?',
     answer:
-      'Yes. Professional photography inside the Taj Mahal requires a permit issued by the Ministry of Tourism, Government of India. Unlicensed photographers are not allowed to bring professional equipment (such as tripods, external flashes or multiple lenses) past the security gates. As a licensed photographer, I hold the authorized access to shoot inside the complex.',
+      'Yes. Professional photography inside the Taj Mahal requires a permit issued by the Archaeological Survey of India (ASI), Government of India. Unlicensed photographers are not allowed to bring professional equipment (such as tripods, external flashes or multiple lenses) past the security gates. As a licensed photographer, I hold the authorized access to shoot inside the complex.',
   },
   {
     question: 'Is photography allowed inside the Taj Mahal?',
@@ -101,12 +101,12 @@ const RAW_FAQS: Faq[] = [
   {
     question: 'Can you do a same-day Taj Mahal tour from Delhi?',
     answer:
-      'Yes. Our Sunrise Luxury Tour (from {usd:sunrise-luxury-innova} per person in a private Toyota Innova for up to 6 guests) and Sunrise Luxury Urbania Tour (from {usd:sunrise-luxury-urbania} per person in a private Force Urbania luxury coach for up to 13 guests) both depart from Delhi/NCR around 2:30 AM, reach Agra for sunrise at the Taj Mahal, cover the Agra Fort, include monument tickets, a Ministry of Tourism licensed guide and photographer, a private golf cart inside the Taj complex, and a security escort to skip the entry line. Drop-off in Delhi/NCR is around 7–8 PM.',
+      'Yes. Our Sunrise Luxury Tour (from {usd:sunrise-luxury-innova} per person in a private Toyota Innova for up to 6 guests) and Sunrise Luxury Urbania Tour (from {usd:sunrise-luxury-urbania} per person in a private Force Urbania luxury coach for up to 13 guests) both depart from Delhi/NCR around 2:30 AM, reach Agra for sunrise at the Taj Mahal, cover the Agra Fort, include monument tickets, a Ministry of Tourism licensed guide and Archaeological Survey of India (ASI) licensed photographer, a private golf cart inside the Taj complex, and a security escort to skip the entry line. Drop-off in Delhi/NCR is around 7–8 PM.',
   },
   {
     question: 'What is included in the Sunrise Luxury Tour from Delhi?',
     answer:
-      'Round-trip private vehicle from Delhi/NCR, a Ministry of Tourism licensed tour guide, a Ministry of Tourism licensed photographer, Taj Mahal and Agra Fort monument tickets, a private golf cart inside the Taj Mahal complex, and a security escort that lets you skip the queue. Pickup and drop are available from Delhi, Noida, Gurugram, Ghaziabad and Faridabad.',
+      'Round-trip private vehicle from Delhi/NCR, a Ministry of Tourism licensed tour guide, an Archaeological Survey of India (ASI) licensed photographer, Taj Mahal and Agra Fort monument tickets, a private golf cart inside the Taj Mahal complex, and a security escort that lets you skip the queue. Pickup and drop are available from Delhi, Noida, Gurugram, Ghaziabad and Faridabad.',
   },
   {
     question: 'How many people can join the Force Urbania luxury tour?',

@@ -28,7 +28,7 @@ export default function TermsPage() {
             <p className="text-ink-500 text-sm">Last updated: January 1, 2025</p>
 
             <h2 className="font-serif text-2xl text-ink-900 mt-10 mb-4">1. Services</h2>
-            <p>Taj Mahal Photography provides professional photography services at the Taj Mahal and other heritage sites in Agra, India. All photography is conducted by a government-licensed photographer holding valid authorization from the Ministry of Tourism, Government of India.</p>
+            <p>Taj Mahal Photography provides professional photography services at the Taj Mahal and other heritage sites in Agra, India. All photography is conducted by a government-licensed photographer holding valid authorization from the Archaeological Survey of India (ASI), Government of India.</p>
 
             <h2 className="font-serif text-2xl text-ink-900 mt-10 mb-4">2. Booking and Confirmation</h2>
             <ul>

@@ -131,7 +131,7 @@ export default async function BlogPostPage({ params }: Params) {
                   <span>{post.byline}</span>
                 ) : (
                   <Link href="/team/danish-iqbal" className="link-sweep inline-block py-1 hover:text-gold-700">
-                    Danish Iqbal, Ministry of Tourism licensed photographer
+                    Danish Iqbal, Archaeological Survey of India (ASI) licensed photographer
                   </Link>
                 )}
               </div>

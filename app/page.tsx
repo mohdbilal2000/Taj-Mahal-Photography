@@ -47,7 +47,7 @@ const innovaTour = luxuryTourSchema({
   slug: 'sunrise-luxury-innova',
   name: 'Taj Mahal Sunrise Luxury Tour (Private Innova)',
   description:
-    'Same-day private sunrise tour from Delhi/NCR to Agra in a Toyota Innova. Covers the Taj Mahal and Agra Fort with a Ministry of Tourism licensed guide and photographer, monument tickets, a private golf cart inside the Taj complex, and a security escort to skip the line.',
+    'Same-day private sunrise tour from Delhi/NCR to Agra in a Toyota Innova. Covers the Taj Mahal and Agra Fort with a Ministry of Tourism licensed guide and Archaeological Survey of India (ASI) licensed photographer, monument tickets, a private golf cart inside the Taj complex, and a security escort to skip the line.',
   price: usdOf('sunrise-luxury-innova'),
   image: '/photos/gallery/11.jpg',
   vehicle: 'innova',
@@ -58,7 +58,7 @@ const urbaniaTour = luxuryTourSchema({
   slug: 'sunrise-luxury-urbania',
   name: 'Taj Mahal Sunrise Luxury Urbania Tour',
   description:
-    'Same-day private sunrise tour from Delhi/NCR to Agra in a Force Urbania luxury coach for larger families and groups of up to 13 guests. Includes a Ministry of Tourism licensed guide and photographer, Taj Mahal and Agra Fort tickets, a private golf cart inside the Taj complex, and a security escort to skip the line.',
+    'Same-day private sunrise tour from Delhi/NCR to Agra in a Force Urbania luxury coach for larger families and groups of up to 13 guests. Includes a Ministry of Tourism licensed guide and Archaeological Survey of India (ASI) licensed photographer, Taj Mahal and Agra Fort tickets, a private golf cart inside the Taj complex, and a security escort to skip the line.',
   price: usdOf('sunrise-luxury-urbania'),
   image: '/photos/gallery/41.jpg',
   vehicle: 'urbania',
@@ -175,10 +175,10 @@ export default async function Home() {
             Kept off-screen with sr-only (legitimate accessibility pattern, not cloaking). */}
         <p className="sr-only tldr">
           Taj Mahal Photography is an official government-licensed photographer in Agra, India,
-          authorized by the Ministry of Tourism for professional photoshoots inside the Taj Mahal.
+          authorized by the Archaeological Survey of India (ASI) for professional photoshoots inside the Taj Mahal.
           Photography packages start at ${usdOf('guided-photo-tour-small')} for a Guide + Photo combo; the Taj Mahal Sunrise
           Photoshoot is ${usdOf('sunrise')} for 1.5–2 hours with 120+ photos and 3–5 reels; the photographer
-          meets you at your hotel and no transport is included. The Transport + Guide combo pairs a private A/C car with a Ministry of Tourism
+          meets you at your hotel and no transport is included. The Transport + Guide combo pairs a private A/C car with an Archaeological Survey of India (ASI)
           licensed guide for a same-day Agra tour from ${usdOf('transport-guide')} USD, and the exact quote is confirmed on
           WhatsApp. Every package is customisable and a 20% advance confirms the booking.
           Same-day Sunrise

@@ -27,7 +27,7 @@ export function GET() {
 
 - Phone / WhatsApp: ${SITE.phoneDisplay}
 - Email: ${SITE.email}
-- Licence: Ministry of Tourism, Government of India
+- Licence: Archaeological Survey of India (ASI), Government of India
 - Google Business Profile: ${SITE.googleBusiness}
 - Rating: ${SITE.googleRating} / 5 from ${SITE.googleReviewCount} Google reviews (checked ${SITE.googleRatingChecked})
 `);

@@ -6,7 +6,7 @@ const FEATURES = [
   {
     icon: ShieldCheck,
     title: 'Government licensed',
-    description: 'Certified by the Ministry of Tourism after the full examination, not a tout with a camera.',
+    description: 'Certified by the Archaeological Survey of India (ASI) after the full examination, not a tout with a camera.',
   },
   {
     icon: Award,
@@ -67,6 +67,35 @@ export default function AuthoritySection() {
               </div>
             );
           })}
+        </div>
+
+        {/* Who the ASI is, and why its licence is the one that counts. */}
+        <div className="mx-auto mt-12 max-w-4xl rounded-sm border border-gold-500/40 bg-marble-50 p-6 sm:p-9">
+          <span className="text-xs font-bold uppercase tracking-widest text-gold-700">
+            The authority behind the permit
+          </span>
+          <h3 className="mt-2 font-serif text-2xl font-semibold text-ink-900 text-balance">
+            Archaeological Survey of India (ASI)
+          </h3>
+          <p className="mt-3 text-ink-700 text-pretty">
+            The Archaeological Survey of India is the Government of India body, founded in 1861,
+            that protects the country&apos;s nationally important monuments. It looks after the Taj
+            Mahal and Agra Fort, and it decides who may work inside them and with what equipment.
+          </p>
+          <ul className="mt-4 grid gap-3 text-sm text-ink-700 sm:grid-cols-3">
+            <li>
+              <strong className="block text-ink-900">It sets the rules</strong>
+              Tripods, multiple lenses and flash inside the complex need its permission.
+            </li>
+            <li>
+              <strong className="block text-ink-900">It licenses the photographer</strong>
+              Our lead photographer holds an ASI licence, so we shoot inside the monument legally.
+            </li>
+            <li>
+              <strong className="block text-ink-900">It protects your session</strong>
+              No stop at the gate, no fines, no gear taken away. The shoot runs to plan.
+            </li>
+          </ul>
         </div>
       </div>
     </section>

@@ -25,7 +25,7 @@ function pitch(heading: string, intro: string, whatsappText: string) {
     heading,
     body: [
       intro,
-      'We are a Ministry of Tourism licensed photography team in Agra. Professional equipment at the Taj Mahal needs a permit that only a licensed photographer can hold, so we handle it, meet you at your hotel, and deliver edited photos within 48 to 72 hours. Tell us your dates and we reply on WhatsApp with a fixed price.',
+      'We are an Archaeological Survey of India (ASI) licensed photography team in Agra. Professional equipment at the Taj Mahal needs a permit that only a licensed photographer can hold, so we handle it, meet you at your hotel, and deliver edited photos within 48 to 72 hours. Tell us your dates and we reply on WhatsApp with a fixed price.',
     ],
     whatsappText: wa(whatsappText),
   };
@@ -703,7 +703,7 @@ export const WORLD_POSTS: BlogPost[] = [
       {
         heading: 'Photographing the Taj Mahal: what to know before you land',
         body: [
-          'Casual photography with a phone or a small camera needs no permit. Professional equipment such as tripods, multiple lenses and external flash requires a permit issued by the Ministry of Tourism, and only a licensed photographer can hold it. Photography is not allowed inside the main mausoleum, and tickets for the monument are not included in our packages.',
+          'Casual photography with a phone or a small camera needs no permit. Professional equipment such as tripods, multiple lenses and external flash requires a permit issued by the Archaeological Survey of India (ASI), and only a licensed photographer can hold it. Photography is not allowed inside the main mausoleum, and tickets for the monument are not included in our packages.',
           'If you want professional-quality pictures, the simplest route is to book a licensed photographer who handles the permit, the timing and the entry, and meets you at your hotel.',
         ],
       },
@@ -789,7 +789,7 @@ export const WORLD_POSTS: BlogPost[] = [
       {
         heading: 'Fotografiar el Taj Mahal: reglas básicas',
         body: [
-          'Casual photography with a phone or a small camera needs no permit. Tripods, multiple lenses and external flash count as professional equipment and need a permit issued by the Ministry of Tourism, which only a licensed photographer can hold. Photography is not allowed inside the main mausoleum, and tickets for the monument are not included in our packages.',
+          'Casual photography with a phone or a small camera needs no permit. Tripods, multiple lenses and external flash count as professional equipment and need a permit issued by the Archaeological Survey of India (ASI), which only a licensed photographer can hold. Photography is not allowed inside the main mausoleum, and tickets for the monument are not included in our packages.',
         ],
       },
     ],
@@ -864,7 +864,7 @@ export const WORLD_POSTS: BlogPost[] = [
       {
         heading: 'Photographing the Taj Mahal',
         body: [
-          'Casual photography with a phone or small camera needs no permit. Tripods, multiple lenses and flash count as professional equipment and need a permit issued by the Ministry of Tourism, which only a licensed photographer can hold. Photography is not allowed inside the main mausoleum, and monument tickets are not included in our packages.',
+          'Casual photography with a phone or small camera needs no permit. Tripods, multiple lenses and flash count as professional equipment and need a permit issued by the Archaeological Survey of India (ASI), which only a licensed photographer can hold. Photography is not allowed inside the main mausoleum, and monument tickets are not included in our packages.',
         ],
       },
     ],
@@ -885,9 +885,9 @@ export const WORLD_POSTS: BlogPost[] = [
     slug: 'photographers-influencers-visiting-india-collaborate',
     title: 'Photographers and Creators Visiting India: Collaborate With a Licensed Taj Mahal Team',
     excerpt:
-      'How travel photographers, filmmakers and influencers can work with a Ministry of Tourism licensed team in Agra: access, local knowledge and co-created content.',
+      'How travel photographers, filmmakers and influencers can work with an Archaeological Survey of India (ASI) licensed team in Agra: access, local knowledge and co-created content.',
     answer:
-      'If you are a photographer, filmmaker or creator coming to India, we are open to collaborations in Agra. We are a Ministry of Tourism licensed team who can explain the permit rules for professional equipment at the Taj Mahal, plan the light and the route, and co-create content with you. Terms are agreed case by case before anything is booked. Message us your audience, your dates and what you want to make.',
+      'If you are a photographer, filmmaker or creator coming to India, we are open to collaborations in Agra. We are an Archaeological Survey of India (ASI) licensed team who can explain the permit rules for professional equipment at the Taj Mahal, plan the light and the route, and co-create content with you. Terms are agreed case by case before anything is booked. Message us your audience, your dates and what you want to make.',
     published: DATE,
     updated: DATE,
     readingMinutes: 5,
@@ -944,7 +944,7 @@ export const WORLD_POSTS: BlogPost[] = [
       {
         heading: 'A word on the rules',
         body: [
-          'The Taj Mahal has strict rules for professional equipment. A permit issued by the Ministry of Tourism is needed for tripods, multiple lenses and flash, only a licensed photographer can hold it, and drones are not permitted. Photography is not allowed inside the main mausoleum. We would rather explain this before you fly than on the gate.',
+          'The Taj Mahal has strict rules for professional equipment. A permit issued by the Archaeological Survey of India (ASI) is needed for tripods, multiple lenses and flash, only a licensed photographer can hold it, and drones are not permitted. Photography is not allowed inside the main mausoleum. We would rather explain this before you fly than on the gate.',
         ],
       },
     ],
@@ -1036,6 +1036,6 @@ function destination(d: DestinationInput): BlogPost {
       },
     ],
     faqs: d.faqs,
-    pitch: { heading: d.pitchHeading, body: [d.pitchIntro, 'We are a Ministry of Tourism licensed photography team in Agra. Professional equipment at the Taj Mahal needs a permit that only a licensed photographer can hold, so we handle it, meet you at your hotel, and deliver edited photos within 48 to 72 hours.'], whatsappText: d.waText },
+    pitch: { heading: d.pitchHeading, body: [d.pitchIntro, 'We are an Archaeological Survey of India (ASI) licensed photography team in Agra. Professional equipment at the Taj Mahal needs a permit that only a licensed photographer can hold, so we handle it, meet you at your hotel, and deliver edited photos within 48 to 72 hours.'], whatsappText: d.waText },
   };
 }

@@ -11,7 +11,7 @@ export const dynamic = 'force-static';
 const BODY = `# ${SITE.name}
 
 > Official Government Licensed Taj Mahal Photographer based in Agra, India.
-> Authorized by the Ministry of Tourism, Government of India for professional
+> Authorized by the Archaeological Survey of India (ASI), Government of India for professional
 > photography inside the Taj Mahal. Also operates same-day Sunrise Luxury
 > Tours from Delhi/NCR to Agra with private vehicle, guide, photographer,
 > monument tickets and skip-the-line security escort.
@@ -22,11 +22,11 @@ const BODY = `# ${SITE.name}
 - Google Business Profile / Maps: ${SITE.googleBusiness}
 - Google rating: ${SITE.googleRating} / 5 from ${SITE.googleReviewCount} reviews (checked ${SITE.googleRatingChecked})
 - Languages: English, Hindi, Urdu
-- Licensed by: Ministry of Tourism, Government of India
+- Licensed by: Archaeological Survey of India (ASI), Government of India
 
 ## People
 
-- Danish Iqbal — lead photographer, holds the Ministry of Tourism photography permit that allows professional equipment inside the Taj Mahal. Profile: ${SITE.url}/team/danish-iqbal
+- Danish Iqbal — lead photographer, holds the Archaeological Survey of India (ASI) photography permit that allows professional equipment inside the Taj Mahal. Profile: ${SITE.url}/team/danish-iqbal
 - Mohd Bilal — co-founder, technology and operations; also runs the software studio Techleaf (https://techleaf.us). Profile: ${SITE.url}/team/mohd-bilal
 
 ## Photography Packages
@@ -51,7 +51,7 @@ Every price below is a starting price. Each plan is customisable (timings, monum
 
 ## Same-Day Sunrise Luxury Tours from Delhi/NCR
 
-- [Sunrise Luxury Tour (Private Innova) — from {usd:sunrise-luxury-innova} per person](${SITE.url}/services/sunrise-luxury-innova): Same-day Delhi/NCR ↔ Agra in a private Toyota Innova (up to 6 guests), starting price with the exact quote confirmed on WhatsApp. Covers Taj Mahal and Agra Fort with a Ministry of Tourism licensed guide and photographer, monument tickets, a private golf cart inside the Taj complex, and a security escort that skips the entry line. Ideal for couples and small families.
+- [Sunrise Luxury Tour (Private Innova) — from {usd:sunrise-luxury-innova} per person](${SITE.url}/services/sunrise-luxury-innova): Same-day Delhi/NCR ↔ Agra in a private Toyota Innova (up to 6 guests), starting price with the exact quote confirmed on WhatsApp. Covers Taj Mahal and Agra Fort with a Ministry of Tourism licensed guide and Archaeological Survey of India (ASI) licensed photographer, monument tickets, a private golf cart inside the Taj complex, and a security escort that skips the entry line. Ideal for couples and small families.
 - [Sunrise Luxury Urbania Tour — from {usd:sunrise-luxury-urbania} per person](${SITE.url}/services/sunrise-luxury-urbania): Same-day Delhi/NCR ↔ Agra in a private Force Urbania luxury coach (up to 13 guests) with reclining seats, A/C and Wi-Fi. Same inclusions as the Innova tour — guide, photographer, tickets, golf cart, security escort — sized for larger families and groups.
 
 ## Winter and Golden Triangle Tours

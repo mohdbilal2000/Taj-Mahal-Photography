@@ -19,7 +19,7 @@ export const metadata: Metadata = {
 };
 
 const permitFaqs = [
-  { question: 'Do I need a permit to take photos at the Taj Mahal?', answer: 'Tourists can take photos with smartphones and basic cameras without a permit. However, professional photography with tripods, extra lenses, large camera bags, or lighting equipment requires a government-licensed photographer who holds an official permit from the Ministry of Tourism.' },
+  { question: 'Do I need a permit to take photos at the Taj Mahal?', answer: 'Tourists can take photos with smartphones and basic cameras without a permit. However, professional photography with tripods, extra lenses, large camera bags, or lighting equipment requires a government-licensed photographer who holds an official permit from the Archaeological Survey of India (ASI).' },
   { question: 'What items are prohibited inside the Taj Mahal?', answer: 'Prohibited items include tripods, monopods, drones, large camera bags, food, tobacco, knives, books, and wireless audio devices. Professional lighting equipment and selfie sticks are also not allowed without authorization.' },
   { question: 'Can I take photos inside the Taj Mahal mausoleum?', answer: 'No. Photography is strictly prohibited inside the main mausoleum building where the cenotaphs of Shah Jahan and Mumtaz Mahal are located. Photography is only permitted in the gardens, near the reflecting pool, and around the exterior of the monument.' },
 ];
@@ -54,7 +54,7 @@ export default function PermitGuidePage() {
             </ul>
             <h3 className="font-serif text-2xl text-ink-900 mt-10 mb-4">Do Photographers Need a Permit?</h3>
             <p>
-              Tourists are allowed to bring basic point-and-shoot cameras or smartphones for personal use without a special permit. However, <strong>professional photography requires strict authorization from the Ministry of Tourism, Government of India.</strong>
+              Tourists are allowed to bring basic point-and-shoot cameras or smartphones for personal use without a special permit. However, <strong>professional photography requires strict authorization from the Archaeological Survey of India (ASI), Government of India.</strong>
             </p>
             <p>Security personnel at the gates will confiscate or deny entry to individuals carrying:</p>
             <ul>
@@ -68,7 +68,7 @@ export default function PermitGuidePage() {
             <div className="bg-marble-50 p-6 border-l-4 border-gold-500 my-8 not-prose">
               <h4 className="font-serif text-xl text-ink-900 mb-2">The Licensed Photographer Advantage</h4>
               <p className="text-ink-700 mb-0">
-                As an Official Government Licensed Photographer, I hold a valid permit issued by the Ministry of Tourism. This allows me to enter with professional-grade equipment and conduct photoshoots without interruption from security, ensuring a smooth and stress-free experience for you.
+                As an Official Government Licensed Photographer, I hold a valid permit issued by the Archaeological Survey of India (ASI). This allows me to enter with professional-grade equipment and conduct photoshoots without interruption from security, ensuring a smooth and stress-free experience for you.
               </p>
             </div>
 

@@ -50,3 +50,5 @@ guide that states it is fixed in the same run.
 - "A ticket is valid for 3 hours": seen on third-party pages; not confirmed on an official page.
   Write it only as "commonly enforced" with that caveat, or leave it out, until the owner or an
   official source confirms.
+
+- Archaeological Survey of India (ASI): Government of India body, founded 1861, protects centrally protected monuments including the Taj Mahal and Agra Fort. Verify against asi.nic.in before adding numbers.

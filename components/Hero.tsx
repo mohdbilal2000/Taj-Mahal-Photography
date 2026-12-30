@@ -15,7 +15,7 @@ const LOWEST = PLANS.reduce((min, p) => (p.price < min.price ? p : min), PLANS[0
 
 /** The three objections a guest has before they scroll, answered up front. */
 const PROOF = [
-  { label: 'Licensed', detail: 'Ministry of Tourism' },
+  { label: 'Licensed', detail: 'Archaeological Survey of India (ASI)' },
   { label: 'Permit included', detail: 'Pro gear inside' },
   { label: '48–72 hour delivery', detail: 'Private gallery' },
 ];

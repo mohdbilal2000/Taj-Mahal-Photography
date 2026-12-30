@@ -72,7 +72,7 @@ const CORE_POSTS: BlogPost[] = [
     excerpt:
       'Who needs a permit, what it costs, what equipment is refused at the gate, and the one rule that surprises almost every couple.',
     answer:
-      'Casual photography with a phone or a small camera needs no permit at the Taj Mahal. A permit issued by the Ministry of Tourism is required to bring professional equipment — tripods, external flash, multiple lenses — through security, and only a licensed photographer can hold one. Photography is never permitted inside the main mausoleum chamber, and a guide is not allowed to accompany a photographer inside the complex.',
+      'Casual photography with a phone or a small camera needs no permit at the Taj Mahal. A permit issued by the Archaeological Survey of India (ASI) is required to bring professional equipment — tripods, external flash, multiple lenses — through security, and only a licensed photographer can hold one. Photography is never permitted inside the main mausoleum chamber, and a guide is not allowed to accompany a photographer inside the complex.',
     published: '2026-01-14',
     updated: '2026-11-30',
     readingMinutes: 6,
@@ -143,7 +143,7 @@ const CORE_POSTS: BlogPost[] = [
       {
         question: 'Do I need a permit to photograph the Taj Mahal?',
         answer:
-          'Not for a phone or a single small camera. A Ministry of Tourism permit is required to bring professional equipment — tripods, external flash, multiple lenses — through security, and it is issued to licensed photographers rather than to visitors.',
+          'Not for a phone or a single small camera. A Archaeological Survey of India (ASI) permit is required to bring professional equipment — tripods, external flash, multiple lenses — through security, and it is issued to licensed photographers rather than to visitors.',
       },
       {
         question: 'Can I bring a tripod into the Taj Mahal?',
@@ -687,7 +687,7 @@ const CORE_POSTS: BlogPost[] = [
       {
         heading: 'What is included in the fee',
         body: [
-          'Every photography package includes the thing that is hardest to get: a photographer who holds the Ministry of Tourism permit, which is what lets professional equipment through the security gate at all. Without it, a tripod and a second lens are turned back at the X-ray belt regardless of who is carrying them.',
+          'Every photography package includes the thing that is hardest to get: a photographer who holds the Archaeological Survey of India (ASI) permit, which is what lets professional equipment through the security gate at all. Without it, a tripod and a second lens are turned back at the X-ray belt regardless of who is carrying them.',
         ],
         list: [
           'The photographer’s time for the stated duration',
@@ -934,7 +934,7 @@ const CORE_POSTS: BlogPost[] = [
       {
         question: 'Can I use a tripod at any of these spots?',
         answer:
-          'Not as a visitor. Tripods are refused at security; only a photographer holding the Ministry of Tourism permit may bring one in, which is one practical reason to book a permitted photographer rather than carry your own kit.',
+          'Not as a visitor. Tripods are refused at security; only a photographer holding the Archaeological Survey of India (ASI) permit may bring one in, which is one practical reason to book a permitted photographer rather than carry your own kit.',
       },
       {
         question: 'Which spot works best for a group photo?',
@@ -949,7 +949,7 @@ const CORE_POSTS: BlogPost[] = [
     excerpt:
       'A straight list of what passes security, what is confiscated, what needs a permit, and what carries a criminal penalty rather than a refusal.',
     answer:
-      'Drones are completely banned at the Taj Mahal: the complex sits inside a no-fly zone and flying one is an offence, not merely a refused item. Tripods, monopods, external flash and professional lighting are refused at security for visitors and permitted only to a photographer holding a Ministry of Tourism permit. A phone, a single handheld camera and a GoPro without a stabiliser or pole are allowed, and photography is prohibited inside the main mausoleum chamber regardless of equipment.',
+      'Drones are completely banned at the Taj Mahal: the complex sits inside a no-fly zone and flying one is an offence, not merely a refused item. Tripods, monopods, external flash and professional lighting are refused at security for visitors and permitted only to a photographer holding an Archaeological Survey of India (ASI) permit. A phone, a single handheld camera and a GoPro without a stabiliser or pole are allowed, and photography is prohibited inside the main mausoleum chamber regardless of equipment.',
     published: '2026-03-26',
     updated: '2026-10-22',
     readingMinutes: 5,
@@ -991,7 +991,7 @@ const CORE_POSTS: BlogPost[] = [
       {
         heading: 'What the permit actually changes',
         body: [
-          'The Ministry of Tourism photography permit is held by the photographer, not sold per visit, and it is what allows professional equipment through the gate. It does not override the two rules that apply to everyone: no photography inside the burial chamber, and no drones.',
+          'The Archaeological Survey of India (ASI) photography permit is held by the photographer, not sold per visit, and it is what allows professional equipment through the gate. It does not override the two rules that apply to everyone: no photography inside the burial chamber, and no drones.',
           'It also has one consequence that surprises couples: inside the Taj Mahal, a guide is not permitted alongside a working photographer. If you book a guide and a photographer together, the guide meets you at the exit or accompanies you at Agra Fort and the other monuments instead.',
         ],
         list: [
@@ -1333,7 +1333,7 @@ const CORE_POSTS: BlogPost[] = [
       {
         heading: 'Where the photographer fits',
         body: [
-          'A photographer is worth it where the permit matters and the light is short — which on this route means Agra. Inside the Taj Mahal complex, professional equipment only passes security with a Ministry of Tourism permit, and the usable light lasts about forty minutes.',
+          'A photographer is worth it where the permit matters and the light is short — which on this route means Agra. Inside the Taj Mahal complex, professional equipment only passes security with an Archaeological Survey of India (ASI) permit, and the usable light lasts about forty minutes.',
           'Delhi and Jaipur are different: the monuments there allow ordinary cameras without special permission, so most travellers shoot those themselves and book the photographer for the Agra morning.',
         ],
       },
@@ -1447,7 +1447,7 @@ const CORE_POSTS: BlogPost[] = [
     excerpt:
       'Half the internet says yes, half says it is banned. Both are describing different things. Here is where the line actually falls, and which side of it a normal couple session sits on.',
     answer:
-      'A couple can be photographed together at the Taj Mahal by a photographer holding the Ministry of Tourism permit, dressed as they like, as ordinary visitors — that is what most people mean by a pre-wedding shoot and it happens every morning. What is not allowed without separate written permission from the Archaeological Survey of India is a commercial production: lighting rigs, props, sets, crews, drones, or an outfit change on site. The two are confused constantly, which is why you will read that it is both freely allowed and completely banned.',
+      'A couple can be photographed together at the Taj Mahal by a photographer holding the Archaeological Survey of India (ASI) permit, dressed as they like, as ordinary visitors — that is what most people mean by a pre-wedding shoot and it happens every morning. What is not allowed without separate written permission from the Archaeological Survey of India is a commercial production: lighting rigs, props, sets, crews, drones, or an outfit change on site. The two are confused constantly, which is why you will read that it is both freely allowed and completely banned.',
     published: '2026-07-26',
     updated: '2026-10-23',
     readingMinutes: 7,
@@ -1722,7 +1722,7 @@ const CORE_POSTS: BlogPost[] = [
         heading: 'What you can and cannot verify online',
         body: [
           'We looked for a public list of licensed Taj Mahal photographers on the official sites and did not find one. So we cannot point you to an official check, and a website on its own, ours included, is not proof of a licence. What you can do is ask for things that a real permit holder can show you in a minute, and compare the answers with the rules the monument publishes.',
-          'The two official sources worth reading first are the Taj Mahal visitor information page and the ASI FAQ. The first says: "Tourists are advised to hire approved guides & photographers who exhibit their identity cards." The second says that bringing a camera stand or extra lights needs written permission from an archaeological officer. That is the ASI written-permission rule on the official site. Our own permit is the Ministry of Tourism permit described on our permit guide.',
+          'The two official sources worth reading first are the Taj Mahal visitor information page and the ASI FAQ. The first says: "Tourists are advised to hire approved guides & photographers who exhibit their identity cards." The second says that bringing a camera stand or extra lights needs written permission from an archaeological officer. That is the ASI written-permission rule on the official site. Our own permit is the Archaeological Survey of India (ASI) permit described on our permit guide.',
         ],
       },
       {
@@ -1780,7 +1780,7 @@ const CORE_POSTS: BlogPost[] = [
       {
         question: 'Do I need a licensed photographer if I only want a few photos?',
         answer:
-          'In our reading, no: a phone or a single small camera needs no permit (see our permit guide). A licensed photographer matters when you want a tripod, lights or professional kit. ASI requires written permission for stands and lights; our own permit is the Ministry of Tourism permit described on our permit guide.',
+          'In our reading, no: a phone or a single small camera needs no permit (see our permit guide). A licensed photographer matters when you want a tripod, lights or professional kit. ASI requires written permission for stands and lights; our own permit is the Archaeological Survey of India (ASI) permit described on our permit guide.',
       },
       {
         question: 'Can a photographer take photos for me inside the main mausoleum?',
@@ -1973,7 +1973,7 @@ const CORE_POSTS: BlogPost[] = [
         heading: 'What a professional does differently',
         body: [
           'A photographer who works at the Taj Mahal every week has solved the practical problems before you arrive. They hold the permit for professional equipment, they know the gate times and where to stand at each hour, they have chosen the route around the crowds, and they tell you in writing what you get and when.',
-          'Ours is a simple example. Our lead photographer holds the Ministry of Tourism permit himself, shoots every session personally, and photographs are delivered within 48 to 72 hours. The price is fixed and published, so the number you are quoted is the number you pay. You can compare any of that against another quote.',
+          'Ours is a simple example. Our lead photographer holds the Archaeological Survey of India (ASI) permit himself, shoots every session personally, and photographs are delivered within 48 to 72 hours. The price is fixed and published, so the number you are quoted is the number you pay. You can compare any of that against another quote.',
         ],
       },
       {
@@ -2031,7 +2031,7 @@ const CORE_POSTS: BlogPost[] = [
     pitch: {
       heading: 'If you would like to know exactly what you are getting',
       body: [
-        'Our lead photographer holds the Ministry of Tourism permit and shoots every session. Tell us your dates and we reply on WhatsApp with a fixed price and what is included, in writing. The Sunrise Photoshoot starts from {usd:sunrise}.',
+        'Our lead photographer holds the Archaeological Survey of India (ASI) permit and shoots every session. Tell us your dates and we reply on WhatsApp with a fixed price and what is included, in writing. The Sunrise Photoshoot starts from {usd:sunrise}.',
       ],
       whatsappText:
         'Hello, I read your guide on hiring a photographer at the Taj Mahal. I would like a quote for a photoshoot.',
@@ -2143,7 +2143,7 @@ const CORE_POSTS: BlogPost[] = [
     pitch: {
       heading: 'If you would like us to plan it with you',
       body: [
-        'Tell us your dates and who is travelling and we reply on WhatsApp with a fixed price. Our lead photographer holds the Ministry of Tourism permit for professional equipment at the Taj Mahal and shoots every session. The Sunrise Photoshoot starts from {usd:sunrise}.',
+        'Tell us your dates and who is travelling and we reply on WhatsApp with a fixed price. Our lead photographer holds the Archaeological Survey of India (ASI) permit for professional equipment at the Taj Mahal and shoots every session. The Sunrise Photoshoot starts from {usd:sunrise}.',
       ],
       whatsappText:
         'Hello, I am travelling from the USA and would like to book a Taj Mahal photoshoot. My dates are:',
@@ -2243,7 +2243,7 @@ const CORE_POSTS: BlogPost[] = [
     pitch: {
       heading: 'If you would like us to plan it with you',
       body: [
-        'Tell us your dates and who is travelling and we reply on WhatsApp with a fixed price. Our lead photographer holds the Ministry of Tourism permit for professional equipment at the Taj Mahal and shoots every session. Sessions start from {usd:solo-photoshoot}.',
+        'Tell us your dates and who is travelling and we reply on WhatsApp with a fixed price. Our lead photographer holds the Archaeological Survey of India (ASI) permit for professional equipment at the Taj Mahal and shoots every session. Sessions start from {usd:solo-photoshoot}.',
       ],
       whatsappText:
         'Hello, I am travelling from Canada and would like to book a Taj Mahal photoshoot. My dates are:',

@@ -21,7 +21,7 @@ const pitch = (heading: string, intro: string, whatsappText: string) => ({
   heading,
   body: [
     intro,
-    'Somos un equipo de fotografía con licencia del Ministerio de Turismo en Agra. El equipo profesional dentro del Taj Mahal necesita un permiso que solo puede tener un fotógrafo con licencia, así que nosotros lo gestionamos, te recibimos en tu hotel y entregamos las fotos editadas en 48 a 72 horas. Escríbenos tus fechas y te respondemos por WhatsApp con un precio fijo.',
+    'Somos un equipo de fotografía con licencia del Archaeological Survey of India (ASI) en Agra. El equipo profesional dentro del Taj Mahal necesita un permiso que solo puede tener un fotógrafo con licencia, así que nosotros lo gestionamos, te recibimos en tu hotel y entregamos las fotos editadas en 48 a 72 horas. Escríbenos tus fechas y te respondemos por WhatsApp con un precio fijo.',
   ],
   whatsappText,
 });
@@ -92,7 +92,7 @@ export const ES_GUIDES: LocaleGuide[] = [
       {
         heading: 'Fotografiar el Taj Mahal: reglas básicas',
         body: [
-          'Con el celular o una cámara pequeña no necesitas permiso. Los trípodes, varios lentes y el flash externo cuentan como equipo profesional y requieren un permiso del Ministerio de Turismo, que solo puede tener un fotógrafo con licencia. Dentro del mausoleo principal no se puede fotografiar, y las entradas al monumento no están incluidas en nuestros paquetes.',
+          'Con el celular o una cámara pequeña no necesitas permiso. Los trípodes, varios lentes y el flash externo cuentan como equipo profesional y requieren un permiso del Archaeological Survey of India (ASI), que solo puede tener un fotógrafo con licencia. Dentro del mausoleo principal no se puede fotografiar, y las entradas al monumento no están incluidas en nuestros paquetes.',
         ],
       },
     ],
@@ -250,7 +250,7 @@ export const ES_GUIDES: LocaleGuide[] = [
       {
         heading: 'Qué incluye la tarifa',
         body: [
-          'Todos los paquetes de fotografía incluyen lo más difícil de conseguir: un fotógrafo con el permiso del Ministerio de Turismo, que es lo que permite pasar el equipo profesional por el control de seguridad. Sin él, un trípode y un segundo lente se quedan en la banda de rayos X sin importar quién los lleve.',
+          'Todos los paquetes de fotografía incluyen lo más difícil de conseguir: un fotógrafo con el permiso del Archaeological Survey of India (ASI), que es lo que permite pasar el equipo profesional por el control de seguridad. Sin él, un trípode y un segundo lente se quedan en la banda de rayos X sin importar quién los lleve.',
         ],
         list: [
           'El tiempo del fotógrafo durante la duración indicada',

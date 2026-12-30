@@ -38,7 +38,7 @@ export default function FAQPage() {
             <div className="space-y-10">
               <div>
                 <h3 className="font-semibold text-ink-900 text-lg mb-2">How to hire a photographer at the Taj Mahal?</h3>
-                <p className="text-ink-700 leading-relaxed">To hire a photographer at the Taj Mahal, book a government-licensed photographer in advance through their website or WhatsApp. Always verify their official Ministry of Tourism ID badge. Avoid unlicensed photographers outside the gates, as they cannot bring professional equipment inside and may be stopped by security, ruining your experience. Licensed photographers ensure smooth entry, expert guidance to the best vantage points, and professional-quality results.</p>
+                <p className="text-ink-700 leading-relaxed">To hire a photographer at the Taj Mahal, book a government-licensed photographer in advance through their website or WhatsApp. Always verify their official Archaeological Survey of India (ASI) ID badge. Avoid unlicensed photographers outside the gates, as they cannot bring professional equipment inside and may be stopped by security, ruining your experience. Licensed photographers ensure smooth entry, expert guidance to the best vantage points, and professional-quality results.</p>
               </div>
               <div>
                 <h3 className="font-semibold text-ink-900 text-lg mb-2">Are drones allowed at the Taj Mahal?</h3>
